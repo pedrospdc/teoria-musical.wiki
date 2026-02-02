@@ -2,7 +2,7 @@
 
 ### 1.
 
-Analise os acordes a seguir com cifras acima e algarismos romanos com simbolos de inversao de baixo cifrado abaixo. Lembre-se de usar "$\text{N}$" em vez de $\flat\text{II}$.
+Analise os acordes a seguir com cifras acima e algarismos romanos com simbolos de inversao de baixo cifrado abaixo. Lembre-se de usar "N" em vez de II.
 
 ![](external/images/unit4/PRAC-EXER-neapolitan-analyzing.svg)
 

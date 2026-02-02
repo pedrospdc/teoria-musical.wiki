@@ -1,13 +1,13 @@
-##  Secao 21.6 Distinguindo entre Harmonias Cromaticas
+##  Seção 21.6 Distinguindo Entre Harmonias Cromáticas
 
-A tabela a seguir fornece uma breve sinopse do que observar ao analisar harmonias cromaticas.
+A tabela a seguir fornece uma breve sinopse do que observar ao analisar harmonias cromáticas.
 
-Tabela 21.6.1. Distinguindo entre Harmonias Cromaticas
+Tabela 21.6.1. Distinguindo Entre Harmonias Cromáticas
 
-Tipo de Acorde Cromatico | O que observar | Rotulos dos Acordes
+Tipo de Acorde Cromático | O que observar | Cifra dos Acordes
 ---|---|---
-Dominante Secundaria | QUALIDADE -- triade M ou Mm7 | V/, V7/
-Diminuta Secundaria | QUALIDADE -- $\text{}^{\circ}{}$, $\text{}^{\circ}{}^{7}$, $\text{}^ø{}^{7}$ |  $\text{vii}^{\circ}{}$/, $\text{vii}^ø{}^{7}$/, $\text{vii}^{\circ}{}^{7}$/
-Mistura de Modos | ACIDENTES -- notas abaixadas |  $\text{ii}^{\circ}{}$, $\text{ii}^ø{}^{7}$, $\text{iv}$, $\text{vii}^{\circ}{}^{7}$, $\flat\text{VI}$, etc.
-Napolitano | $\flat$II | N
-Acorde de Sexta Aumentada |  intervalo de $\text{}^{\circ}{}$3 |  $\text{It}^{+6}$, $\text{Fr}^{+6}$, $\text{Ger}^{+6}$, $\text{EnGer}^{+6}$
+Dominante Secundária | QUALIDADE — tríade M ou Mm7 | V/, V7/
+Diminuto Secundário | QUALIDADE — °, °⁷, ø⁷ |  vii°/, viiø⁷/, vii°⁷/
+Mistura de Modos | ACIDENTES — notas abaixadas |  ii°, iiø⁷, iv, vii°⁷, ♭VI, etc.
+Napolitano | ♭II | N
+Acorde de Sexta Aumentada |  intervalo de 3ª° |  It⁺⁶, Fr⁺⁶, Ger⁺⁶, EnGer⁺⁶

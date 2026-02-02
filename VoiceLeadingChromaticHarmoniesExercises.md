@@ -24,7 +24,7 @@ Resposta.
 
 ![](external/images/unit9/PRAC-EXER-vl-sec-rn-ANSWER.svg)
 
-Observe que os acordes nos tempos 5 e 6 sao acordes consecutivos em primeira inversao (mesmo que um deles seja um acorde de setima); portanto, a terca e dobrada em $\text{I}^{6}$ para evitar quintas paralelas.
+Observe que os acordes nos tempos 5 e 6 sao acordes consecutivos em primeira inversao (mesmo que um deles seja um acorde de setima); portanto, a terca e dobrada em I⁶ para evitar quintas paralelas.
 
 ### Grupo de Exercicios.
 

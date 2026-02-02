@@ -1,6 +1,6 @@
 ##  Secao 25.4 Carater de Rondo
 
-O carater de rondo e caracterizado por andamento rapido em compasso binario com carater leve, tipicamente alcancado pelo uso de articulacao em staccato. Esse compasso binario pode ser simples ($\begin{smallmatrix}2\\\4\end{smallmatrix}$) ou composto ($\begin{smallmatrix}6\\\8\end{smallmatrix}$). Durante o periodo Classico, o movimento final de uma composicao em varios movimentos, como uma sonata, quarteto ou sinfonia, frequentemente estava em carater de rondo. Nem todas as pecas em forma rondo estao em carater de rondo.
+O carater de rondo e caracterizado por andamento rapido em compasso binario com carater leve, tipicamente alcancado pelo uso de articulacao em staccato. Esse compasso binario pode ser simples (2/4) ou composto (6/8). Durante o periodo Classico, o movimento final de uma composicao em varios movimentos, como uma sonata, quarteto ou sinfonia, frequentemente estava em carater de rondo. Nem todas as pecas em forma rondo estao em carater de rondo.
 
 Ouca os sete exemplos a seguir para desenvolver familiaridade com o carater de rondo.
 

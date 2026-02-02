@@ -8,9 +8,9 @@ Especifique a tonalidade menor para cada armadura de clave apresentada.
 
 Resposta.
 
-1\. $\text{e}^♭$; 2. $\text{b}$; 3. $\text{c}^♯$; 4. $\text{g}$; 5. $\text{f}$; 6. $\text{e}$; 7. $\text{b}^♭$;
+1\. e♭; 2. b; 3. c♯; 4. g; 5. f; 6. e; 7. b♭;
 
-8\. $\text{f}^♯$; 9. $\text{a}^♭$; 10. $\text{a}^♯$; 11. $\text{d}$; 12. $\text{g}^♯$; 13. $\text{c}$; 14. $\text{d}^♯$
+8\. f♯; 9. a♭; 10. a♯; 11. d; 12. g♯; 13. c; 14. d♯
 
 ### 2.
 
@@ -28,35 +28,35 @@ Escreva a armadura de clave menor para a tonalidade indicada em cada exemplo.
 
 Especifique a tonalidade a partir do nome do grau da escala.
 
-  1. menor: $\text{A}^♭$ e a mediante
+  1. menor: A♭ e a mediante
 
-  2. menor: $\text{D}^♭$ e a subtonica
+  2. menor: D♭ e a subtonica
 
-  3. maior: $\text{B}$ e a dominante
+  3. maior: B e a dominante
 
-  4. maior: $\text{C}$ e a submediante
+  4. maior: C e a submediante
 
-  5. menor: $\text{D}^♯$ e a subdominante
+  5. menor: D♯ e a subdominante
 
-  6. maior: $\text{B}^♭$ e a sensivel
+  6. maior: B♭ e a sensivel
 
-  7. menor: $\text{E}^♯$ e a supertonica
+  7. menor: E♯ e a supertonica
 
 Resposta.
 
-  1. $\text{f}$
+  1. f
 
-  2. $\text{e}^♭$
+  2. e♭
 
-  3. $\text{E}$
+  3. E
 
-  4. $\text{E}^♭$
+  4. E♭
 
-  5. $\text{a}^♯$
+  5. a♯
 
-  6. $\text{C}^♭$
+  6. C♭
 
-  7. $\text{d}^♯$
+  7. d♯
 
 Clique [aqui para baixar o dever de casa.](http://musictheory.pugetsound.edu/hw/MT21C_HW_2.pdf)
 

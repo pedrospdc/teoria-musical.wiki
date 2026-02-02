@@ -1,6 +1,6 @@
 ##  Secao 31.11 Harmonizando a Escala Bebop
 
-No livro The Jazz Theory Book, o autor Mark Levine apresenta um metodo para harmonizar a escala bebop maior ($\hat{1} $--$\hat{2} $--$\hat{3} $--$\hat{4} $--$\hat{5} $--$\hat{♯5} $--$\hat{6} $--$\hat{7} $--$\hat{8} $) a quatro vozes.
+No livro The Jazz Theory Book, o autor Mark Levine apresenta um metodo para harmonizar a escala bebop maior (1̂--2̂--3̂--4̂--5̂--♯5̂--6̂--7̂--8̂) a quatro vozes.
 
 Tente cantar cada parte -- soprano, contralto, tenor e depois baixo.
 
@@ -12,7 +12,7 @@ Figura 31.11.1. Harmonizacao a Quatro Vozes da Escala Bebop no Modo Maior
 
 Figura 31.11.2. Harmonizacao a Quatro Vozes da Escala Bebop no Modo Menor
 
-Observe que todos os acordes nao-tonicos sao acordes $\text{vii}^{\circ}{}^{7}$ em diversas inversoes.
+Observe que todos os acordes nao-tonicos sao acordes vii°⁷ em diversas inversoes.
 
 Ouve-se uma abordagem semelhante para harmonizar uma escala (embora sem os acordes de setima diminuta como acordes de passagem) no exemplo a seguir.
 

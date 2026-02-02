@@ -2,7 +2,7 @@
 
 Um policorde tipicamente consiste em duas triades soando simultaneamente. Um policorde tambem pode consistir em dois acordes de setima, ou um acorde de setima e uma triade. Alem disso, um policorde poderia concebivelmente consistir em mais de duas triades ou acordes de setima, ja que o prefixo "poli" significa "muitos".
 
-Talvez o policorde mais famoso seja o "acorde da Sagracão da Primavera", um acorde de $\text{}^{7}$ sobre Mi bemol soando sobre um acorde de Fa bemol maior, que ocorre durante a "Danca dos Adolescentes".
+Talvez o policorde mais famoso seja o "acorde da Sagracão da Primavera", um acorde de ⁷ sobre Mi bemol soando sobre um acorde de Fa bemol maior, que ocorre durante a "Danca dos Adolescentes".
 
 ![](external/images/unit12/polychord-rite-chord.svg)
 

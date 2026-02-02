@@ -1,6 +1,6 @@
 ##  Secao 18.1 Acordes Diminutos Secundarios
 
-O acorde $\text{vii}^{\circ}{}$ tem funcao dominante (veja o [Fluxograma de Funcao Harmonica](HarmonicFunction.html#HarmonicFlowchartInMajor "Figura 9.4.2")). Como acordes com funcao dominante tipicamente resolvem em acordes com funcao de tonica, triades diminutas, bem como acordes de setima meio-diminutos e totalmente diminutos, ocorrem como acordes diminutos secundarios.
+O acorde vii° tem funcao dominante (veja o [Fluxograma de Funcao Harmonica](HarmonicFunction.html#HarmonicFlowchartInMajor "Figura 9.4.2")). Como acordes com funcao dominante tipicamente resolvem em acordes com funcao de tonica, triades diminutas, bem como acordes de setima meio-diminutos e totalmente diminutos, ocorrem como acordes diminutos secundarios.
 
 ![](external/images/unit4/sec-dim-chord-sequence.svg)
 

@@ -2,7 +2,7 @@
 
 ### 1.
 
-Conduza as vozes de cada acorde $\text{V}^{7}$ para a tonica usando resolucao "estrita" ou "livre" conforme indicado pelos termos incompleto ("inc.") e completo ("comp."). Inclua as armaduras de clave.
+Conduza as vozes de cada acorde V⁷ para a tonica usando resolucao "estrita" ou "livre" conforme indicado pelos termos incompleto ("inc.") e completo ("comp."). Inclua as armaduras de clave.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-7ths-V7-I.svg)
 

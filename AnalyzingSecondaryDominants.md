@@ -12,4 +12,4 @@ O acorde em questao e uma triade de Fa# maior na primeira inversao.
 
 ![](external/images/unit4/sec-dom-analyzing-root-down-P5.svg)
 
-Como Si e $\hat{5} $, o acorde de Fa# maior na primeira inversao esta tonicizando $\text{V}$. Portanto, o acorde e $\text{V}^{6}/\text{V}$.
+Como Si e 5̂, o acorde de Fa# maior na primeira inversao esta tonicizando V. Portanto, o acorde e V⁶/V.

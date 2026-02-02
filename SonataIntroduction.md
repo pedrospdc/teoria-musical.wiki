@@ -8,7 +8,7 @@ Abaixo esta um diagrama generalizado da forma sonata, que serve como nosso ponto
 
 ![](external/images/unit7/sonata-DIAGRAM.svg)
 
-E bastante comum que uma peca em forma sonata tenha multiplos temas secundarios (TS$\text{}^{1}$, TS$\text{}^{2}$). Em algumas sonatas, a secao de desenvolvimento apresenta material novo. Algumas sonatas nao terao um tema conclusivo. A medida que trabalharmos com exemplos do mundo real, voce vera as maneiras pelas quais os compositores realizam a forma sonata.
+E bastante comum que uma peca em forma sonata tenha multiplos temas secundarios (TS¹, TS²). Em algumas sonatas, a secao de desenvolvimento apresenta material novo. Algumas sonatas nao terao um tema conclusivo. A medida que trabalharmos com exemplos do mundo real, voce vera as maneiras pelas quais os compositores realizam a forma sonata.
 
 Embora o diagrama acima designe tres grandes secoes (exposicao, desenvolvimento, recapitulacao), os sinais de repeticao nas sonatas do periodo classico designam a sonata como uma forma de duas reprises -- a exposicao se repete, e depois o desenvolvimento e a recapitulacao se repetem como uma unica unidade. Douglass Green, em seu livro Form in Tonal Music, observa a evolucao e sintese da sonata a partir da binaria arredondada e da binaria equilibrada:
 

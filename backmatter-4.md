@@ -10,7 +10,7 @@
 
 8ve [Paragraph](OctaveRegisters.html#OctaveRegisters-4 "Paragraph")
 
-$\begin{smallmatrix}6\\\9\end{smallmatrix}$ chords [Item](JazzChordBasics.html#JazzChordBasics-2-6 "Item 6")
+6/9 chords [Item](JazzChordBasics.html#JazzChordBasics-2-6 "Item 6")
 
 accidentals [Paragraph](Accidentals.html#Accidentals-2 "Paragraph")
 
@@ -236,7 +236,7 @@ half [Item](cadences.html#cadences-2-1-6-4 "Item 4")
 
 plagal [Item](cadences.html#PlagalCadence "Item 2")
 
-cadential six-four (cadential $\text{}^{6}_{4}$) [Paragraph](TheCadentialSixFourChord.html#TheCadentialSixFourChord-2 "Paragraph")
+cadential six-four (cadential ⁶₄) [Paragraph](TheCadentialSixFourChord.html#TheCadentialSixFourChord-2 "Paragraph")
 
 Calloway, Reggie, “Casanova” [Figure](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-8 "Figure 14.6.6")
 
@@ -650,7 +650,7 @@ Metheny, Pat
 
 Minuano (Six Eight) [Exercise](BasicsOfRhythmPracticeExercises.html#BasicsOfRhythmPracticeExercises-2 "Exercise 4.7.1")
 
-middle $\text{C}$ [Paragraph](OctaveRegisters.html#OctaveRegisters-6 "Paragraph")
+middle C [Paragraph](OctaveRegisters.html#OctaveRegisters-6 "Paragraph")
 
 minor
 
@@ -686,7 +686,7 @@ Lydian-Dominant [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of 
 
 Mixolydian [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Mixolydian-♭$\hat{6} $ [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
+Mixolydian-♭6̂ [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
 Phrygian [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 

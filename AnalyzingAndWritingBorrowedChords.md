@@ -6,13 +6,13 @@ Portanto, para o seguinte acorde:
 
 ![](external/images/unit4/mode-mix-analyzing-chords.svg)
 
-Observe que a fundamental e La quando voce empilha as notas em tercas, e La e $\hat{2} $ em Sol maior. A qualidade e meio-diminuta, pois as tercas se empilham como 3m--3m--3M, formando um acorde $\text{ii}^ø{}^{7}$. Como Do, a terca do acorde, esta no baixo, a analise correta e $\text{ii}^ø{}^{6}_{5}$.
+Observe que a fundamental e La quando voce empilha as notas em tercas, e La e 2̂ em Sol maior. A qualidade e meio-diminuta, pois as tercas se empilham como 3m--3m--3M, formando um acorde iiø⁷. Como Do, a terca do acorde, esta no baixo, a analise correta e iiø⁶₅.
 
 Para escrever um acorde emprestado a partir de um algarismo romano, certifique-se de _prestar muita atencao a qualidade do algarismo romano_.
 
-La: $\flat\text{VI}$
+La: VI
 
-$\flat\text{VI}$ e construido sobre $\flat\hat{6} $. Determine $\flat\hat{6} $ em La maior, que e Fa natural, entao empilhe tercas na configuracao 3M--3m. A triade resultante contem Fa natural--La--Do natural.
+VI e construido sobre 6̂. Determine 6̂ em La maior, que e Fa natural, entao empilhe tercas na configuracao 3M--3m. A triade resultante contem Fa natural--La--Do natural.
 
 ![](external/images/unit4/mode-mix-writing-a-chord.svg)
 

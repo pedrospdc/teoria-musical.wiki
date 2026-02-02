@@ -2,9 +2,9 @@
 
 Evite quintas paralelas quando as _fundamentais_ das triades estao a uma segunda de distancia, como nos exemplos a seguir:
 
-  1. $\text{ii}^{6}$ para $\text{I}^{6}_{4}$ (veja o primeiro compasso nos exemplos abaixo)
+  1. ii⁶ para I⁶₄ (veja o primeiro compasso nos exemplos abaixo)
 
-  2. $\text{I}$ para $\text{vii}^{\circ}{}^{6}$ (veja o segundo compasso nos exemplos abaixo)
+  2. I para vii°⁶ (veja o segundo compasso nos exemplos abaixo)
 
 ![](external/images/unit8/voiceleading-2nd-betw-roots-bad.svg)
 

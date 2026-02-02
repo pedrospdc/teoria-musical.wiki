@@ -2,7 +2,7 @@
 
 Para descobrir uma relacao acorde-escala para praticamente qualquer acorde, escreva todas as notas do acorde (incluindo extensoes superiores e notas alteradas), depois preencha as tercas com as escolhas mais logicas, _evitando segundas aumentadas e semitons consecutivos_.
 
-No exemplo abaixo, determinamos a escala que melhor se encaixa em $\text{G}{\Delta}^{7}\left(\text{♯11}\right)$ fazendo o seguinte:
+No exemplo abaixo, determinamos a escala que melhor se encaixa em G⁷♯11 fazendo o seguinte:
 
   1. Identificar as notas do acorde
 
@@ -16,7 +16,7 @@ No exemplo abaixo, determinamos a escala que melhor se encaixa em $\text{G}{\Del
 
 Figura 31.10.1. Como Determinar uma Escala para um Acorde
 
-A escala de Sol Lidio e a escala mais correta para tocar sobre $\text{G}{\Delta}^{7}\left(\text{♯11}\right)$.
+A escala de Sol Lidio e a escala mais correta para tocar sobre G⁷♯11.
 
 ###  Principio 31.10.2. Determinando Relacoes Acorde-Escala.
 
@@ -30,24 +30,24 @@ Tabela 31.10.3. Lista de Relacoes Acorde-Escala
 
 ACORDE | ESCALA(S) CORRESPONDENTE(S)
 ---|---
-$\text{C}{\Delta}^{7}$ | Escala de Do maior ou escala de Do Lidio
-$\text{C}{\Delta}^{7}\left(\text{♯11}\right)$ | Escala de Do Lidio
-$\text{C}{\Delta}^{7}\left(\text{♯5}\right)$ | Escala de Do Lidio-Aumentado
-$\text{C}\text{m}^{7}$ | Escala de Do Dorico ou Do menor natural
-$\text{C}^ø{}^{7}$ | Escala de Do Locrio ou Do Locrio ♯2
-$\text{C}^ø{}^{9}$ | Do Locrio ♯2
-$\text{C}^{\circ}{}^{7}$ | Do Octatonica Tom-Semitom
-Cm$\text{}{\Delta}^{7}$ | Do menor melodica ascendente
-Cm$\begin{smallmatrix}6\\\9\end{smallmatrix}$ | Do Dorico ou Do menor melodica ascendente
-$\text{C}^{7}$ | Do Mixolidio
-$\text{C}^{7}\left(\text{♯11}\right)$ | Do Lidio-Dominante
-$\text{C}^{7}\left(\text{♯5}\right)$ | Escala de Do Tons Inteiros
-$\text{C}^{7}\left(\text{♭5}\right)$ | Escala de Do Tons Inteiros
-$\text{C}^{7}\left(\text{♭9}\right)$ | Do Octatonica (Semitom-Tom)
-$\text{C}^{7}\left(\text{♯9}\right)$ | Do Octatonica (Semitom-Tom)
-$\text{C}^{13}\left(\begin{smallmatrix}\text{♯11}\\\\\text{♯9}\end{smallmatrix}\right)$ | Do Octatonica (Semitom-Tom)
-$\text{C}^{7}$alt | Do Diminuta-Tons Inteiros
+C⁷ | Escala de Do maior ou escala de Do Lidio
+C⁷♯11 | Escala de Do Lidio
+C⁷♯5 | Escala de Do Lidio-Aumentado
+Cm⁷ | Escala de Do Dorico ou Do menor natural
+Cø⁷ | Escala de Do Locrio ou Do Locrio ♯2
+Cø⁹ | Do Locrio ♯2
+C°⁷ | Do Octatonica Tom-Semitom
+Cm⁷ | Do menor melodica ascendente
+Cm6/9 | Do Dorico ou Do menor melodica ascendente
+C⁷ | Do Mixolidio
+C⁷♯11 | Do Lidio-Dominante
+C⁷♯5 | Escala de Do Tons Inteiros
+C⁷♭5 | Escala de Do Tons Inteiros
+C⁷♭9 | Do Octatonica (Semitom-Tom)
+C⁷♯9 | Do Octatonica (Semitom-Tom)
+C¹³(♯11, ♯9) | Do Octatonica (Semitom-Tom)
+C⁷alt | Do Diminuta-Tons Inteiros
 
 Esta lista nao e exaustiva. Siga o processo acima ("Como Determinar Relacoes Acorde-Escala") para acordes que nao estejam nesta lista.
 
-Alem disso, frequentemente e importante observar a relacao de um acorde com a tonalidade geral de um tema para determinar a escala apropriada. Por exemplo, o $\text{F}\text{min}^{7}$ no inicio de "All The Things You Are" de Jerome Kern e o acorde $\text{vi}^{7}$ em Lab maior, caso em que seria inadequado tocar Fa Dorico porque o Re♮ conflitaria com o Reb da armadura de clave. Deve-se tocar Fa menor natural (ou Eolio) em vez disso.
+Alem disso, frequentemente e importante observar a relacao de um acorde com a tonalidade geral de um tema para determinar a escala apropriada. Por exemplo, o Fmin⁷ no inicio de "All The Things You Are" de Jerome Kern e o acorde vi⁷ em Lab maior, caso em que seria inadequado tocar Fa Dorico porque o Re♮ conflitaria com o Reb da armadura de clave. Deve-se tocar Fa menor natural (ou Eolio) em vez disso.

@@ -8,8 +8,8 @@ Como a forma de periodo envolve cadencias "mais conclusivas" e "menos conclusiva
 
 _Cadencias Inconclusivas_ | _Cadencias Conclusivas_
 ---|---
-Cadencia de Engano ($\text{V}$-$\text{vi}$) | Cadencia Autentica ($\text{V}$-$\text{I}$)
-Semicadencia (termina em $\text{V}$) | Cadencia Plagal ($\text{IV}$-$\text{I}$)
+Cadencia de Engano (V-vi) | Cadencia Autentica (V-I)
+Semicadencia (termina em V) | Cadencia Plagal (IV-I)
 
 Alem disso, a [cadencia autentica perfeita](PerfectAuthenticCadence.html "Section 13.1: The Perfect Authentic Cadence") (CAP) e mais conclusiva do que a cadencia autentica imperfeita (CAI). Embora a cadencia plagal (CP) ocorra com menos frequencia do que as outras tres cadencias listadas na tabela acima, ela as vezes aparece em posicao fundamental no final de uma frase apos uma cadencia autentica imperfeita (CAI) invertida ter concluido uma frase anterior, com o entendimento de que uma CP em posicao fundamental pode ser considerada mais conclusiva do que uma CAI invertida.
 
@@ -61,7 +61,7 @@ Periodos sao classificados como "paralelos" ou "contrastantes" com base no mater
 
 Os tres exemplos anteriores sao periodos paralelos.
 
-O sinal de apostrofo (') e chamado de "prima" e e usado para mostrar que uma frase e semelhante a uma frase anterior, mas termina com uma cadencia diferente. Portanto, a' e chamado de "a prima" e a'' e chamado de "a duplo prima". Se voce estiver analisando uma peca que requer triplo e quadruplo prima, e mais claro usar $\text{a}^{1}$, $\text{a}^{2}$, $\text{a}^{3}$, e assim por diante.
+O sinal de apostrofo (') e chamado de "prima" e e usado para mostrar que uma frase e semelhante a uma frase anterior, mas termina com uma cadencia diferente. Portanto, a' e chamado de "a prima" e a'' e chamado de "a duplo prima". Se voce estiver analisando uma peca que requer triplo e quadruplo prima, e mais claro usar a¹, a², a³, e assim por diante.
 
 Abaixo esta um exemplo de um periodo contrastante.
 

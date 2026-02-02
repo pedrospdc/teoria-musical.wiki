@@ -14,7 +14,7 @@ Fux enumera diversas regras a serem seguidas para escrever no estilo adequado do
 
   2. Termine em uma oitava ou unissono.
 
-  3. Aproxime-se da oitava ou unissono final por movimento contrario; uma das partes terminara com $\hat{7} $–$\hat{8} $ enquanto a outra termina com $\hat{2} $–$\hat{1} $.
+  3. Aproxime-se da oitava ou unissono final por movimento contrario; uma das partes terminara com 7̂–8̂ enquanto a outra termina com 2̂–1̂.
 
 ![](external/images/unit10/ctrpt-1st-sp-end-6-8.svg)
 

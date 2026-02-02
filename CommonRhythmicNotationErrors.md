@@ -14,7 +14,7 @@ Aqui está o mesmo ritmo notado corretamente. Os tempos fortes fornecem um ponto
 
 ![](external/images/unit1/rhythmic-notation-3.svg)
 
-Em compassos compostos como $\begin{smallmatrix}6\\\8\end{smallmatrix}$, o tempo é a semínima pontuada.
+Em compassos compostos como 6/8, o tempo é a semínima pontuada.
 
 ![](external/images/unit1/rhythmic-notation-4.svg)
 
@@ -24,7 +24,7 @@ A exceção a essa prática de "mostrar os tempos" envolve a síncope, que é co
 
 A síncope ocorre quando notas em tempos fracos e em partes fracas dos tempos são enfatizadas e os tempos fortes próximos são desenfatizados.
 
-Tempos fortes são o primeiro tempo de cada compasso (em $\begin{smallmatrix}2\\\4\end{smallmatrix}$ e $\begin{smallmatrix}3\\\4\end{smallmatrix}$) e os tempos 1 e 3 em $\begin{smallmatrix}4\\\4\end{smallmatrix}$. A síncope _no nível do tempo_ envolve ligaduras que cruzam esses tempos fortes. Os números entre parênteses no exemplo abaixo são tempos obscurecidos pela síncope.
+Tempos fortes são o primeiro tempo de cada compasso (em 2/4 e 3/4) e os tempos 1 e 3 em 4/4. A síncope _no nível do tempo_ envolve ligaduras que cruzam esses tempos fortes. Os números entre parênteses no exemplo abaixo são tempos obscurecidos pela síncope.
 
 ![Síncope no nível do tempo](external/images/unit1/synco-at-beat-level.svg)
 

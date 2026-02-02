@@ -2,7 +2,7 @@
 
 Regras de melodia tem sido incluidas em livros sobre composicao, contraponto e teoria musical ha seculos. O proposito das regras de melodia descritas neste texto e auxiliar na construcao de melodias cantaveis e refletir um resumo da pratica melodica na musica. (Lembre-se de que cada parte em uma composicao SATB e considerada uma melodia.) Como essas regras de melodia sao baseadas estilisticamente nas melodias encontradas nos 371 Corais de J.S. Bach, voce certamente conhecera excecoes que ocorreram na musica composta apos a morte de Bach em 1750.
 
-  1. Notas de tendencia (graus da escala $\hat{2} $, $\hat{4} $, $\hat{6} $ e $\hat{7} $) devem resolver: $\hat{7} $ vai para $\hat{8} $ e, em menor grau, $\hat{4} $ vai para $\hat{3} $ (os graus $\hat{6} $ e $\hat{2} $ devem resolver descendo por grau conjunto)
+  1. Notas de tendencia (graus da escala 2̂, 4̂, 6̂ e 7̂) devem resolver: 7̂ vai para 8̂ e, em menor grau, 4̂ vai para 3̂ (os graus 6̂ e 2̂ devem resolver descendo por grau conjunto)
 
   2. Evite intervalos aumentados
 

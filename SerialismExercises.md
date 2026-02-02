@@ -10,19 +10,19 @@ Dada a forma original da serie dodecafonica em inteiros de altura, escreva as fo
 
 ![](external/images/unit12/PRAC-EXER-12-tone-P7-fill-in.svg)
 
-  1. P$\text{}_{1}$
+  1. P₁
 
 ![](external/images/unit12/blank-treb-clef-staff.svg)
 
-  2. R$\text{}_{4}$
+  2. R₄
 
 ![](external/images/unit12/blank-bass-clef-staff.svg)
 
-  3. I$\text{}_{8}$
+  3. I₈
 
 ![](external/images/unit12/blank-treb-clef-staff.svg)
 
-  4. RI$\text{}_{10}$
+  4. RI₁₀
 
 ![](external/images/unit12/blank-bass-clef-staff.svg)
 
@@ -58,11 +58,11 @@ Dada a forma original de uma serie dodecafonica, identifique as formas da serie 
 
 Resposta.
 
-  1. RI$\text{}_{10}$
+  1. RI₁₀
 
-  2. I$\text{}_{1}$
+  2. I₁
 
-  3. R$\text{}_{5}$
+  3. R₅
 
 ### Grupo de Exercicios.
 
@@ -70,7 +70,7 @@ Serialismo: Dia Dois
 
 #### 3.
 
-Construa uma matriz 12 por 12 para a forma original da seguinte serie dodecafonica, dada em inteiros de altura: 3, 7, 11, 1, 5, 0, 2, 10, 6, 4, 8, 9. Inclua rotulos para todas as formas da serie incluindo todos os niveis de transposicao (P$\text{}_{0}$, R$\text{}_{3}$, I$\text{}_{8}$, RI$\text{}_{6}$, etc.). _Use nomes de notas na matriz_, nao inteiros.
+Construa uma matriz 12 por 12 para a forma original da seguinte serie dodecafonica, dada em inteiros de altura: 3, 7, 11, 1, 5, 0, 2, 10, 6, 4, 8, 9. Inclua rotulos para todas as formas da serie incluindo todos os niveis de transposicao (P₀, R₃, I₈, RI₆, etc.). _Use nomes de notas na matriz_, nao inteiros.
 
 Tabela 34.7.1.
 
@@ -94,25 +94,25 @@ Resposta.
 
 Tabela 34.7.2. Matriz Dodecafonica
 
-| I$\text{}_{3}$↓ | I$\text{}_{7}$↓ | I$\text{}_{11}$↓ | I$\text{}_{1}$↓ | I$\text{}_{5}$↓ | I$\text{}_{0}$↓ | I$\text{}_{2}$↓ | I$\text{}_{10}$↓ | I$\text{}_{6}$↓ | I$\text{}_{4}$↓ | I$\text{}_{8}$↓ | I$\text{}_{9}$↓ |
+| I₃↓ | I₇↓ | I₁₁↓ | I₁↓ | I₅↓ | I₀↓ | I₂↓ | I₁₀↓ | I₆↓ | I₄↓ | I₈↓ | I₉↓ |
 ---|---|---|---|---|---|---|---|---|---|---|---|---|---
-P$\text{}_{3}$→ | E♭ | G | B | C♯ | F | C | D | B♭ | G♭ | E | G♯ | A | ←R$\text{}_{3}$
-P$\text{}_{11}$→ | B | D♯ | G | A | C♯ | G♯ | A♯ | F♯ | D | C | E | F | ←R$\text{}_{11}$
-P$\text{}_{7}$→ | G | B | D♯ | F | A | E | F♯ | D | B♭ | A♭ | C | D♭ | ←R$\text{}_{7}$
-P$\text{}_{5}$→ | F | A | C♯ | E♭ | G | D | E | C | A♭ | G♭ | B♭ | B | ←R$\text{}_{5}$
-P$\text{}_{1}$→ | D♭ | F | A | B | E♭ | B♭ | C | A♭ | E | D | G♭ | G | ←R$\text{}_{1}$
-P$\text{}_{6}$→ | G♭ | B♭ | D | E | A♭ | E♭ | F | D♭ | A | G | B | C | ←R$\text{}_{6}$
-P$\text{}_{4}$→ | E | G♯ | C | D | G♭ | D♭ | E♭ | B | G | F | A | B♭ | ←R$\text{}_{4}$
-P$\text{}_{8}$→ | A♭ | C | E | G♭ | B♭ | F | G | E♭ | B | A | D♭ | D | ←R$\text{}_{8}$
-P$\text{}_{0}$→ | C | E | A♭ | B♭ | D | A | B | G | E♭ | D♭ | F | G♭ | ←R$\text{}_{0}$
-P$\text{}_{2}$→ | D | F♯ | A♯ | C | E | B | D♭ | A | F | E♭ | G | A♭ | ←R$\text{}_{2}$
-P$\text{}_{10}$→ | B♭ | D | G♭ | A♭ | C | G | A | F | D♭ | B | D♯ | E | ←R$\text{}_{10}$
-P$\text{}_{9}$→ | A | C♯ | F | G | B | F♯ | A♭ | E | C | B♭ | D | E♭ | ←R$\text{}_{9}$
-| ↑RI$\text{}_{3}$ | ↑RI$\text{}_{7}$ | ↑RI$\text{}_{11}$ | ↑RI$\text{}_{1}$ | ↑RI$\text{}_{5}$ | ↑RI$\text{}_{0}$ | ↑RI$\text{}_{2}$ | ↑RI$\text{}_{10}$ | ↑RI$\text{}_{6}$ | ↑RI$\text{}_{4}$ | ↑RI$\text{}_{8}$ | ↑RI$\text{}_{9}$ |
+P₃→ | E♭ | G | B | C♯ | F | C | D | B♭ | G♭ | E | G♯ | A | ←R₃
+P₁₁→ | B | D♯ | G | A | C♯ | G♯ | A♯ | F♯ | D | C | E | F | ←R₁₁
+P₇→ | G | B | D♯ | F | A | E | F♯ | D | B♭ | A♭ | C | D♭ | ←R₇
+P₅→ | F | A | C♯ | E♭ | G | D | E | C | A♭ | G♭ | B♭ | B | ←R₅
+P₁→ | D♭ | F | A | B | E♭ | B♭ | C | A♭ | E | D | G♭ | G | ←R₁
+P₆→ | G♭ | B♭ | D | E | A♭ | E♭ | F | D♭ | A | G | B | C | ←R₆
+P₄→ | E | G♯ | C | D | G♭ | D♭ | E♭ | B | G | F | A | B♭ | ←R₄
+P₈→ | A♭ | C | E | G♭ | B♭ | F | G | E♭ | B | A | D♭ | D | ←R₈
+P₀→ | C | E | A♭ | B♭ | D | A | B | G | E♭ | D♭ | F | G♭ | ←R₀
+P₂→ | D | F♯ | A♯ | C | E | B | D♭ | A | F | E♭ | G | A♭ | ←R₂
+P₁₀→ | B♭ | D | G♭ | A♭ | C | G | A | F | D♭ | B | D♯ | E | ←R₁₀
+P₉→ | A | C♯ | F | G | B | F♯ | A♭ | E | C | B♭ | D | E♭ | ←R₉
+| ↑RI₃ | ↑RI₇ | ↑RI₁₁ | ↑RI₁ | ↑RI₅ | ↑RI₀ | ↑RI₂ | ↑RI₁₀ | ↑RI₆ | ↑RI₄ | ↑RI₈ | ↑RI₉ |
 
 #### 4.
 
-Para o trecho a seguir, determine P$\text{}_{5}$ e identifique cada forma e apresentacao da serie. Este exemplo contem sobreposicao.
+Para o trecho a seguir, determine P₅ e identifique cada forma e apresentacao da serie. Este exemplo contem sobreposicao.
 
 ![](external/images/unit12/PRAC-EXER-12-tone-excerpt-for-analysis.svg)
 

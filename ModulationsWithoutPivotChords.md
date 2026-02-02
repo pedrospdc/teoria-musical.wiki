@@ -36,7 +36,7 @@ Na modulacao direta, os compositores nao fazem nenhuma tentativa de conectar dua
 
 Na modulacao por nota comum, dois acordes sao conectados por meio de uma unica nota para fazer a ponte entre duas tonalidades.
 
-No exemplo a seguir, a nota Do sustenido atua como uma dobrадица entre um acorde de Do sustenido Maior ($\text{V}$ em Fa sustenido menor) e um acorde de La com setima da dominante ($\text{V}^{7}$ em Re Maior).
+No exemplo a seguir, a nota Do sustenido atua como uma dobrадица entre um acorde de Do sustenido Maior (V em Fa sustenido menor) e um acorde de La com setima da dominante (V⁷ em Re Maior).
 
 ![](external/images/unit5/mod-CT-beeth-2-A.svg)
 
@@ -46,7 +46,7 @@ No exemplo a seguir, a nota Do sustenido atua como uma dobrадица entre um a
 
 Figura 22.7.4. Beethoven, Sinfonia No. 2 em Re Maior, Op. 36, I. (1801-1802)
 
-No proximo exemplo, a nota La atua como uma dobradica entre um acorde de La Maior ($\text{V}$ em Re menor) e um acorde de Fa Maior ($\text{I}$ em Fa Maior).
+No proximo exemplo, a nota La atua como uma dobradica entre um acorde de La Maior (V em Re menor) e um acorde de Fa Maior (I em Fa Maior).
 
 ![](external/images/unit5/mod-CT-schubert-898-A.svg)
 
@@ -68,7 +68,7 @@ Qualquer triade maior ou menor tera quatro mediantes cromaticas, como mostrado n
 
 Figura 22.7.7. Mediantes cromaticas das triades de Do Maior e Do menor
 
-Abaixo estao exemplos de mediantes cromaticas que nao envolvem modulacao. Na verdade, a progressao nos tres exemplos a seguir e encontrada no ultimo compasso da [Figura 22.7.7](ModulationsWithoutPivotChords.html#chromatic-mediants "Figura 22.7.7"), a progressao de $\text{i}$ para $\flat\text{vi}$ (mostrada como Dom para Labm no exemplo acima).
+Abaixo estao exemplos de mediantes cromaticas que nao envolvem modulacao. Na verdade, a progressao nos tres exemplos a seguir e encontrada no ultimo compasso da [Figura 22.7.7](ModulationsWithoutPivotChords.html#chromatic-mediants "Figura 22.7.7"), a progressao de i para vi (mostrada como Dom para Labm no exemplo acima).
 
 ![](external/images/unit5/mod-CT-chrom-med-tarnhelm.svg)
 
@@ -90,7 +90,7 @@ A modulacao tambem pode ser realizada por sequencia. Em uma modulacao sequencial
 
 Figura 22.7.11. Beethoven, Sonata para Piano Op. 2, No. 1, III. (1795)
 
-No exemplo a seguir, uma ideia em Do Maior e repetida um tom acima em Re Maior, depois mais um tom acima em Mi menor, antes de chegar a um acorde de Fa sustenido$\text{}^{\circ}{}$, um acorde com funcao de dominante em Sol Maior.
+No exemplo a seguir, uma ideia em Do Maior e repetida um tom acima em Re Maior, depois mais um tom acima em Mi menor, antes de chegar a um acorde de Fa sustenido°, um acorde com funcao de dominante em Sol Maior.
 
 ![](external/images/unit5/mod-seq-K314-A.svg)
 

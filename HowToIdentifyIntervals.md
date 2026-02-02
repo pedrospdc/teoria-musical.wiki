@@ -21,6 +21,6 @@ Numero de semitons | Nome do intervalo | Numero de semitons | Nome do intervalo
 5 | 4J | 11 | M7
 6 | Tritono* | 12 | 8J
 
-* Um "tritono" e um nome generico para uma quarta aumentada ($\text{}{+}$4) ou quinta diminuta ($\text{}^{\circ}{}$5). Esses dois intervalos sao enarmonicos. [Intervalos Aumentados e Diminutos](AugmentedAndDiminishedIntervals.html "Secao 5.5: Intervalos Aumentados e Diminutos") sao discutidos mais adiante neste capitulo.
+* Um "tritono" e um nome generico para uma quarta aumentada (+4) ou quinta diminuta (°5). Esses dois intervalos sao enarmonicos. [Intervalos Aumentados e Diminutos](AugmentedAndDiminishedIntervals.html "Secao 5.5: Intervalos Aumentados e Diminutos") sao discutidos mais adiante neste capitulo.
 
 ![](external/images/unit1/interval-ID-by-counting-half-steps.svg)

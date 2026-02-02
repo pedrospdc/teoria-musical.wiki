@@ -1,6 +1,6 @@
 ##  Secao 33.3 Forma Prima
 
-Enquanto a forma normal lida com as alturas exatas como ocorrem na musica, a forma prima e geralmente uma transposicao e possivelmente uma inversao da forma normal para sua forma mais essencial, da mesma maneira que uma triade de Mib maior em segunda inversao pertence a categoria "triade maior", ou um Sol$\text{}^{7}$/Fa pertence a ideia mais geral de "acorde de setima de dominante". Talvez por causa da primazia do Do na teoria musical -- muitas ideias sao demonstradas em sua relacao com a escala de Do maior -- todas as formas primas sao transpostas para e comecam em Do (inteiro de altura 0).
+Enquanto a forma normal lida com as alturas exatas como ocorrem na musica, a forma prima e geralmente uma transposicao e possivelmente uma inversao da forma normal para sua forma mais essencial, da mesma maneira que uma triade de Mib maior em segunda inversao pertence a categoria "triade maior", ou um Sol⁷/Fa pertence a ideia mais geral de "acorde de setima de dominante". Talvez por causa da primazia do Do na teoria musical -- muitas ideias sao demonstradas em sua relacao com a escala de Do maior -- todas as formas primas sao transpostas para e comecam em Do (inteiro de altura 0).
 
 A seguir esta o processo para determinar a forma prima.
 

@@ -30,7 +30,7 @@ Inteiro: | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11
 
 Pode ser util lembrar que a triade de Do maior (Do, Mi e Sol) consiste nos inteiros 0, 4 e 7.
 
-A notacao inteira de alturas implica que assumimos equivalencia enarmonica das notas. Por exemplo, Re, Do dobrado sustenido e Mi dobrado bemol sao todos representados como o inteiro de altura 2. Tambem assumimos equivalencia de oitava, que por sua vez pressupoe a nocao de classe de altura. Quando dizemos que a primeira sinfonia de Beethoven esta em Do, nao nos referimos a nenhum Do especifico ($\text{C}_{1}$, $\text{C}_{2}$, $\text{C}_{3}$, etc.), mas ao conceito de classe de altura Do, que inclui todos e quaisquer Dos. Portanto, voce rotularia a nota Do como classe de altura 0, independentemente do registro em que ela ocorra.
+A notacao inteira de alturas implica que assumimos equivalencia enarmonica das notas. Por exemplo, Re, Do dobrado sustenido e Mi dobrado bemol sao todos representados como o inteiro de altura 2. Tambem assumimos equivalencia de oitava, que por sua vez pressupoe a nocao de classe de altura. Quando dizemos que a primeira sinfonia de Beethoven esta em Do, nao nos referimos a nenhum Do especifico (C₁, C₂, C₃, etc.), mas ao conceito de classe de altura Do, que inclui todos e quaisquer Dos. Portanto, voce rotularia a nota Do como classe de altura 0, independentemente do registro em que ela ocorra.
 
 ###  Subsecao 33.1.3 Notacao Inteira para Intervalos
 

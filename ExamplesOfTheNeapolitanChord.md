@@ -4,7 +4,7 @@
 
 Figura 20.2.1. Beethoven, Sonata ao Luar, Op. 27, No. 2, I (1802)
 
-Para comparacao, toque o exemplo acima da Sonata ao Luar e experimente outros acordes pre-dominantes em seu lugar, como $\text{iv}$ ($\text{F}^♯{}\text{m}$) ou $\text{ii}^{\circ}{}^{6}$ ($\text{D}^♯{}^{\circ}{}/\text{F}^{♯}$), observando a diferenca no efeito.
+Para comparacao, toque o exemplo acima da Sonata ao Luar e experimente outros acordes pre-dominantes em seu lugar, como iv (F♯m) ou ii°⁶ (D♯°/F♯), observando a diferenca no efeito.
 
 O proximo exemplo e um tema de filme muito conhecido.
 
@@ -12,7 +12,7 @@ O proximo exemplo e um tema de filme muito conhecido.
 
 Figura 20.2.2. John Williams, Os Cacadores da Arca Perdida, "Marcha dos Cacadores" (1981)
 
-Assim como no exemplo da Sonata ao Luar, experimente outros acordes pre-dominantes (como $\text{IV}$, $\text{iv}$ ou $\text{ii}^ø{}^{6}_{5}$) no lugar do acorde napolitano no exemplo acima, e observe a diferenca no efeito.
+Assim como no exemplo da Sonata ao Luar, experimente outros acordes pre-dominantes (como IV, iv ou iiø⁶₅) no lugar do acorde napolitano no exemplo acima, e observe a diferenca no efeito.
 
 O proximo exemplo mostra a progressao harmonica do tema principal dos filmes recentes de Star Trek.
 

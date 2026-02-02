@@ -24,7 +24,7 @@ Resposta.
 
 Mozart, A Flauta Magica, "Ein Madchen oder Weibchen":
 
-  * Acordes: $\text{I}$-$\text{V}$, $\text{V}$-$\text{I}$
+  * Acordes: I-V, V-I
 
   * Cadencias: SC, CAP
 
@@ -50,7 +50,7 @@ Resposta.
 
 Mozart, Sonata para Piano K. 333, I:
 
-  * Acordes: $\text{vii}^{\circ}{}$-$\text{I}$, $\text{vi}$-$\text{V}$, $\text{vii}^{\circ}{}$-$\text{I}$, $\text{V}$-$\text{I}$
+  * Acordes: vii°-I, vi-V, vii°-I, V-I
 
   * Cadencias: CAI, SC, CAI, CAP
 
@@ -74,7 +74,7 @@ Resposta.
 
 Dede, Chicago:
 
-  * Acordes: $\text{V}$, $\text{V}$, $\text{V}$, $\text{V}$-$\text{I}$
+  * Acordes: V, V, V, V-I
 
   * Cadencias: SC, SC, SC, CAP
 

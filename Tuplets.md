@@ -6,7 +6,7 @@ Uma semínima divide-se naturalmente em duas colcheias ou quatro semicolcheias. 
 
 ![Um exemplo com tercinas, quintinas e sextinas](external/images/unit1/tuplets.svg)
 
-Se você compõe uma peça musical que naturalmente possui uma divisão ternária do tempo, deve usar $\begin{smallmatrix}6\\\8\end{smallmatrix}$, $\begin{smallmatrix}9\\\8\end{smallmatrix}$ ou $\begin{smallmatrix}12\\\8\end{smallmatrix}$, dependendo do número de tempos em cada compasso.
+Se você compõe uma peça musical que naturalmente possui uma divisão ternária do tempo, deve usar 6/8, 9/8 ou 12/8, dependendo do número de tempos em cada compasso.
 
 ![](external/images/unit1/triplets-in-2-4.svg)
 

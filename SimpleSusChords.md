@@ -18,4 +18,4 @@ Aqui esta um exemplo musical com um acorde sus2.
 
 Figura 6.5.2. Sara Bareilles, "Love Song"
 
-Nao inverteremos acordes sus neste texto. Em um capitulo posterior, ha [uma secao sobre acordes sus mais sofisticados](ChordLabels.html#sus-chord-examples "Figura 31.4.6") como $\text{C}^{9}\text{sus}$ e $\text{C}^{7}\text{sus}\left(\text{♭9}\right)$.
+Nao inverteremos acordes sus neste texto. Em um capitulo posterior, ha [uma secao sobre acordes sus mais sofisticados](ChordLabels.html#sus-chord-examples "Figura 31.4.6") como C⁹sus e C⁷sus♭9.

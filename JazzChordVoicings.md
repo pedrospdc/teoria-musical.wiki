@@ -26,7 +26,7 @@ Nesta secao examinaremos duas categorias de voicings.
 
 ![](external/images/unit11/jazz-voicings-spread-and-close.svg)
 
-Alguns acordes (como acordes sus) nao tem 3a, e alguns nao tem 7a (como C$\text{}^{6}$ ou C$\begin{smallmatrix}6\\\9\end{smallmatrix}$). Nesses casos, disponha o sus4 como voce faria com a 3a, e da mesma forma disponha a 6a como faria com a 7a.
+Alguns acordes (como acordes sus) nao tem 3a, e alguns nao tem 7a (como C⁶ ou C6/9). Nesses casos, disponha o sus4 como voce faria com a 3a, e da mesma forma disponha a 6a como faria com a 7a.
 
 ![](external/images/unit11/jazz-voicing-sus-and-69.svg)
 

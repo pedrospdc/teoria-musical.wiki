@@ -8,7 +8,7 @@ No exemplo acima, uma m6 se inverte para uma M3. Isso e verdade para todas as no
 
 ![](external/images/unit1/interval-inversions-on-staff.svg)
 
-Note que o simbolo $\text{}^{\circ}{}$ representa "diminuto" (um semitom menor que justo ou menor) e o simbolo $\text{}{+}$ representa "aumentado" (um semitom maior que justo ou maior).
+Note que o simbolo ° representa "diminuto" (um semitom menor que justo ou menor) e o simbolo + representa "aumentado" (um semitom maior que justo ou maior).
 
 Abaixo esta uma tabela de como os intervalos se invertem.
 

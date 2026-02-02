@@ -32,4 +32,4 @@ Figura 26.8.4. J.S. Bach, Coral 106, "Jesu Leiden, Pein und Tod", BWV 245
 
 Figura 26.8.5. Palestrina, Missa Aeterna Christi Munera, Sanctus
 
-Observe que voce nunca deve dobrar a terca do acorde de V porque ela e a sensivel ($\hat{7} $).
+Observe que voce nunca deve dobrar a terca do acorde de V porque ela e a sensivel (7̂).

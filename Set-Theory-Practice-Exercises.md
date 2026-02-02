@@ -67,13 +67,13 @@ Dia Tres
 
 #### 3.
 
-Transposicao (T$\text{}_{n}$) de Conjuntos. Transponha os seguintes conjuntos conforme especificado.
+Transposicao (Tₙ) de Conjuntos. Transponha os seguintes conjuntos conforme especificado.
 
-  1. Transponha [3, 6, 7] em T$\text{}_{2}$: [  , ,  ]
+  1. Transponha [3, 6, 7] em T₂: [  , ,  ]
 
-  2. Transponha [2, 4, 8, 9] em T$\text{}_{7}$: [  , ,  ,  ]
+  2. Transponha [2, 4, 8, 9] em T₇: [  , ,  ,  ]
 
-  3. Transponha [1, 2, 4, 7, 8] em T$\text{}_{9}$: [  , ,  ,  ,  ]
+  3. Transponha [1, 2, 4, 7, 8] em T₉: [  , ,  ,  ,  ]
 
 Resposta.
 
@@ -85,13 +85,13 @@ Resposta.
 
 #### 4.
 
-Inversao (T$\text{}_{n}$I) de Conjuntos. Inverta os seguintes conjuntos. Escreva suas respostas em forma normal.
+Inversao (TₙI) de Conjuntos. Inverta os seguintes conjuntos. Escreva suas respostas em forma normal.
 
-  1. Inverta [7, 10, 11] em T$\text{}_{0}$I: [  , ,  ]
+  1. Inverta [7, 10, 11] em T₀I: [  , ,  ]
 
-  2. Inverta [0, 2, 4] em T$\text{}_{4}$I: [  , ,  ]
+  2. Inverta [0, 2, 4] em T₄I: [  , ,  ]
 
-  3. Inverta [4, 6, 10, 11] em T$\text{}_{9}$I: [  , ,  ,  ]
+  3. Inverta [4, 6, 10, 11] em T₉I: [  , ,  ,  ]
 
 Resposta.
 
@@ -105,19 +105,19 @@ Resposta.
 
 Especifique o intervalo de inversao do primeiro conjunto para o segundo conjunto.
 
-  1. [2, 4, 7] inverte-se para [3, 6, 8] em qual T$\text{}_{n}$I?
+  1. [2, 4, 7] inverte-se para [3, 6, 8] em qual TₙI?
 
-  2. [1, 2, 4, 7] inverte-se para [4, 7, 9, 10] em qual T$\text{}_{n}$I?
+  2. [1, 2, 4, 7] inverte-se para [4, 7, 9, 10] em qual TₙI?
 
-  3. [6, 7, 10, 1, 2] inverte-se para [3, 4, 7, 10, 11] em qual T$\text{}_{n}$I?
+  3. [6, 7, 10, 1, 2] inverte-se para [3, 4, 7, 10, 11] em qual TₙI?
 
 Resposta.
 
-  1. T$\text{}_{10}$I
+  1. T₁₀I
 
-  2. T$\text{}_{11}$I
+  2. T₁₁I
 
-  3. T$\text{}_{5}$I
+  3. T₅I
 
 Clique [aqui para baixar a primeira tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_61.pdf)
 

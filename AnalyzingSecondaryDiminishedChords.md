@@ -12,4 +12,4 @@ O acorde em questao e um acorde de setima meio-diminuto de Sol# na primeira inve
 
 ![](external/images/unit4/sec-dim-analyzing-root-up-m2.svg)
 
-Este $\text{G}^♯{}^ø{}^{7}/\text{B}$ e analisado como $\text{vii}^ø{}^{6}_{5}/\text{V}$ em Re maior.
+Este G♯ø⁷/B e analisado como viiø⁶₅/V em Re maior.

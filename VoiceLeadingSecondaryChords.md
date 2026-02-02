@@ -10,10 +10,10 @@ Ao conduzir as vozes de acordes secundarios, segue-se em grande parte as regras 
 
 ![](external/images/unit9/vl-secondary-consecutive-7th.svg)
 
-  3. Siga o [principio](SpecialResolutionOfVII7.html "Secao 27.4: A Resolucao Especial de vii$\text{}^{\circ}{}^{7}$ (e vii$\text{}^ø{}^{7}$)") para resolver $\text{vii}^{\circ}{}^{7}$ e $\text{vii}^ø{}^{7}$ ao lidar com acordes secundarios de $\text{vii}^{\circ}{}^{7}$ e $\text{vii}^ø{}^{7}$.
+  3. Siga o [principio](SpecialResolutionOfVII7.html "Secao 27.4: A Resolucao Especial de vii°⁷ (e viiø⁷)") para resolver vii°⁷ e viiø⁷ ao lidar com acordes secundarios de vii°⁷ e viiø⁷.
 
 ![](external/images/unit9/vl-secondary-resolving-viio7.svg)
 
-     1. Uma excecao importante ocorre quando $\text{vii}^{\circ}{}^{7}/\text{V}$ ou $\text{vii}^ø{}^{7}/\text{V}$ resolve para V. Se a melodia exige que a setima do acorde seja disposta acima da terca do acorde, resolva o exemplo escrevendo quintas paralelas (desiguais) em vez de dobrar a sensivel, o que e considerado menos aceitavel.
+     1. Uma excecao importante ocorre quando vii°⁷/V ou viiø⁷/V resolve para V. Se a melodia exige que a setima do acorde seja disposta acima da terca do acorde, resolva o exemplo escrevendo quintas paralelas (desiguais) em vez de dobrar a sensivel, o que e considerado menos aceitavel.
 
 ![](external/images/unit9/vl-secondary-resolving-viio7-exception.svg)

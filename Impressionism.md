@@ -4,7 +4,7 @@ O impressionismo esta associado a Claude Debussy e Maurice Ravel na Franca, Otto
 
   1. _Uso de modos._ Compositores como Debussy e Ravel por vezes escreviam nos modos eclesiasticos (Frigio, Lidio, etc. -- veja [Escalas](JazzScales.html#TableOfScales "Subsecao 31.9.3: Tabela de Escalas")) como alternativa a musica altamente cromatica de Richard Wagner (ouca o influente [Preludio do Ato I](https://youtu.be/ghjz6D34HPQ) de Tristao e Isolda de Wagner).
 
-     1. O primeiro movimento do Quarteto de Cordas em Sol menor, Op. 10, de Debussy, comeca no modo Frigio. Observe que o acorde de setima que ocorre sobre o $\hat{5} $ grau da escala e meio-diminuto no modo Frigio. (O penultimo acorde neste exemplo nao esta no modo Frigio.)
+     1. O primeiro movimento do Quarteto de Cordas em Sol menor, Op. 10, de Debussy, comeca no modo Frigio. Observe que o acorde de setima que ocorre sobre o 5̂ grau da escala e meio-diminuto no modo Frigio. (O penultimo acorde neste exemplo nao esta no modo Frigio.)
 
 ![](external/images/unit12/impress-deb-strqt-phryg.svg)
 
@@ -26,12 +26,12 @@ Figura 32.1.3. Ravel, Trio com Piano, I.
 Figura 32.1.4. Ravel, Trio com Piano, I.
   2. _Uso de extensoes superiores nos acordes_. Debussy e Ravel utilizavam acordes contendo nonas, decimas primeiras e decimas terceiras, por vezes com alteracoes cromaticas dessas extensoes superiores.
 
-     1. No compasso 15 de "Clair de lune" da Suite bergamasque de Debussy, Debussy utiliza um acorde de $\text{E}^♭{}\text{m}^{9}$ com a nona do acorde na melodia.
+     1. No compasso 15 de "Clair de lune" da Suite bergamasque de Debussy, Debussy utiliza um acorde de E♭m⁹ com a nona do acorde na melodia.
 
 ![](external/images/unit12/impress-deb-clair-de-lune.svg)
 
 Figura 32.1.5. Debussy, Suite bergamasque, III. Clair de lune
-     2. O compasso 8 de "La Puerta del Vino" do Livro II dos Preludes de Debussy contem um $\text{D}^♭{}^{7}$ na mao esquerda com as notas na mao direita alternando entre a #9 e a b9.
+     2. O compasso 8 de "La Puerta del Vino" do Livro II dos Preludes de Debussy contem um D♭⁷ na mao esquerda com as notas na mao direita alternando entre a #9 e a b9.
 
 ![](external/images/unit12/impress-deb-puerta-1.svg)
 

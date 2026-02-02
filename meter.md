@@ -12,13 +12,13 @@ Se os tempos são normalmente divididos em duas partes, a métrica é descrita c
 
 ![Exemplos de fórmulas de compasso com métrica binária simples, ternária simples e quaternária simples](external/images/unit1/simple-meters.svg)
 
-A fórmula de compasso $\begin{smallmatrix}2\\\8\end{smallmatrix}$ é "binário simples." A fórmula de compasso $\begin{smallmatrix}3\\\2\end{smallmatrix}$ é "ternário simples." Por fim, $\begin{smallmatrix}4\\\4\end{smallmatrix}$ é "quaternário simples."
+A fórmula de compasso 2/8 é "binário simples." A fórmula de compasso 3/2 é "ternário simples." Por fim, 4/4 é "quaternário simples."
 
 Ao descrever a métrica, dizemos como o tempo é dividido antes do número de tempos no compasso.
 
 ![Gráfico mostrando que "simples" e "composto" vêm antes de "binário", "ternário" ou "quaternário"](external/images/unit1/meter-explanation.svg)
 
-Nos compassos compostos, o número inferior especifica _a subdivisão do tempo_. A figura de valor do tempo é uma nota pontuada. Dizemos que $\begin{smallmatrix}6\\\16\end{smallmatrix}$ é "binário composto" porque possui dois tempos. A fórmula de compasso $\begin{smallmatrix}6\\\8\end{smallmatrix}$ também é binária composta. Fórmulas de compasso compostas têm um número superior maior que quatro e divisível por 3 (6, 9, 12).
+Nos compassos compostos, o número inferior especifica _a subdivisão do tempo_. A figura de valor do tempo é uma nota pontuada. Dizemos que 6/16 é "binário composto" porque possui dois tempos. A fórmula de compasso 6/8 também é binária composta. Fórmulas de compasso compostas têm um número superior maior que quatro e divisível por 3 (6, 9, 12).
 
 ![Exemplo mostrando fórmulas de compasso com métrica composta, como 6/16, 9/8 e 12/4](external/images/unit1/compound-meters.svg)
 

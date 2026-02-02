@@ -2,7 +2,7 @@
 
 ###  Subsecao 9.3.1 II-V-I
 
-A progressao "$\text{ii}$–$\text{V}$–$\text{I}$" pode ser encontrada em muitas pecas musicais de todos os estilos -- classico, popular, mas especialmente jazz, ja que o Great American Songbook (cancoes populares das decadas de 1930, 40 e 50) sobre o qual o repertorio de jazz e construido contem muitos exemplos dessa progressao.
+A progressao "ii–V–I" pode ser encontrada em muitas pecas musicais de todos os estilos -- classico, popular, mas especialmente jazz, ja que o Great American Songbook (cancoes populares das decadas de 1930, 40 e 50) sobre o qual o repertorio de jazz e construido contem muitos exemplos dessa progressao.
 
 ![](external/images/unit2/harmony-ii-V-I-A-train.svg)
 
@@ -20,21 +20,21 @@ Figura 9.3.3. Herman Hupfeld, "As Time Goes By" (1931)
 
 Essa progressao pode ocorrer de uma das tres formas (ou ordenacoes) a seguir:
 
-  * $\text{vi}$–$\text{ii}$–$\text{V}$–$\text{I}$
+  * vi–ii–V–I
 
-  * $\text{I}$–$\text{vi}$–$\text{ii}$–$\text{V}$
+  * I–vi–ii–V
 
-  * $\text{ii}$–$\text{V}$–$\text{I}$–$\text{vi}$
+  * ii–V–I–vi
 
 Pode-se pensar nessas reordenacoes como rotacoes, conforme mostrado no exemplo abaixo.
 
 ![Rotacoes da progressao vi-ii-V-I](external/images/unit2/harmony-vi-ii-V-I-rotations-diagram.svg)
 
-Figura 9.3.4. Rotacoes da progressao $\text{vi}$–$\text{ii}$–$\text{V}$–$\text{I}$
+Figura 9.3.4. Rotacoes da progressao vi–ii–V–I
 
 ####  Subsubsecao 9.3.2.1 vi-ii-V-I
 
-A progressao $\text{vi}$–$\text{ii}$–$\text{V}$–$\text{I}$ contem os ultimos quatro acordes da progressao do ciclo de quintas.
+A progressao vi–ii–V–I contem os ultimos quatro acordes da progressao do ciclo de quintas.
 
 ![](external/images/unit2/harmony-vi-ii-V-I-all-the-things.svg)
 
@@ -48,7 +48,7 @@ Figura 9.3.6. Soren Rasted, Claus Norreen, Rene Diff e Lene Nystrom, "Barbie Gir
 
 ####  Subsubsecao 9.3.2.2 I-vi-ii-V
 
-Aqui estao exemplos da progressao $\text{I}$–$\text{vi}$–$\text{ii}$–$\text{V}$, as vezes chamada de [progressao dos anos 1950](HarmonicFunction.html#I-vi-IV-V "Subsubsecao 9.4.4.1: I-vi-IV-V") por sua prevalencia durante essa decada, embora essa progressao tambem tenha sido amplamente usada nas decadas de 1930 e 40.
+Aqui estao exemplos da progressao I–vi–ii–V, as vezes chamada de [progressao dos anos 1950](HarmonicFunction.html#I-vi-IV-V "Subsubsecao 9.4.4.1: I-vi-IV-V") por sua prevalencia durante essa decada, embora essa progressao tambem tenha sido amplamente usada nas decadas de 1930 e 40.
 
 ![](external/images/unit2/harmony-vi-ii-V-I-blue-moon.svg)
 
@@ -66,7 +66,7 @@ Figura 9.3.9. Frankie Lymon, Herman Santiago, Jimmy Merchant, "Why Do Fools Fall
 
 ####  Subsubsecao 9.3.2.3 ii-V-I-vi
 
-Abaixo esta um exemplo da progressao $\text{ii}$–$\text{V}$–$\text{I}$–$\text{vi}$. Neste exemplo, o acorde de $\text{vi}$ funciona como um elo entre a cadencia $\text{V}$–$\text{I}$ no meio da frase e o acorde de $\text{ii}$ no inicio da frase seguinte. Essa atividade harmonica apos a chegada ao acorde de $\text{I}$ e como um "turnaround" no jazz. [Discutimos turnarounds com mais detalhes em um capitulo posterior sobre harmonia de jazz](StandardChordProgressions.html#turnaround-progression "Subsecao 31.8.2: III-VI-II-V").
+Abaixo esta um exemplo da progressao ii–V–I–vi. Neste exemplo, o acorde de vi funciona como um elo entre a cadencia V–I no meio da frase e o acorde de ii no inicio da frase seguinte. Essa atividade harmonica apos a chegada ao acorde de I e como um "turnaround" no jazz. [Discutimos turnarounds com mais detalhes em um capitulo posterior sobre harmonia de jazz](StandardChordProgressions.html#turnaround-progression "Subsecao 31.8.2: III-VI-II-V").
 
 ![](external/images/unit2/harmony-vi-ii-V-I-stranger-in-paradise.svg)
 
@@ -76,19 +76,19 @@ Se voce assistir a este video no YouTube, vera brevemente a parte do contrabaixo
 
 ###  Subsecao 9.3.3 III-VI-II-V
 
-O segmento de ciclo de quintas $\text{iii}$–$\text{vi}$–$\text{ii}$–$\text{V}$ as vezes e repetido (ou colocado em loop) dentro de uma cancao.
+O segmento de ciclo de quintas iii–vi–ii–V as vezes e repetido (ou colocado em loop) dentro de uma cancao.
 
 ![](external/images/unit2/harmony-iii-vi-ii-V-greatest-love.svg)
 
 Figura 9.3.11. Michael Masser e Linda Creed, "Greatest Love of All" (1977)
 
-As vezes, essa progressao e rotacionada para $\text{ii}$–$\text{V}$–$\text{iii}$–$\text{vi}$, como em "September", a conhecida cancao do Earth, Wind, and Fire.
+As vezes, essa progressao e rotacionada para ii–V–iii–vi, como em "September", a conhecida cancao do Earth, Wind, and Fire.
 
 ![](external/images/unit2/harmony-iii-vi-ii-V-september.svg)
 
 Figura 9.3.12. Maurice White, Al McKay, Allee Willis, "September" (1978)
 
-Essa progressao $\text{ii}$–$\text{V}$–$\text{iii}$–$\text{vi}$ tambem e vista na cancao a seguir.
+Essa progressao ii–V–iii–vi tambem e vista na cancao a seguir.
 
 ![](external/images/unit2/harmony-iii-vi-ii-V-never-gonna.svg)
 

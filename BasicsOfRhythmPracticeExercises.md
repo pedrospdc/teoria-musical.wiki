@@ -48,13 +48,13 @@ d. Fórmula de Compasso:  Métrica:
 
 Resposta.
 
-a. Fórmula de Compasso: $\begin{smallmatrix}12\\\16\end{smallmatrix}$; Métrica: Quaternário Composto
+a. Fórmula de Compasso: 12/16; Métrica: Quaternário Composto
 
-b. Fórmula de Compasso: $\begin{smallmatrix}3\\\2\end{smallmatrix}$; Métrica: Ternário Simples
+b. Fórmula de Compasso: 3/2; Métrica: Ternário Simples
 
-c. Fórmula de Compasso: $\begin{smallmatrix}3\\\8\end{smallmatrix}$; Métrica: Ternário Simples
+c. Fórmula de Compasso: 3/8; Métrica: Ternário Simples
 
-d. Fórmula de Compasso: $\begin{smallmatrix}4\\\2\end{smallmatrix}$; Métrica: Quaternário Simples
+d. Fórmula de Compasso: 4/2; Métrica: Quaternário Simples
 
 ### 3.
 
@@ -76,19 +76,19 @@ Resposta.
 
 Especifique a métrica de cada fórmula de compasso.
 
-  1. A métrica de $\begin{smallmatrix}4\\\2\end{smallmatrix}$ é:
+  1. A métrica de 4/2 é:
 
-  2. A métrica de $\begin{smallmatrix}9\\\16\end{smallmatrix}$ é:
+  2. A métrica de 9/16 é:
 
-  3. A métrica de $\begin{smallmatrix}3\\\4\end{smallmatrix}$ é:
+  3. A métrica de 3/4 é:
 
 Resposta.
 
-  1. A métrica de $\begin{smallmatrix}4\\\2\end{smallmatrix}$ é _quaternário simples_
+  1. A métrica de 4/2 é _quaternário simples_
 
-  2. A métrica de $\begin{smallmatrix}9\\\16\end{smallmatrix}$ é _ternário composto_
+  2. A métrica de 9/16 é _ternário composto_
 
-  3. A métrica de $\begin{smallmatrix}3\\\4\end{smallmatrix}$ é _ternário simples_
+  3. A métrica de 3/4 é _ternário simples_
 
 ### 5.
 

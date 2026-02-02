@@ -14,7 +14,7 @@ Figura 22.6.1. Schubert, Schwanegesang, D. 957, "Abschied" (1828)
 
 Na modulacao por acorde comum emprestado (ou mistura de modos), o acorde pivo sera um acorde emprestado em uma das tonalidades envolvidas na modulacao.
 
-No exemplo a seguir, um acorde emprestado, $\text{i}^{6}$ em Re bemol Maior, reescrito como um acorde de Do sustenido menor, e reinterpretado como $\text{vi}^{6}$ na segunda tonalidade, Mi Maior.
+No exemplo a seguir, um acorde emprestado, i⁶ em Re bemol Maior, reescrito como um acorde de Do sustenido menor, e reinterpretado como vi⁶ na segunda tonalidade, Mi Maior.
 
 ![](external/images/unit5/mod-borrowed-cc-op-110.svg)
 
@@ -28,7 +28,7 @@ Um pivo particularmente aventureiro e imaginativo e o Napolitano, que pode fazer
 
 Figura 22.6.3. Schubert, Schwanegesang, D. 957, "Fruhlingssehnsucht" (1828)
 
-No exemplo acima, Schubert faz a ponte entre a distancia tonal de Re menor e La bemol menor com $\text{N}^{6}_{5}$ (note a qualidade de setima da dominante do Napolitano neste caso), que atua como um $\text{V}^{6}_{5}$ em La bemol menor, um tritono de distancia de Re menor.
+No exemplo acima, Schubert faz a ponte entre a distancia tonal de Re menor e La bemol menor com N⁶₅ (note a qualidade de setima da dominante do Napolitano neste caso), que atua como um V⁶₅ em La bemol menor, um tritono de distancia de Re menor.
 
 ###  Subsecao 22.6.4 Acorde Comum de Sexta Aumentada
 

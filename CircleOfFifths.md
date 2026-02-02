@@ -1,6 +1,6 @@
 ##  Secao 9.1 A Progressao do Ciclo de Quintas
 
-A progressao do ciclo de quintas ($\text{I}$–$\text{IV}$–$\text{vii}^{\circ}{}$–$\text{iii}$–$\text{vi}$–$\text{ii}$–$\text{V}$–$\text{I}$) foi um pilar da era Barroca na musica. Voce encontrara muitos exemplos dessa progressao na musica de Bach, Handel e Vivaldi, especialmente em menor ($\text{i}$–$\text{iv}$–$\text{VII}$–$\text{III}$–$\text{VI}$–$\text{ii}^{\circ}{}$–$\text{V}$–$\text{i}$) com a subtonica $\text{VII}$ (veja a [Definicao 7.3.2](DiatonicChordsInMinor.html#subtonic-triad-vs-leading-tone-triad "Definicao 7.3.2")).
+A progressao do ciclo de quintas (I–IV–vii°–iii–vi–ii–V–I) foi um pilar da era Barroca na musica. Voce encontrara muitos exemplos dessa progressao na musica de Bach, Handel e Vivaldi, especialmente em menor (i–iv–VII–III–VI–ii°–V–i) com a subtonica VII (veja a [Definicao 7.3.2](DiatonicChordsInMinor.html#subtonic-triad-vs-leading-tone-triad "Definicao 7.3.2")).
 
 ![](external/images/unit2/harmony-circle-brandenburg2.svg)
 

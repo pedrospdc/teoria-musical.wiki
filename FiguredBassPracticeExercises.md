@@ -8,9 +8,9 @@ Analise as triades com simbolos de cifragem moderna acima e algarismos romanos c
 
 Resposta.
 
-  * Cifragem moderna: 1. $\text{C}/\text{G}$; 2. $\text{B}^{\circ}{}/\text{D}$; 3. $\text{Dm}/\text{A}$; 4. $\text{G}$
+  * Cifragem moderna: 1. C/G; 2. B°/D; 3. Dm/A; 4. G
 
-  * Baixo cifrado: 1. $\text{I}^{6}_{4}$; 2. $\text{vii}^{\circ}{}^{6}$; 3. $\text{ii}^{6}_{4}$; 4. $\text{V}$
+  * Baixo cifrado: 1. I⁶₄; 2. vii°⁶; 3. ii⁶₄; 4. V
 
 ### 2.
 
@@ -20,9 +20,9 @@ Analise os acordes de setima com simbolos de cifragem moderna acima e algarismos
 
 Resposta.
 
-  * Cifragem moderna: 1. $\text{Em7}/\text{G}$; 2. $\text{G7}/\text{F}$; 3. $\text{Cmaj7}/\text{G}$; 4. $\text{Fmaj7}$
+  * Cifragem moderna: 1. Em7/G; 2. G7/F; 3. Cmaj7/G; 4. Fmaj7
 
-  * Baixo cifrado: 1. $\text{iii}^{6}_{5}$; 2. $\text{V}^{4}_{2}$; 3. $\text{IM}^{4}_{3}$; 4. $\text{IVM}^{7}$
+  * Baixo cifrado: 1. iii⁶₅; 2. V⁴₂; 3. IM⁴₃; 4. IVM⁷
 
 ### 3.
 
@@ -32,9 +32,9 @@ Rotule os acordes dados usando simbolos de cifragem moderna acima e algarismos r
 
 Resposta.
 
-  * Cifragem moderna: 1. $\text{D}^{\circ}{}/\text{F}$; 2. $\text{A}^♯{}^{\circ}{}^{7}/\text{G}$; 3. $\text{E}^ø{}^{7}$; 4. $\text{Dmaj7}/\text{F}^{♯}$
+  * Cifragem moderna: 1. D°/F; 2. A♯°⁷/G; 3. Eø⁷; 4. Dmaj7/F♯
 
-  * Baixo cifrado: 1. $\text{ii}^{\circ}{}^{6}$; 2. $\text{vii}^{\circ}{}^{4}_{2}$; 3. $\text{vii}^ø{}^{7}$; 4. $\text{IM}^{6}_{5}$
+  * Baixo cifrado: 1. ii°⁶; 2. vii°⁴₂; 3. viiø⁷; 4. IM⁶₅
 
 ### 4.
 

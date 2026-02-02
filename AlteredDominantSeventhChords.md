@@ -4,7 +4,7 @@ Tipicamente, um acorde de dominante com setima e considerado alterado se a 5a ou
 
   1. A fundamental, a 3a e a 7a do acorde de dominante com setima permanecem inalteradas.
 
-  2. A 5a pode ser elevada ou abaixada (♯5 ou ♭5, que tambem podem ser escritos com sinais de mais e menos como $\text{}{+}$5 ou --5) e pode ser reescrita enarmonicamente (a ♯5 de um C7♯5 poderia ser escrita como Lab em vez de Sol♯) para facilitar a leitura, porque a grafia cromatica concorda com o Sib (a 7a do acorde) -- e mais facil ler um acorde em que as alteracoes concordam (todos sustenidos ou todos bemois).
+  2. A 5a pode ser elevada ou abaixada (♯5 ou ♭5, que tambem podem ser escritos com sinais de mais e menos como +5 ou --5) e pode ser reescrita enarmonicamente (a ♯5 de um C7♯5 poderia ser escrita como Lab em vez de Sol♯) para facilitar a leitura, porque a grafia cromatica concorda com o Sib (a 7a do acorde) -- e mais facil ler um acorde em que as alteracoes concordam (todos sustenidos ou todos bemois).
 
   3. A 9a pode ser elevada ou abaixada (♯9 ou ♭9, que tambem podem ser escritas na cifra como +9 ou --9). A ♯9 e frequentemente grafada enarmonicamente na pauta como ♭10 para facilitar a leitura; portanto, um acorde de dominante com setima e ♯9 parecera ter tanto uma 3a maior quanto uma 3a menor (Do--Mi--Sol--Sib--Mib). Voce pode ser tentado a chamar tal acorde de acorde menor com ♭11, mas ♭11 nao e usado porque e a terca maior do acorde.
 

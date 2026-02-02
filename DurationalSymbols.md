@@ -1,6 +1,6 @@
 ##  Seção 4.2 Figuras de Duração
 
-Atualmente, a fórmula de compasso mais comum é $\begin{smallmatrix}4\\\4\end{smallmatrix}$ (também conhecida como "tempo comum"). Faz sentido apresentar as figuras de duração no contexto de $\begin{smallmatrix}4\\\4\end{smallmatrix}$, pois uma semibreve ocupa um compasso inteiro em $\begin{smallmatrix}4\\\4\end{smallmatrix}$, uma mínima ocupa metade de um compasso em $\begin{smallmatrix}4\\\4\end{smallmatrix}$, uma semínima ocupa ${1\over 4}$ de um compasso, e assim por diante.
+Atualmente, a fórmula de compasso mais comum é 4/4 (também conhecida como "tempo comum"). Faz sentido apresentar as figuras de duração no contexto de 4/4, pois uma semibreve ocupa um compasso inteiro em 4/4, uma mínima ocupa metade de um compasso em 4/4, uma semínima ocupa ¼ de um compasso, e assim por diante.
 
 ![Uma ilustração do parágrafo acima em símbolos musicais](external/images/unit1/durational-symbols.svg)
 

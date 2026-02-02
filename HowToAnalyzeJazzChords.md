@@ -20,7 +20,7 @@ Trabalhe cada etapa (veja o exemplo abaixo). Compare este acorde com a versao do
 
 ![](external/images/unit11/jazz-chord-analyzing-sample-problem-SOLVED.svg)
 
-A cifra final e E♭7$\text{}\left(\begin{smallmatrix}\text{♯11}\\\\\text{♯9}\end{smallmatrix}\right)$.
+A cifra final e E♭7(♯11, ♯9).
 
 Vamos tentar outro acorde.
 

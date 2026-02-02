@@ -28,7 +28,7 @@ Escreva os seguintes intervalos _acima_ da nota dada.
 
 Resposta.
 
-Notas superiores: 1. $\text{D}^♭$, 2. $\text{G}^♭$, 3. $\text{A}^♯$, 4. $\text{B}$, 5. $\text{A}$, 6. $\text{F}^♭$
+Notas superiores: 1. D♭, 2. G♭, 3. A♯, 4. B, 5. A, 6. F♭
 
 ### 4.
 
@@ -38,7 +38,7 @@ Escreva os seguintes intervalos _abaixo_ da nota dada.
 
 Resposta.
 
-Notas inferiores: 1. $\text{G}^♯$, 2. $\text{E}$, 3. $\text{F}$, 4. $\text{G}^♭$, 5. $\text{F}^♯$, 6. $\text{B}$
+Notas inferiores: 1. G♯, 2. E, 3. F, 4. G♭, 5. F♯, 6. B
 
 Clique [aqui para baixar o dever de casa.](http://musictheory.pugetsound.edu/hw/MT21C_HW_4.pdf)
 

@@ -6,11 +6,11 @@ Tabela 21.8.1.
 
 Ton. | Prol. Ton. | Pre-Dom. | Dom. | Ton.
 ---|---|---|---|---
-$\text{I}$ | $\text{iii}$ | $\text{IV}$ | $\text{vii}^{\circ}{}$ | $\text{I}$
-| $\text{vi}$ | $\text{ii}$ | $\text{V}$ |
-|  | $\text{V}/\text{V}$ |  |
-|  | $\text{vii}^{\circ}{}/\text{V}$ |  |
-|  | $\text{iv}$ |  |
-|  | $\text{ii}^ø{}^{7}$ |  |
-|  | $\text{N}^{6}$ |  |
-|  |  $\text{It}^{+6}$, $\text{Fr}^{+6}$, $\text{Ger}^{+6}$ |  |
+I | iii | IV | vii° | I
+| vi | ii | V |
+|  | V/V |  |
+|  | vii°/V |  |
+|  | iv |  |
+|  | iiø⁷ |  |
+|  | N⁶ |  |
+|  |  It⁺⁶, Fr⁺⁶, Ger⁺⁶ |  |

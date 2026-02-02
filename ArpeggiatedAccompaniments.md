@@ -38,7 +38,7 @@ Figura 14.3.5. Adele Adkins e Dan Wilson, "Someone Like You" (2011)
 
 Figura 14.3.6. Ryan Tedder, "Secrets" (2009)
 
-Abaixo está um exemplo em $\begin{smallmatrix}4\\\4\end{smallmatrix}$ com arpejos em semicolcheias.
+Abaixo está um exemplo em 4/4 com arpejos em semicolcheias.
 
 ![](external/images/unit3/texture-arpeggios-no-scrubs.svg)
 

@@ -2,13 +2,13 @@
 
 Temos estudado harmonia -- triades e acordes. Uma cadencia e um ponto de chegada harmonico, um momento harmonico de repouso. Uma cadencia pode ser comparada a uma virgula ou ponto final na linguagem escrita -- o ouvido tem um momento para processar uma curta passagem musical, e entao a musica continua. Diferenciaremos agora quatro cadencias basicas, adicionando [mais especificidade em um capitulo posterior](PerfectAuthenticCadence.html "Secao 13.1: A Cadencia Autentica Perfeita").
 
-  1. Cadencia Autentica (CA): uma frase terminando com os acordes $\text{V}$–$\text{I}$
+  1. Cadencia Autentica (CA): uma frase terminando com os acordes V–I
 
-  2. Cadencia Plagal (CP): uma frase terminando com os acordes $\text{IV}$–$\text{I}$
+  2. Cadencia Plagal (CP): uma frase terminando com os acordes IV–I
 
-  3. Cadencia de Engano (CE): uma frase terminando com os acordes $\text{V}$–$\text{vi}$
+  3. Cadencia de Engano (CE): uma frase terminando com os acordes V–vi
 
-  4. Meia Cadencia (MC): uma frase terminando no acorde $\text{V}$
+  4. Meia Cadencia (MC): uma frase terminando no acorde V
 
 ###  Subsecao 7.4.1 Exemplos de Cadencias Autenticas
 
@@ -56,9 +56,9 @@ O exemplo a seguir, do preludio ao Ato I da opera Tristao e Isolda de Richard Wa
 
 Figura 7.4.8. Wagner, Tristao e Isolda, Preludio do Ato I
 
-Uma cadencia de engano significa que $\text{V}$ nao foi para $\text{I}$. Isso significa que "$\text{V}$ para nao-$\text{I}$" e tecnicamente uma descricao mais correta para uma cadencia de engano do que $\text{V}$-$\text{vi}$, que e a realizacao mais comum de "$\text{V}$ para nao-$\text{I}$."
+Uma cadencia de engano significa que V nao foi para I. Isso significa que "V para nao-I" e tecnicamente uma descricao mais correta para uma cadencia de engano do que V-vi, que e a realizacao mais comum de "V para nao-I."
 
-No exemplo abaixo, $\text{V}$ vai para $\text{IV}/\text{3rd}$.
+No exemplo abaixo, V vai para IV/3rd.
 
 ![Cadencia de engano proximo ao final de "Ave verum corpus" de Mozart](external/images/unit2/cadences-deceptive-cad-ave-verum.svg)
 
@@ -74,7 +74,7 @@ Figura 7.4.10. Mozart, Eine kleine Nachtmusik, K. 525, I.
 
 Figura 7.4.11. Sheeran e Wadge, "Thinking Out Loud"
 
-Voce pode encontrar acordes sem tercas na musica rock e pop. Se encontrar um acorde que possui apenas fundamental e quinta, rotule-o com um "5" apos a fundamental na cifragem (ex.: $\text{B}^{5}$, como no proximo exemplo).
+Voce pode encontrar acordes sem tercas na musica rock e pop. Se encontrar um acorde que possui apenas fundamental e quinta, rotule-o com um "5" apos a fundamental na cifragem (ex.: B⁵, como no proximo exemplo).
 
 Alem disso, voce pode encontrar acordes incompletos.
 

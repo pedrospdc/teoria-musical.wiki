@@ -16,7 +16,7 @@ Voce tambem pode optar por escrever todas as notas apenas nos espacos da pauta.
 
 ![](external/images/unit1/triads-analyzing-stacking-on-spaces.svg)
 
-A nota inferior e a fundamental quando o acorde esta empilhado como uma triade. Neste caso, a fundamental e $\text{D}$.
+A nota inferior e a fundamental quando o acorde esta empilhado como uma triade. Neste caso, a fundamental e D.
 
 Em seguida, determine a qualidade da triade (maior, menor, diminuta ou aumentada) analisando se ha uma M3 ou m3 da fundamental a terca, e se ha uma M3 ou m3 da terca a quinta.
 
@@ -24,9 +24,9 @@ Em seguida, determine a qualidade da triade (maior, menor, diminuta ou aumentada
 
 ![](external/images/unit1/triads-analyzing-3rd-from-F-to-A.svg)
 
-Como ha uma m3 (3 semitons) de $\text{D}$ a $\text{F}$ e uma M3 (4 semitons) de $\text{F}$ a $\text{A}$, a triade e menor.
+Como ha uma m3 (3 semitons) de D a F e uma M3 (4 semitons) de F a A, a triade e menor.
 
-Por fim, determine se o acorde esta invertido verificando se uma nota diferente da fundamental e a nota mais grave. Como a nota do baixo (nota mais grave) e a fundamental $\text{D}$, o acorde nao esta invertido. O acorde esta em posicao fundamental, portanto a cifra e $\text{D}\text{m}$.
+Por fim, determine se o acorde esta invertido verificando se uma nota diferente da fundamental e a nota mais grave. Como a nota do baixo (nota mais grave) e a fundamental D, o acorde nao esta invertido. O acorde esta em posicao fundamental, portanto a cifra e Dm.
 
 Agora, tente o processo novamente.
 
@@ -36,16 +36,16 @@ Em um rascunho, empilhe as notas apenas nas linhas da clave de sol para determin
 
 ![](external/images/unit1/triads-analyzing-2nd-chord-stacked.svg)
 
-A fundamental e $\text{E}$.
+A fundamental e E.
 
-Analise a qualidade da triade medindo de $\text{E}$ a $\text{G}$ e de $\text{G}$ a $\text{B}^♭$.
+Analise a qualidade da triade medindo de E a G e de G a B♭.
 
 ![](external/images/unit1/triads-analyzing-2nd-chord-on-piano.svg)
 
-E uma triade diminuta de $\text{E}$ ($\text{E}^{\circ}{}$).
+E uma triade diminuta de E (E°).
 
-Por fim, determine se o acorde esta invertido. A fundamental ($\text{E}$) e a nota mais grave?
+Por fim, determine se o acorde esta invertido. A fundamental (E) e a nota mais grave?
 
 ![](external/images/unit1/triads-analyzing-2nd-chord-to-try.svg)
 
-Como a nota mais grave e $\text{G}$, o acorde esta invertido. Nossa cifra e $\text{E}^{\circ}{}/\text{G}$, o que significa que temos um acorde $\text{E}^{\circ}{}$ com $\text{G}$ no baixo.
+Como a nota mais grave e G, o acorde esta invertido. Nossa cifra e E°/G, o que significa que temos um acorde E° com G no baixo.

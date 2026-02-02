@@ -118,7 +118,7 @@ Colcheias repetidas são uma textura de acompanhamento padrão no rock.
 
 Figura 14.4.20. Geoff Gill e Cliff Wade, "Heartbreaker" (1979)
 
-O ritmo de colcheias repetidas também é comum na música popular recente. Note que o exemplo a seguir utiliza a progressão dos anos 1950 (ou seja, $\text{I}$–$\text{vi}$–$\text{IV}$–$\text{V}$).
+O ritmo de colcheias repetidas também é comum na música popular recente. Note que o exemplo a seguir utiliza a progressão dos anos 1950 (ou seja, I–vi–IV–V).
 
 ![](external/images/unit3/texture-8ths-we-are-young.svg)
 

@@ -16,8 +16,8 @@ Se, por outro lado, for solicitado a conduzir as vozes em uma progressao de cicl
 
 ![](external/images/unit8/voiceleading-7ths-circle-65-42.svg)
 
-Figura 27.2.3. Progressao de ciclo de quintas com acordes de setima invertidos (alternando $\text{}^{6}_{5}$ e $\text{}^{4}_{2}$)
+Figura 27.2.3. Progressao de ciclo de quintas com acordes de setima invertidos (alternando ⁶₅ e ⁴₂)
 
 ![](external/images/unit8/voiceleading-7ths-circle-43-7.svg)
 
-Figura 27.2.4. Progressao de ciclo de quintas alternando acordes $\text{}^{7}$ e $\text{}^{4}_{3}$
+Figura 27.2.4. Progressao de ciclo de quintas alternando acordes ⁷ e ⁴₃

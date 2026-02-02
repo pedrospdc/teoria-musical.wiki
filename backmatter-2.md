@@ -19,7 +19,7 @@ Resposta.
 
 Resposta.
 
-1\. $\text{G}^𝄫$ e $\text{E}^♯$; 2. $\text{D}^♯$ e $\text{F}^𝄫$; 3. $\text{G}^𝄪$ e $\text{B}^𝄫$; 4. $\text{G}^♭$ e $\text{E}^𝄪$
+1\. G𝄫 e E♯; 2. D♯ e F𝄫; 3. G𝄪 e B𝄫; 4. G♭ e E𝄪
 
 ###  2 Escalas Maiores e Armaduras de Clave
 2.4 Exercicios Praticos
@@ -28,17 +28,17 @@ Resposta.
 
 Resposta.
 
-1\. $\text{D}^♭$ $\text{E}^♭$ $\text{F}$ $\text{G}^♭$ $\text{A}^♭$ $\text{B}^♭$ $\text{C}$
+1\. D♭ E♭ F G♭ A♭ B♭ C
 
-2\. $\text{A}$ $\text{B}$ $\text{C}^♯$ $\text{D}$ $\text{E}$ $\text{F}^♯$ $\text{G}^♯$
+2\. A B C♯ D E F♯ G♯
 
 #### 2.4.2.
 
 Resposta.
 
-1\. $\text{A}^♭$; 2. $\text{A}$; 3. $\text{G}$; 4. $\text{E}^♭$; 5. $\text{F}$; 6. $\text{D}$; 7. $\text{C}^♯$;
+1\. A♭; 2. A; 3. G; 4. E♭; 5. F; 6. D; 7. C♯;
 
-8\. $\text{E}$; 9. $\text{B}^♭$; 10. $\text{D}^♭$; 11. $\text{F}^♯$; 12. $\text{B}$; 13. $\text{C}^♭$; 14. $\text{G}^♭$
+8\. E; 9. B♭; 10. D♭; 11. F♯; 12. B; 13. C♭; 14. G♭
 
 ###  3 Escalas Menores e Armaduras de Clave
 3.4 Exercicios Praticos
@@ -47,27 +47,27 @@ Resposta.
 
 Resposta.
 
-1\. $\text{e}^♭$; 2. $\text{b}$; 3. $\text{c}^♯$; 4. $\text{g}$; 5. $\text{f}$; 6. $\text{e}$; 7. $\text{b}^♭$;
+1\. e♭; 2. b; 3. c♯; 4. g; 5. f; 6. e; 7. b♭;
 
-8\. $\text{f}^♯$; 9. $\text{a}^♭$; 10. $\text{a}^♯$; 11. $\text{d}$; 12. $\text{g}^♯$; 13. $\text{c}$; 14. $\text{d}^♯$
+8\. f♯; 9. a♭; 10. a♯; 11. d; 12. g♯; 13. c; 14. d♯
 
 #### 3.4.4.
 
 Resposta.
 
-  1. $\text{f}$
+  1. f
 
-  2. $\text{e}^♭$
+  2. e♭
 
-  3. $\text{E}$
+  3. E
 
-  4. $\text{E}^♭$
+  4. E♭
 
-  5. $\text{a}^♯$
+  5. a♯
 
-  6. $\text{C}^♭$
+  6. C♭
 
-  7. $\text{d}^♯$
+  7. d♯
 
 ###  4 Fundamentos de Ritmo
 4.7 Exercicios Praticos
@@ -90,13 +90,13 @@ Resposta.
 
 Resposta.
 
-a. Formula de Compasso: $\begin{smallmatrix}12\\\16\end{smallmatrix}$; Metro: Composto Quaternario
+a. Formula de compasso: 12/16; Metrica: Composto Quaternario
 
-b. Formula de Compasso: $\begin{smallmatrix}3\\\2\end{smallmatrix}$; Metro: Simples Ternario
+b. Formula de compasso: 3/2; Metrica: Simples Ternario
 
-c. Formula de Compasso: $\begin{smallmatrix}3\\\8\end{smallmatrix}$; Metro: Simples Ternario
+c. Formula de compasso: 3/8; Metrica: Simples Ternario
 
-d. Formula de Compasso: $\begin{smallmatrix}4\\\2\end{smallmatrix}$; Metro: Simples Quaternario
+d. Formula de compasso: 4/2; Metrica: Simples Quaternario
 
 #### 4.7.3.
 
@@ -114,11 +114,11 @@ Resposta.
 
 Resposta.
 
-  1. O metro de $\begin{smallmatrix}4\\\2\end{smallmatrix}$ e _simples quaternario_
+  1. A metrica de 4/2 e _simples quaternario_
 
-  2. O metro de $\begin{smallmatrix}9\\\16\end{smallmatrix}$ e _composto ternario_
+  2. A metrica de 9/16 e _composto ternario_
 
-  3. O metro de $\begin{smallmatrix}3\\\4\end{smallmatrix}$ e _simples ternario_
+  3. A metrica de 3/4 e _simples ternario_
 
 #### 4.7.5.
 
@@ -145,13 +145,13 @@ Resposta.
 
 Resposta.
 
-Notas superiores: 1. $\text{D}^♭$, 2. $\text{G}^♭$, 3. $\text{A}^♯$, 4. $\text{B}$, 5. $\text{A}$, 6. $\text{F}^♭$
+Notas superiores: 1. D♭, 2. G♭, 3. A♯, 4. B, 5. A, 6. F♭
 
 #### 5.6.4.
 
 Resposta.
 
-Notas inferiores: 1. $\text{G}^♯$, 2. $\text{E}$, 3. $\text{F}$, 4. $\text{G}^♭$, 5. $\text{F}^♯$, 6. $\text{B}$
+Notas inferiores: 1. G♯, 2. E, 3. F, 4. G♭, 5. F♯, 6. B
 
 ###  6 Triades
 6.7 Exercicios Praticos
@@ -160,31 +160,31 @@ Notas inferiores: 1. $\text{G}^♯$, 2. $\text{E}$, 3. $\text{F}$, 4. $\text{G}^
 
 Resposta.
 
-1\. $\text{A}^♯{}^{\circ}{}$, 2. $\text{F}$sus4, 3. $\text{B}^♭{}{+}$, 4. $\text{D}^♭{}$, 5. $\text{E}$sus2
+1\. A♯°, 2. Fsus4, 3. B♭+, 4. D♭, 5. Esus2
 
 #### 6.7.2.
 
 Resposta.
 
-1\. $\text{B}$$\text{D}$$\text{F}^♯$, 2. $\text{E}$$\text{G}^♯$$\text{B}^♯$, 3. $\text{A}^♭$$\text{B}^♭$$\text{E}^♭$, 4. $\text{C}^♯$$\text{E}^♯$$\text{G}^♯$, 5. $\text{D}$$\text{G}$$\text{A}$, 6. $\text{F}$$\text{A}^♭$$\text{C}^♭$
+1\. BDF♯, 2. EG♯B♯, 3. A♭B♭E♭, 4. C♯E♯G♯, 5. DGA, 6. FA♭C♭
 
 #### 6.7.3.
 
 Resposta.
 
-1\. $\text{D}\text{m}/\text{F}$, 2. $\text{G}\text{m}/\text{D}$, 3. $\text{A}^♯{}^{\circ}{}/\text{C}^{♯}$, 4. $\text{F}/\text{A}$, 5. $\text{B}^♭{}/\text{F}$, 6. $\text{C}\text{m}/\text{G}$
+1\. Dm/F, 2. Gm/D, 3. A♯°/C♯, 4. F/A, 5. B♭/F, 6. Cm/G
 
 #### 6.7.4.
 
 Resposta.
 
-(da mais grave para a mais aguda) 1. $\text{D}$$\text{G}$$\text{B}$, 2. $\text{D}$$\text{F}^♯$$\text{B}$, 3. $\text{F}$$\text{A}^♭$$\text{D}^♭$, 4. $\text{B}^♭$$\text{E}$$\text{G}$
+(da mais grave para a mais aguda) 1. DGB, 2. DF♯B, 3. FA♭D♭, 4. B♭EG
 
 #### 6.7.5.
 
 Resposta.
 
-1\. $\text{F}^♯$$\text{A}^♯$$\text{C}^♯$, 2. $\text{G}$$\text{B}^♭$$\text{D}^♭$, 3. $\text{A}^♭$$\text{C}^♭$$\text{E}^♭$
+1\. F♯A♯C♯, 2. GB♭D♭, 3. A♭C♭E♭
 
 ###  7 Algarismos Romanos e Cadencias
 7.5 Exercicios Praticos
@@ -193,21 +193,21 @@ Resposta.
 
 Resposta.
 
-1\. $\text{F}^♯{}\text{m}$, $\text{ii}$; 2. $\text{D}^♯{}^{\circ}{}/\text{F}^{♯}$, $\text{vii}^{\circ}{}/\text{3a}$; 3. $\text{A}$, $\text{VII}$; 4. $\text{G}$, $\text{V}$; 5. $\text{B}\text{m}/\text{F}^{♯}$, $\text{ii}/\text{5a}$
+1\. F♯m, ii; 2. D♯°/F♯, vii°/3a; 3. A, VII; 4. G, V; 5. Bm/F♯, ii/5a
 
 #### 7.5.2.
 
 Resposta.
 
-1\. $\text{C}$, $\text{C}$$\text{E}^♮$$\text{G}$; 2. $\text{G}/\text{D}$, $\text{D}$$\text{G}$$\text{B}$; 3. $\text{A}^{\circ}{}$, $\text{A}^♮$$\text{C}$$\text{E}^♭$
+1\. C, CE♮G; 2. G/D, DGB; 3. A°, A♮CE♭
 
 #### 7.5.3.
 
 Resposta.
 
-a. "Columbia, the Gem of the Ocean": 1. $\text{G}$, $\text{I}$; 2. $\text{D}$, $\text{V}$; 3. $\text{G}$, $\text{I}$; 4. $\text{C}$, $\text{IV}$; 5. $\text{G}$, $\text{I}$; 6. $\text{D}$, $\text{V}$; Tipo de cadencia = Semicadencia (SC)
+a. "Columbia, the Gem of the Ocean": 1. G, I; 2. D, V; 3. G, I; 4. C, IV; 5. G, I; 6. D, V; Tipo de cadencia = Semicadencia (SC)
 
-b. "Could You Be Loved": 1. $\text{D}$, $\text{I}$; 2. $\text{B}\text{m}$, $\text{vi}$; 3. $\text{G}$, $\text{IV}$; 4. $\text{D}$, $\text{I}$; Tipo de cadencia = Cadencia Plagal (CP)
+b. "Could You Be Loved": 1. D, I; 2. Bm, vi; 3. G, IV; 4. D, I; Tipo de cadencia = Cadencia Plagal (CP)
 
 ###  8 Acordes de Setima
 8.4 Exercicios Praticos
@@ -216,15 +216,15 @@ b. "Could You Be Loved": 1. $\text{D}$, $\text{I}$; 2. $\text{B}\text{m}$, $\tex
 
 Resposta.
 
-1\. $\text{D}^{7}$, $\text{V}^{7}$
+1\. D⁷, V⁷
 
-2\. $\text{G}{\Delta}^{7}$, $\text{IV}^{M7}$
+2\. G\Delta⁷, IVᴹ⁷
 
-3\. $\text{D}^♯{}^ø{}^{7}$, $\text{ii}^ø{}^{7}$
+3\. D♯ø⁷, iiø⁷
 
-4\. $\text{B}\text{m}^{7}/\text{D}$, $\text{iii}^{7}/\text{3a}$
+4\. Bm⁷/D, iii⁷/3a
 
-5\. $\text{C}^♯{}^{\circ}{}^{7}/\text{E}$, $\text{vii}^{\circ}{}^{7}/\text{3a}$
+5\. C♯°⁷/E, vii°⁷/3a
 
 #### 8.4.2.
 
@@ -232,21 +232,21 @@ Resposta.
 
 1\. Bm7, B-D-F♯-A
 
-2\. $\text{A}^ø{}^{7}$, A-C-E♭-G
+2\. Aø⁷, A-C-E♭-G
 
-3\. $\text{C}^♯{}^ø{}^{7}$, C♯-E-G-B
+3\. C♯ø⁷, C♯-E-G-B
 
-4\. $\text{G}^{7}$, G-B♮-D-F
+4\. G⁷, G-B♮-D-F
 
-5\. Emaj$\text{}^{7}$/G♯, G♯-B-D♯-E
+5\. Emaj⁷/G♯, G♯-B-D♯-E
 
 #### 8.4.3.
 
 Resposta.
 
-a. "No Scrubs": 1. $\text{D}^♭{}\text{m}^{7}$, $\text{iv}^{7}$; 2. $\text{A}^♭{}\text{m}$, $\text{i}$; 3. $\text{E}^♭{}^{7}$, $\text{V}^{7}$; 4. $\text{A}^♭{}\text{m}$, $\text{i}$
+a. "No Scrubs": 1. D♭m⁷, iv⁷; 2. A♭m, i; 3. E♭⁷, V⁷; 4. A♭m, i
 
-b. Mozart: 1. $\text{C}$, $\text{I}$; 2. $\text{G}^{7}/\text{D}$, $\text{V}^{7}/\text{5a}$; 3. $\text{C}$, $\text{I}$; 4. $\text{F}/\text{C}$, $\text{IV}/\text{5a}$; 5. $\text{C}$, $\text{I}$; 6. $\text{G}^{7}/\text{B}$, $\text{V}^{7}/\text{3a}$; 7. $\text{C}$, $\text{I}$; Tipo de cadencia: Cadencia Autentica (CA)
+b. Mozart: 1. C, I; 2. G⁷/D, V⁷/5a; 3. C, I; 4. F/C, IV/5a; 5. C, I; 6. G⁷/B, V⁷/3a; 7. C, I; Tipo de cadencia: Cadencia Autentica (CA)
 
 ###  9 Progressao Harmonica e Funcao Harmonica
 9.9 Exercicios Praticos
@@ -261,7 +261,7 @@ Em Fa maior:
 
 2\. IV = B♭-D-F
 
-3\. vii° = E-G-B♭
+3\. viiº = E-G-B♭
 
 4\. iii = A-C-E
 
@@ -285,7 +285,7 @@ Em Si menor:
 
 5\. VI = G-B-D
 
-6\. ii° = C♯-E-G
+6\. iiº = C♯-E-G
 
 7\. V = F♯-A♯-C♯
 
@@ -305,11 +305,11 @@ Resposta.
 
 2\. 3 sustenidos na armadura de clave, IV, D-F♯-A
 
-3\. 3 bemois na armadura de clave, ii°/3a, F-A♭-D
+3\. 3 bemois na armadura de clave, iiº/3a, F-A♭-D
 
 4\. 4 sustenidos na armadura de clave, vi, C♯-E-G♯
 
-5\. 2 bemois na armadura, vii°7, F♯-A-C-E♭
+5\. 2 bemois na armadura, viiº7, F♯-A-C-E♭
 
 6\. 5 sustenidos na armadura de clave, V7/5a, C♯-E-F♯-A♯
 
@@ -329,7 +329,7 @@ Resposta.
 
 SC = V
 
-CD = V-vi
+CE = V-vi
 
 CP = IV-I
 
@@ -352,7 +352,7 @@ Resposta.
 
 ![](external/images/unit2/PRAC-EXER-harmony-D-maj-prog-answer.svg)
 
-###  10 Notas Estranhas
+###  10 Notas Estranhas ao Acorde
 10.12 Exercicios Praticos
 
 #### 10.12.1.
@@ -361,7 +361,7 @@ Resposta.
 
 _Tipo de Nota Estranha_ | _Abordada por_ | _Deixada por_
 ---|---|---
-_RETARDACAO_ | mesma nota | grau acima
+_RETARDACAO_ | mesmo tom | grau acima
 _ESCAPADA_ | _GRAU_ | salto em direcao oposta
 _NOTA DE PASSAGEM_ | grau | grau na mesma direcao
 _APOJATURA_ | salto | _GRAU_
@@ -370,7 +370,7 @@ _APOJATURA_ | salto | _GRAU_
 
 Resposta.
 
-a. Exemplo "Stop! In the Name of Love"
+a. Exemplo de "Stop! In the Name of Love"
 
 Cifras: Am, G/B, F, G
 
@@ -471,7 +471,7 @@ Resposta.
 
 Mozart, A Flauta Magica, "Ein Madchen oder Weibchen":
 
-  * Acordes: $\text{I}$-$\text{V}$, $\text{V}$-$\text{I}$
+  * Acordes: I-V, V-I
 
   * Cadencias: SC, CAP
 
@@ -487,7 +487,7 @@ Resposta.
 
 Mozart, Sonata para Piano K. 333, I:
 
-  * Acordes: $\text{vii}^{\circ}{}$-$\text{I}$, $\text{vi}$-$\text{V}$, $\text{vii}^{\circ}{}$-$\text{I}$, $\text{V}$-$\text{I}$
+  * Acordes: vii°-I, vi-V, vii°-I, V-I
 
   * Cadencias: CAI, SC, CAI, CAP
 
@@ -503,7 +503,7 @@ Resposta.
 
 Dede, Chicago:
 
-  * Acordes: $\text{V}$, $\text{V}$, $\text{V}$, $\text{V}$-$\text{I}$
+  * Acordes: V, V, V, V-I
 
   * Cadencias: SC, SC, SC, CAP
 
@@ -520,25 +520,25 @@ Dede, Chicago:
 
 Resposta.
 
-  * Cifra: 1. $\text{C}/\text{G}$; 2. $\text{B}^{\circ}{}/\text{D}$; 3. $\text{Dm}/\text{A}$; 4. $\text{G}$
+  * Cifra: 1. C/G; 2. B°/D; 3. Dm/A; 4. G
 
-  * Baixo cifrado: 1. $\text{I}^{6}_{4}$; 2. $\text{vii}^{\circ}{}^{6}$; 3. $\text{ii}^{6}_{4}$; 4. $\text{V}$
+  * Baixo cifrado: 1. I⁶₄; 2. vii°⁶; 3. ii⁶₄; 4. V
 
 #### 16.6.2.
 
 Resposta.
 
-  * Cifra: 1. $\text{Em7}/\text{G}$; 2. $\text{G7}/\text{F}$; 3. $\text{Cmaj7}/\text{G}$; 4. $\text{Fmaj7}$
+  * Cifra: 1. Em7/G; 2. G7/F; 3. Cmaj7/G; 4. Fmaj7
 
-  * Baixo cifrado: 1. $\text{iii}^{6}_{5}$; 2. $\text{V}^{4}_{2}$; 3. $\text{IM}^{4}_{3}$; 4. $\text{IVM}^{7}$
+  * Baixo cifrado: 1. iii⁶₅; 2. V⁴₂; 3. IM⁴₃; 4. IVM⁷
 
 #### 16.6.3.
 
 Resposta.
 
-  * Cifra: 1. $\text{D}^{\circ}{}/\text{F}$; 2. $\text{A}^♯{}^{\circ}{}^{7}/\text{G}$; 3. $\text{E}^ø{}^{7}$; 4. $\text{Dmaj7}/\text{F}^{♯}$
+  * Cifra: 1. D°/F; 2. A♯°⁷/G; 3. Eø⁷; 4. Dmaj7/F♯
 
-  * Baixo cifrado: 1. $\text{ii}^{\circ}{}^{6}$; 2. $\text{vii}^{\circ}{}^{4}_{2}$; 3. $\text{vii}^ø{}^{7}$; 4. $\text{IM}^{6}_{5}$
+  * Baixo cifrado: 1. ii°⁶; 2. vii°⁴₂; 3. viiø⁷; 4. IM⁶₅
 
 #### 16.6.4.
 
@@ -608,9 +608,9 @@ Resposta.
 
 Resposta.
 
-  * Cifra: 1. $\text{F}$; 2. $\text{Am}$; 3. $\text{B}^♭{}$; 4. $\text{F}^♯{}^{\circ}{}^{7}$; 5. $\text{D}/\text{F}^{♯}$; 6. $\text{Gm}$
+  * Cifra: 1. F; 2. Am; 3. B♭; 4. F♯°⁷; 5. D/F♯; 6. Gm
 
-  * Baixo cifrado: 1. $\text{I}$; 2. $\text{iii}$; 3. $\text{IV}$; 4. $\text{vii}^{\circ}{}^{7}/\text{ii}$; 5. $\text{V}^{6}/\text{ii}$; 6. $\text{ii}$
+  * Baixo cifrado: 1. I; 2. iii; 3. IV; 4. vii°⁷/ii; 5. V⁶/ii; 6. ii
 
 ###  19 Mistura de Modos
 19.6 Exercicios Praticos
@@ -800,7 +800,7 @@ Resposta.
 
 ![](external/images/unit7/PRAC-EXER-mozart-allegro-DIAGRAM-KEY.svg)
 
-Ternaria Continua com Duas Reprises, se considerarmos a proporcao, ou Binaria Arredondada Continua com Duas Reprises, se interpretarmos as duas primeiras notas no compasso 13 como derivadas das duas primeiras notas no compasso 1 -- e se considerarmos que Mozart, como compositor da era Classica, provavelmente comporia uma forma binaria arredondada. Binaria Balanceada Continua com Duas Reprises e um rotulo que descreve que os finais das metades sao iguais, mas nao leva em conta o retorno do material inicial no compasso 21.
+Ternaria Continua com Duas Reprises, se considerarmos a proporcao, ou Binaria Arredondada Continua com Duas Reprises, se interpretarmos as duas primeiras notas do compasso 13 como derivadas das duas primeiras notas do compasso 1 -- e se considerarmos que Mozart, como compositor da era Classica, tende a compor uma forma binaria arredondada. Binaria Equilibrada Continua com Duas Reprises e um rotulo que descreve que os finais das metades sao iguais, mas nao leva em conta o retorno do material inicial no compasso 21.
 
 #### 24.9.5.
 
@@ -816,7 +816,7 @@ Resposta.
 
 ![](external/images/unit7/PRAC-EXER-Brahms-Haydn-var-DIAGRAM-KEY.svg)
 
-Binaria Arredondada Seccional com Duas Reprises (porque os motivos da primeira secao sao utilizados na construcao da melodia da segunda secao)
+Binaria Arredondada Seccional com Duas Reprises (porque os motivos da primeira secao sao usados na construcao da melodia da segunda secao)
 
 ###  25 Formas Sonata e Rondo
 25.6 Exercicios Praticos
@@ -825,29 +825,29 @@ Binaria Arredondada Seccional com Duas Reprises (porque os motivos da primeira s
 
 Resposta.
 
-  1. Haydn: Expositiva
+  1. Haydn: Expositivo
 
-  2. Beethoven: De Desenvolvimento
+  2. Beethoven: Desenvolvimental
 
-  3. Mozart K. 576: Transitiva
+  3. Mozart K. 576: Transitivo
 
-  4. Mozart K. 550: De Desenvolvimento
+  4. Mozart K. 550: Desenvolvimental
 
-  5. Mozart K. 309: Expositiva
+  5. Mozart K. 309: Expositivo
 
-  6. Haydn: Terminativa
+  6. Haydn: Terminativo
 
-  7. Mozart K. 309: Transitiva
+  7. Mozart K. 309: Transitivo
 
-  8. Mozart K. 576: Terminativa
+  8. Mozart K. 576: Terminativo
 
-  9. Mozart K. 310: Terminativa
+  9. Mozart K. 310: Terminativo
 
-  10. Haydn: Transitiva
+  10. Haydn: Transitivo
 
-  11. Mozart K. 457: Expositiva
+  11. Mozart K. 457: Expositivo
 
-  12. Mozart K. 550, IV: De Desenvolvimento
+  12. Mozart K. 550, IV: Desenvolvimental
 
 #### 25.6.2.
 
@@ -975,7 +975,7 @@ Resposta.
 
 ![](external/images/unit9/PRAC-EXER-vl-sec-rn-ANSWER.svg)
 
-Observe que os acordes nos tempos 5 e 6 sao acordes consecutivos em primeira inversao (mesmo que um seja um acorde de setima), portanto a terca e dobrada em $\text{I}^{6}$ para evitar quintas paralelas.
+Observe que os acordes nos tempos 5 e 6 sao acordes consecutivos na primeira inversao (embora um deles seja um acorde de setima), portanto a terca e dobrada em I⁶ para evitar quintas paralelas.
 
 #### 29.5.3.
 
@@ -1000,7 +1000,7 @@ Resposta.
 
 ####
 
-Exercicios de Primeira e Segunda Especies
+Exercicios de Primeira e Segunda Especie
 
 ##### 30.9.1.
 
@@ -1076,7 +1076,7 @@ Analise de Fuga
 
 Resposta.
 
-Tabela 30.9.3. _Missa em Si Menor_ : Tabela de Analise da Fuga
+Tabela 30.9.3. _Missa em Si Menor_ : Tabela de Analise de Fuga
 
 FORMA | Exposicao 1
 ---|---
@@ -1095,7 +1095,7 @@ BAIXO | Contrassujeito | Mot. B da Ponte | Mot. B da Ponte | Mot. B da Ponte
 TONALIDADE |  |  |  |  |  |  |  |
 Comp. | 5 |  | 6 |  | 7 |  | 8 |
 |  |  |  |  |  |  |  | l
-FORMA | Exposicao 1 (continua ate a 4a voz apresentar o sujeito)
+FORMA | Exposicao 1 (continua ate a 4a voz ter o sujeito)
 SOPRANO |  |  |  |  |  | Sujeito
 CONTRALTO | Sujeito | Sujeito | Suj. | Contrassujeito
 TENOR | Contrassujeito | Contrassujeito | C.S. | Ctrpt
@@ -1150,7 +1150,7 @@ Resposta.
 
 Resposta.
 
-1\. G♯ Diminuto-Tons Inteiros
+1\. G♯ Diminuta-Tom Inteiro
 
 2\. F♯ Octatonica (Semitom-Tom)
 
@@ -1216,19 +1216,19 @@ Resposta.
 
 Resposta.
 
-  1. Forma normal: [0, 2, 7]. Forma prima: (027).
+  1. Forma normal e [0, 2, 7]. Forma prima e (027).
 
-  2. Forma normal: [1, 3, 6, 8]. Forma prima: (0257).
+  2. Forma normal e [1, 3, 6, 8]. Forma prima e (0257).
 
-  3. Forma normal: [6, 10, 11, 1]. Forma prima: (0237).
+  3. Forma normal e [6, 10, 11, 1]. Forma prima e (0237).
 
-  4. Forma normal: [7, 8, 0, 3]. Forma prima: (0158).
+  4. Forma normal e [7, 8, 0, 3]. Forma prima e (0158).
 
-  5. Forma normal: [11, 0, 1, 4, 6]. Forma prima: (01257).
+  5. Forma normal e [11, 0, 1, 4, 6]. Forma prima e (01257).
 
-  6. Forma normal: [6, 7, 10, 11, 2]. Forma prima: (01458).
+  6. Forma normal e [6, 7, 10, 11, 2]. Forma prima e (01458).
 
-  7. Forma normal: [9, 10, 0, 1, 4, 6]. Forma prima: (013479).
+  7. Forma normal e [9, 10, 0, 1, 4, 6]. Forma prima e (013479).
 
 #### 33.9.2.
 
@@ -1236,7 +1236,7 @@ Resposta.
 
 Tabela 33.9.1.
 
-Conjunto | Forma Normal | Forma Prima | Numero de Forte | Vetor Intervalico
+Conjunto | Forma Normal | Forma Prima | Numero de Forte | Vetor Intervalar
 ---|---|---|---|---
 1 | [11, 1, 3, 5, 6] | (01357) | 5-24 | 131221
 2 | [5, 8, 10, 0] | (0247) | 4-22 | 021120
@@ -1269,11 +1269,11 @@ Resposta.
 
 Resposta.
 
-  1. T$\text{}_{10}$I
+  1. T₁₀I
 
-  2. T$\text{}_{11}$I
+  2. T₁₁I
 
-  3. T$\text{}_{5}$I
+  3. T₅I
 
 ###  34 Serialismo
 34.7 Exercicios Praticos
@@ -1296,11 +1296,11 @@ Resposta.
 
 Resposta.
 
-  1. RI$\text{}_{10}$
+  1. RI₁₀
 
-  2. I$\text{}_{1}$
+  2. I₁
 
-  3. R$\text{}_{5}$
+  3. R₅
 
 #### 34.7.3.
 
@@ -1308,21 +1308,21 @@ Resposta.
 
 Tabela 34.7.2. Matriz Dodecafonica
 
-| I$\text{}_{3}$↓ | I$\text{}_{7}$↓ | I$\text{}_{11}$↓ | I$\text{}_{1}$↓ | I$\text{}_{5}$↓ | I$\text{}_{0}$↓ | I$\text{}_{2}$↓ | I$\text{}_{10}$↓ | I$\text{}_{6}$↓ | I$\text{}_{4}$↓ | I$\text{}_{8}$↓ | I$\text{}_{9}$↓ |
+| I₃↓ | I₇↓ | I₁₁↓ | I₁↓ | I₅↓ | I₀↓ | I₂↓ | I₁₀↓ | I₆↓ | I₄↓ | I₈↓ | I₉↓ |
 ---|---|---|---|---|---|---|---|---|---|---|---|---|---
-P$\text{}_{3}$→ | E♭ | G | B | C♯ | F | C | D | B♭ | G♭ | E | G♯ | A | ←R$\text{}_{3}$
-P$\text{}_{11}$→ | B | D♯ | G | A | C♯ | G♯ | A♯ | F♯ | D | C | E | F | ←R$\text{}_{11}$
-P$\text{}_{7}$→ | G | B | D♯ | F | A | E | F♯ | D | B♭ | A♭ | C | D♭ | ←R$\text{}_{7}$
-P$\text{}_{5}$→ | F | A | C♯ | E♭ | G | D | E | C | A♭ | G♭ | B♭ | B | ←R$\text{}_{5}$
-P$\text{}_{1}$→ | D♭ | F | A | B | E♭ | B♭ | C | A♭ | E | D | G♭ | G | ←R$\text{}_{1}$
-P$\text{}_{6}$→ | G♭ | B♭ | D | E | A♭ | E♭ | F | D♭ | A | G | B | C | ←R$\text{}_{6}$
-P$\text{}_{4}$→ | E | G♯ | C | D | G♭ | D♭ | E♭ | B | G | F | A | B♭ | ←R$\text{}_{4}$
-P$\text{}_{8}$→ | A♭ | C | E | G♭ | B♭ | F | G | E♭ | B | A | D♭ | D | ←R$\text{}_{8}$
-P$\text{}_{0}$→ | C | E | A♭ | B♭ | D | A | B | G | E♭ | D♭ | F | G♭ | ←R$\text{}_{0}$
-P$\text{}_{2}$→ | D | F♯ | A♯ | C | E | B | D♭ | A | F | E♭ | G | A♭ | ←R$\text{}_{2}$
-P$\text{}_{10}$→ | B♭ | D | G♭ | A♭ | C | G | A | F | D♭ | B | D♯ | E | ←R$\text{}_{10}$
-P$\text{}_{9}$→ | A | C♯ | F | G | B | F♯ | A♭ | E | C | B♭ | D | E♭ | ←R$\text{}_{9}$
-| ↑RI$\text{}_{3}$ | ↑RI$\text{}_{7}$ | ↑RI$\text{}_{11}$ | ↑RI$\text{}_{1}$ | ↑RI$\text{}_{5}$ | ↑RI$\text{}_{0}$ | ↑RI$\text{}_{2}$ | ↑RI$\text{}_{10}$ | ↑RI$\text{}_{6}$ | ↑RI$\text{}_{4}$ | ↑RI$\text{}_{8}$ | ↑RI$\text{}_{9}$ |
+P₃→ | E♭ | G | B | C♯ | F | C | D | B♭ | G♭ | E | G♯ | A | ←R₃
+P₁₁→ | B | D♯ | G | A | C♯ | G♯ | A♯ | F♯ | D | C | E | F | ←R₁₁
+P₇→ | G | B | D♯ | F | A | E | F♯ | D | B♭ | A♭ | C | D♭ | ←R₇
+P₅→ | F | A | C♯ | E♭ | G | D | E | C | A♭ | G♭ | B♭ | B | ←R₅
+P₁→ | D♭ | F | A | B | E♭ | B♭ | C | A♭ | E | D | G♭ | G | ←R₁
+P₆→ | G♭ | B♭ | D | E | A♭ | E♭ | F | D♭ | A | G | B | C | ←R₆
+P₄→ | E | G♯ | C | D | G♭ | D♭ | E♭ | B | G | F | A | B♭ | ←R₄
+P₈→ | A♭ | C | E | G♭ | B♭ | F | G | E♭ | B | A | D♭ | D | ←R₈
+P₀→ | C | E | A♭ | B♭ | D | A | B | G | E♭ | D♭ | F | G♭ | ←R₀
+P₂→ | D | F♯ | A♯ | C | E | B | D♭ | A | F | E♭ | G | A♭ | ←R₂
+P₁₀→ | B♭ | D | G♭ | A♭ | C | G | A | F | D♭ | B | D♯ | E | ←R₁₀
+P₉→ | A | C♯ | F | G | B | F♯ | A♭ | E | C | B♭ | D | E♭ | ←R₉
+| ↑RI₃ | ↑RI₇ | ↑RI₁₁ | ↑RI₁ | ↑RI₅ | ↑RI₀ | ↑RI₂ | ↑RI₁₀ | ↑RI₆ | ↑RI₄ | ↑RI₈ | ↑RI₉ |
 
 #### 34.7.4.
 
@@ -1334,10 +1334,10 @@ Resposta.
 
 Resposta.
 
-  1. Conjunto 1: 3, 7, 11. Forma normal: [3, 7, 11] Forma prima: (048) Vetor intervalico: 000300
+  1. Conjunto 1: 3, 7, 11. Forma normal: [3, 7, 11] Forma prima: (048) Vetor intervalar: 000300
 
-  2. Conjunto 2: 1, 5, 0. Forma normal: [0, 1, 5] Forma prima: (015) Vetor intervalico: 100110
+  2. Conjunto 2: 1, 5, 0. Forma normal: [0, 1, 5] Forma prima: (015) Vetor intervalar: 100110
 
-  3. Conjunto 3: 2, 10, 6. Forma normal: [2, 6, 10] Forma prima: (048) Vetor intervalico: 000300
+  3. Conjunto 3: 2, 10, 6. Forma normal: [2, 6, 10] Forma prima: (048) Vetor intervalar: 000300
 
-  4. Conjunto 4: 4, 8, 9. Forma normal: [4, 8, 9] Forma prima: (015) Vetor intervalico: 100110
+  4. Conjunto 4: 4, 8, 9. Forma normal: [4, 8, 9] Forma prima: (015) Vetor intervalar: 100110

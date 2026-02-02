@@ -28,6 +28,6 @@ Forneca duas notas enarmonicamente equivalentes para cada nota dada.
 
 Resposta.
 
-1\. $\text{G}^𝄫$ e $\text{E}^♯$; 2. $\text{D}^♯$ e $\text{F}^𝄫$; 3. $\text{G}^𝄪$ e $\text{B}^𝄫$; 4. $\text{G}^♭$ e $\text{E}^𝄪$
+1\. G𝄫 e E♯; 2. D♯ e F𝄫; 3. G𝄪 e B𝄫; 4. G♭ e E𝄪
 
 Versoes em PDF do livro-texto, exercicios para casa e exercicios praticos podem ser encontradas em [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)

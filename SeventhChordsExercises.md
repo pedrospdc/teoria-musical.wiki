@@ -8,15 +8,15 @@ Analise os acordes dados com cifras acima e algarismos romanos abaixo.
 
 Resposta.
 
-1\. $\text{D}^{7}$, $\text{V}^{7}$
+1\. D⁷, V⁷
 
-2\. $\text{G}{\Delta}^{7}$, $\text{IV}^{M7}$
+2\. G⁷, IVᴹ⁷
 
-3\. $\text{D}^♯{}^ø{}^{7}$, $\text{ii}^ø{}^{7}$
+3\. D♯ø⁷, iiø⁷
 
-4\. $\text{B}\text{m}^{7}/\text{D}$, $\text{iii}^{7}/\text{3rd}$
+4\. Bm⁷/D, iii⁷/3rd
 
-5\. $\text{C}^♯{}^{\circ}{}^{7}/\text{E}$, $\text{vii}^{\circ}{}^{7}/\text{3rd}$
+5\. C♯°⁷/E, vii°⁷/3rd
 
 ### 2.
 
@@ -28,13 +28,13 @@ Resposta.
 
 1\. Bm7, B-D-F♯-A
 
-2\. $\text{A}^ø{}^{7}$, A-C-E♭-G
+2\. Aø⁷, A-C-E♭-G
 
-3\. $\text{C}^♯{}^ø{}^{7}$, C♯-E-G-B
+3\. C♯ø⁷, C♯-E-G-B
 
-4\. $\text{G}^{7}$, G-B♮-D-F
+4\. G⁷, G-B♮-D-F
 
-5\. Emaj$\text{}^{7}$/G♯, G♯-B-D♯-E
+5\. Emaj⁷/G♯, G♯-B-D♯-E
 
 ### 3.
 
@@ -50,8 +50,8 @@ Analise as harmonias nos trechos com cifras acima e algarismos romanos abaixo.
 
 Resposta.
 
-a. "No Scrubs": 1. $\text{D}^♭{}\text{m}^{7}$, $\text{iv}^{7}$; 2. $\text{A}^♭{}\text{m}$, $\text{i}$; 3. $\text{E}^♭{}^{7}$, $\text{V}^{7}$; 4. $\text{A}^♭{}\text{m}$, $\text{i}$
+a. "No Scrubs": 1. D♭m⁷, iv⁷; 2. A♭m, i; 3. E♭⁷, V⁷; 4. A♭m, i
 
-b. Mozart: 1. $\text{C}$, $\text{I}$; 2. $\text{G}^{7}/\text{D}$, $\text{V}^{7}/\text{5th}$; 3. $\text{C}$, $\text{I}$; 4. $\text{F}/\text{C}$, $\text{IV}/\text{5th}$; 5. $\text{C}$, $\text{I}$; 6. $\text{G}^{7}/\text{B}$, $\text{V}^{7}/\text{3rd}$; 7. $\text{C}$, $\text{I}$; Tipo de cadencia: Cadencia Autentica (CA)
+b. Mozart: 1. C, I; 2. G⁷/D, V⁷/5th; 3. C, I; 4. F/C, IV/5th; 5. C, I; 6. G⁷/B, V⁷/3rd; 7. C, I; Tipo de cadencia: Cadencia Autentica (CA)
 
 Clique [aqui para baixar o dever de casa.](http://musictheory.pugetsound.edu/hw/MT21C_HW_7.pdf)

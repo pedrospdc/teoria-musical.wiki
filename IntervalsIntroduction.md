@@ -30,7 +30,7 @@ _Intervalos Justos_ : | Unissono, 4J, 5J, 8va
 ---|---
 _Intervalos Maiores ou Menores_ : | 2a, 3a, 6a, 7a
 
-Intervalos justos sao sempre de natural para natural, de sustenido para sustenido e de bemol para bemol, exceto para as quartas e quintas entre $\text{B}$ e $\text{F}$, que envolvem $\text{B}$ a $\text{F}^♯$ e $\text{B}^♭$ a $\text{F}$.
+Intervalos justos sao sempre de natural para natural, de sustenido para sustenido e de bemol para bemol, exceto para as quartas e quintas entre B e F, que envolvem B a F♯ e B♭ a F.
 
 ![](external/images/unit1/intervals-perfect-except-B-to-F.svg)
 

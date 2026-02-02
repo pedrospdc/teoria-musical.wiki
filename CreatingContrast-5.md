@@ -12,7 +12,7 @@ O baixo elétrico e o groove da bateria entram no Verso 2, engrossando a textura
 
 Figura 15.3.2. Verso 2 de "Rude"
 
-No pré-refrão, as guitarras e o baixo possuem mínimas e semínimas legato, enquanto o baterista toca colcheias em cross-stick (se contarmos em um $\begin{smallmatrix}4\\\4\end{smallmatrix}$ lento). Sem o contratempo da caixa, a textura se torna mais leve.
+No pré-refrão, as guitarras e o baixo possuem mínimas e semínimas legato, enquanto o baterista toca colcheias em cross-stick (se contarmos em um 4/4 lento). Sem o contratempo da caixa, a textura se torna mais leve.
 
 Figura 15.3.3. Pré-Refrão de "Rude"
 

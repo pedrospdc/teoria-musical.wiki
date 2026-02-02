@@ -6,7 +6,7 @@ Rotularemos as subfrases com letras (_a,_ _b,_ etc.). Quando uma subfrase se rep
 
 Incluimos a analise de subfrases neste texto porque muitas composicoes possuem unidades melodicas de dois compassos. Analisar subfrases nos ajuda a compreender a construcao das melodias.
 
-No exemplo a seguir, observe que as subfrases _a_ e _a'_ tem as mesmas primeiras seis notas ($\text{G}^♯$–$\text{F}^♯$–$\text{B}$–$\text{C}^♯$–$\text{E}$–$\text{E}$).
+No exemplo a seguir, observe que as subfrases _a_ e _a'_ tem as mesmas primeiras seis notas (G♯–F♯–B–C♯–E–E).
 
 ![](external/images/unit2/phrase-subphrase-dont-stop-thinking-about.svg)
 

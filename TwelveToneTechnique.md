@@ -22,10 +22,10 @@ Os quatro tipos de formas da serie usados na tecnica dodecafonica sao original (
 
 ###  Subsecao 34.1.2 Numeros de Transposicao
 
-Cada forma da serie pode ser transposta para comecar em qualquer nota da escala cromatica. Usaremos os mesmos [inteiros de altura](SetTheorySection.html#IntegerNotationForPitches "Subsecao 33.1.2: Notacao Inteira para Alturas") da teoria dos conjuntos. Para originais e inversoes, usaremos P e I acompanhados de um inteiro de altura para especificar a nota inicial. Por exemplo, P$\text{}_{0}$ e uma serie dodecafonica comecando em Do (inteiro de altura 0), P$\text{}_{3}$ e uma serie comecando em Mib, e assim por diante. O mesmo vale para formas da serie como I$\text{}_{2}$ (comecando em Re), I$\text{}_{5}$ (comecando em Fa), e assim por diante.
+Cada forma da serie pode ser transposta para comecar em qualquer nota da escala cromatica. Usaremos os mesmos [inteiros de altura](SetTheorySection.html#IntegerNotationForPitches "Subsecao 33.1.2: Notacao Inteira para Alturas") da teoria dos conjuntos. Para originais e inversoes, usaremos P e I acompanhados de um inteiro de altura para especificar a nota inicial. Por exemplo, P₀ e uma serie dodecafonica comecando em Do (inteiro de altura 0), P₃ e uma serie comecando em Mib, e assim por diante. O mesmo vale para formas da serie como I₂ (comecando em Re), I₅ (comecando em Fa), e assim por diante.
 
 ![](external/images/unit12/12-tone-example-P-I-transposition-numbers-B.svg)
 
-No entanto, as formas da serie retrogrado (R) e retrogrado da inversao (RI) usam o inteiro de altura da _ultima_ nota da serie para designar seu nivel de transposicao. Portanto, R$\text{}_{1}$ _termina_ em Do#, e RI$\text{}_{7}$ _termina_ em Sol.
+No entanto, as formas da serie retrogrado (R) e retrogrado da inversao (RI) usam o inteiro de altura da _ultima_ nota da serie para designar seu nivel de transposicao. Portanto, R₁ _termina_ em Do#, e RI₇ _termina_ em Sol.
 
 ![](external/images/unit12/12-tone-example-R-RI-transposition-numbers-B.svg)

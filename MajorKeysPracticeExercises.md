@@ -8,9 +8,9 @@ Utilizando o padrao TTSTTTS, escreva as escalas maiores especificadas sem usar a
 
 Resposta.
 
-1\. $\text{D}^♭$ $\text{E}^♭$ $\text{F}$ $\text{G}^♭$ $\text{A}^♭$ $\text{B}^♭$ $\text{C}$
+1\. D♭ E♭ F G♭ A♭ B♭ C
 
-2\. $\text{A}$ $\text{B}$ $\text{C}^♯$ $\text{D}$ $\text{E}$ $\text{F}^♯$ $\text{G}^♯$
+2\. A B C♯ D E F♯ G♯
 
 ### 2.
 
@@ -20,9 +20,9 @@ Dada a armadura de clave, especifique a tonalidade maior.
 
 Resposta.
 
-1\. $\text{A}^♭$; 2. $\text{A}$; 3. $\text{G}$; 4. $\text{E}^♭$; 5. $\text{F}$; 6. $\text{D}$; 7. $\text{C}^♯$;
+1\. A♭; 2. A; 3. G; 4. E♭; 5. F; 6. D; 7. C♯;
 
-8\. $\text{E}$; 9. $\text{B}^♭$; 10. $\text{D}^♭$; 11. $\text{F}^♯$; 12. $\text{B}$; 13. $\text{C}^♭$; 14. $\text{G}^♭$
+8\. E; 9. B♭; 10. D♭; 11. F♯; 12. B; 13. C♭; 14. G♭
 
 ### 3.
 

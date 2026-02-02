@@ -1,14 +1,14 @@
 ##  Secao 23.2 O V7 e a Ger+6 como Acordes Pivo
 
-Neste primeiro tipo de modulacao enarmonica, o pivo para a nova tonalidade consistira no $\text{V}^{7}$ sendo reinterpretado enarmonicamente como uma $\text{Ger}^{+6}$, ou na $\text{Ger}^{+6}$ sendo reinterpretada enarmonicamente como $\text{V}^{7}$. Dominantes secundarias, como $\text{V}^{7}/\text{IV}$, $\text{V}^{7}/\text{V}$, etc., tambem serao reinterpretadas harmonicamente como acordes de $\text{Ger}^{+6}$ (e vice-versa) em modulacoes enarmonicas.
+Neste primeiro tipo de modulacao enarmonica, o pivo para a nova tonalidade consistira no V⁷ sendo reinterpretado enarmonicamente como uma Ger⁺⁶, ou na Ger⁺⁶ sendo reinterpretada enarmonicamente como V⁷. Dominantes secundarias, como V⁷/IV, V⁷/V, etc., tambem serao reinterpretadas harmonicamente como acordes de Ger⁺⁶ (e vice-versa) em modulacoes enarmonicas.
 
-Como vimos na secao anterior, o acorde de setima da dominante e o acorde de $\text{Ger}^{+6}$ tem o mesmo som, mas sao grafados de forma diferente. Isso envolve uma reestruturacao enarmonica relativamente direta. Mais comumente, a nota mais aguda do acorde e reestruturada enarmonicamente para visualizar a alternativa enarmonica.
+Como vimos na secao anterior, o acorde de setima da dominante e o acorde de Ger⁺⁶ tem o mesmo som, mas sao grafados de forma diferente. Isso envolve uma reestruturacao enarmonica relativamente direta. Mais comumente, a nota mais aguda do acorde e reestruturada enarmonicamente para visualizar a alternativa enarmonica.
 
 ![](external/images/unit6/enh-mod-V7-respell-top-note.svg)
 
 Figura 23.2.1.
 
-Cada acorde acima implica uma tonalidade baseada em sua grafia: o acorde de setima da dominante ocorre diatonicamente apenas sobre o $\hat{5} $ grau da escala em tonalidade maior, enquanto o acorde de $\text{Ger}^{+6}$ mais comumente ocorre com a nota mais grave sobre o $\hat{6} $ grau abaixado.
+Cada acorde acima implica uma tonalidade baseada em sua grafia: o acorde de setima da dominante ocorre diatonicamente apenas sobre o 5̂ grau da escala em tonalidade maior, enquanto o acorde de Ger⁺⁶ mais comumente ocorre com a nota mais grave sobre o 6̂ grau abaixado.
 
 Menos comumente, as tres notas inferiores podem ser reestruturadas e a nota mais aguda pode ser mantida como nota comum.
 
@@ -20,7 +20,7 @@ Lembre-se, voce nao vera essa reestruturacao na musica que esta analisando. Voce
 
 Os exemplos abaixo ilustram algumas das maneiras como essa modulacao enarmonica ocorre em pecas do repertorio.
 
-No primeiro exemplo do bale O Quebra-Nozes de Tchaikovsky, um $\text{D}^{7}$ esta grafado na pauta como Re-Fa#-La-Si# de modo que soa como um $\text{V}^{7}/\text{IV}$ em Re Maior, mas esta grafado e resolve como uma $\text{Ger}^{+6}$ na tonalidade de Fa# menor.
+No primeiro exemplo do bale O Quebra-Nozes de Tchaikovsky, um D⁷ esta grafado na pauta como Re-Fa#-La-Si# de modo que soa como um V⁷/IV em Re Maior, mas esta grafado e resolve como uma Ger⁺⁶ na tonalidade de Fa# menor.
 
 ![](external/images/unit6/enh-mod-waltz-of-flowers-A.svg)
 
@@ -30,7 +30,7 @@ No primeiro exemplo do bale O Quebra-Nozes de Tchaikovsky, um $\text{D}^{7}$ est
 
 Figura 23.2.3. Tchaikovsky, O Quebra-Nozes, "Valsa das Flores" (1892)
 
-No exemplo a seguir, do segundo movimento da Quinta Sinfonia de Beethoven, os mesmos acordes pivo sao usados como no exemplo acima -- $\text{V}^{7}/\text{IV}$ em Lab Maior e enarmonicamente reestruturado e resolve como uma $\text{Ger}^{+6}$ em Do Maior.
+No exemplo a seguir, do segundo movimento da Quinta Sinfonia de Beethoven, os mesmos acordes pivo sao usados como no exemplo acima -- V⁷/IV em Lab Maior e enarmonicamente reestruturado e resolve como uma Ger⁺⁶ em Do Maior.
 
 ![](external/images/unit6/enh-mod-beeth-5th-ii-Ab-A.svg)
 
@@ -38,7 +38,7 @@ No exemplo a seguir, do segundo movimento da Quinta Sinfonia de Beethoven, os me
 
 Figura 23.2.4. Beethoven, Sinfonia No. 5, Op. 67, II (1808)
 
-No exemplo a seguir de Les Miserables, uma $\text{Ger}^{+6}$ em Mi menor esta grafada como um acorde de $\text{V}^{7}$ em Fa Maior e resolve no acorde de I em Fa Maior.
+No exemplo a seguir de Les Miserables, uma Ger⁺⁶ em Mi menor esta grafada como um acorde de V⁷ em Fa Maior e resolve no acorde de I em Fa Maior.
 
 ![](external/images/unit6/enh-mod-les-mis-A.svg)
 

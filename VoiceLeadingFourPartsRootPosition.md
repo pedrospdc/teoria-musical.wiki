@@ -42,7 +42,7 @@ Ha uma excecao, que nos leva ao seguinte principio:
 
 Quando o baixo se move por intervalo de 2a na progressao deceptiva no modo menor (V-VI em Do menor), _sempre_ mova a 3a do acorde de V um grau acima enquanto as outras notas (a 5a e a fundamental dobrada) se movem em movimento contrario ao baixo.
 
-Nessa situacao, duas vozes se movem em direcao ascendente e duas vozes se movem em direcao descendente. Isso resulta em uma 3a dobrada no acorde de VI. No modo maior, use essa solucao de conducao de vozes se $\hat{7} $ estiver na voz de soprano (porque e uma nota de tendencia — veja o [Item 1](RulesOfMelody.html#TendencyTones "Item 1") na [Secao 26.5](RulesOfMelody.html "Secao 26.5: Regras de Melodia")).
+Nessa situacao, duas vozes se movem em direcao ascendente e duas vozes se movem em direcao descendente. Isso resulta em uma 3a dobrada no acorde de VI. No modo maior, use essa solucao de conducao de vozes se 7̂ estiver na voz de soprano (porque e uma nota de tendencia — veja o [Item 1](RulesOfMelody.html#TendencyTones "Item 1") na [Secao 26.5](RulesOfMelody.html "Secao 26.5: Regras de Melodia")).
 
 ![](external/images/unit8/voice-leading-deceptive-cadence-minor.svg)
 
@@ -52,11 +52,11 @@ Os dois exemplos a seguir demonstram as duas maneiras possiveis de lidar com a p
 
 ![](external/images/unit8/voice-leading-deceptive-cadence-A.svg)
 
-Figura 26.7.6. $\hat{7} $ na voz de soprano na progressao deceptiva em maior
+Figura 26.7.6. 7̂ na voz de soprano na progressao deceptiva em maior
 
 ![](external/images/unit8/voice-leading-deceptive-cadence-B.svg)
 
-Figura 26.7.7. $\hat{7} $ em uma voz interna na progressao deceptiva em maior
+Figura 26.7.7. 7̂ em uma voz interna na progressao deceptiva em maior
 
 ###  Subsecao 26.7.4 Repeticao da nota do baixo
 

@@ -22,7 +22,7 @@ Aqui esta um exemplo de frase de cinco compassos. Observe que o acorde final (um
 
 Figura 11.4.3. Shaffer Smith, Mikkel Eriksen, Tor Erik Hermansen, Espen Lind, Beyonce Knowles, "Irreplaceable" (2006)
 
-Aqui esta um exemplo de frase de seis compassos que termina com uma cadencia $\text{V}^{7}$-$\text{i}$ em $\text{Sol}$ menor.
+Aqui esta um exemplo de frase de seis compassos que termina com uma cadencia V⁷-i em Sol menor.
 
 ![](external/images/unit2/phrase-6bar-k550iii.svg)
 

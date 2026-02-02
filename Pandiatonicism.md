@@ -1,6 +1,6 @@
 ##  Secao 32.2 Pandiatonicismo
 
-Pandiatonicismo refere-se ao uso de todas as notas diatonicas sem a necessidade de que os graus da escala ou as harmonias progridam ou funcionem tonalmente (V nao precisa progredir para I, $\hat{7} $ nao precisa resolver em $\hat{8} $, etc.). Frequentemente ouve-se como uma massa sonora de notas da escala maior, ou como acordes formados por combinacoes nao tradicionais de notas de uma escala maior, geralmente com pelo menos um intervalo de 2a na disposicao do acorde.
+Pandiatonicismo refere-se ao uso de todas as notas diatonicas sem a necessidade de que os graus da escala ou as harmonias progridam ou funcionem tonalmente (V nao precisa progredir para I, 7̂ nao precisa resolver em 8̂, etc.). Frequentemente ouve-se como uma massa sonora de notas da escala maior, ou como acordes formados por combinacoes nao tradicionais de notas de uma escala maior, geralmente com pelo menos um intervalo de 2a na disposicao do acorde.
 
 No primeiro exemplo, observe como Stravinsky cria uma massa sonora a partir das notas da escala maior.
 

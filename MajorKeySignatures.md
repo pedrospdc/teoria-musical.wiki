@@ -18,19 +18,19 @@ Figura 2.3.3. Armaduras de Clave Maiores com Bemois
 
 E importante memorizar a ordem dos sustenidos e bemois, ja que voce estara escrevendo armaduras de clave regularmente.
 
-A ordem dos sustenidos e $\text{F}$-$\text{C}$-$\text{G}$-$\text{D}$-$\text{A}$-$\text{E}$-$\text{B}$, frequentemente lembrada por um mnemônico. Um mnemônico comum para a ordem dos sustenidos e "Fa-Do-Sol-Re-La-Mi-Si."
+A ordem dos sustenidos e F-C-G-D-A-E-B, frequentemente lembrada por um mnemônico. Um mnemônico comum para a ordem dos sustenidos e "Fa-Do-Sol-Re-La-Mi-Si."
 
-A ordem dos bemois e $\text{B}$-$\text{E}$-$\text{A}$-$\text{D}$-$\text{G}$-$\text{C}$-$\text{F}$. E o inverso da ordem dos sustenidos. E facil de lembrar: "Si-Mi-La-Re-Sol-Do-Fa."
+A ordem dos bemois e B-E-A-D-G-C-F. E o inverso da ordem dos sustenidos. E facil de lembrar: "Si-Mi-La-Re-Sol-Do-Fa."
 
 Um mnemônico que funciona nas duas direcoes e "Fa-Do-Sol-Re-La-Mi-Si," que ao contrario fica "Si-Mi-La-Re-Sol-Do-Fa."
 
-Um recurso util para lembrar a ordem das tonalidades em relacao a ordem de sustenidos e bemois e o ciclo de quintas. A medida que se sobe em quintas (sentido horario), as armaduras de clave ganham um grau a mais de sustenido. ($\text{C}$ ate $\text{G}$ e uma quinta porque $\text{C}$=1, $\text{D}$=2, $\text{E}$=3, $\text{F}$=4 e $\text{G}$=5.) A medida que se desce em quintas (sentido anti-horario), as armaduras de clave ganham um grau a mais de bemol.
+Um recurso util para lembrar a ordem das tonalidades em relacao a ordem de sustenidos e bemois e o ciclo de quintas. A medida que se sobe em quintas (sentido horario), as armaduras de clave ganham um grau a mais de sustenido. (C ate G e uma quinta porque C=1, D=2, E=3, F=4 e G=5.) A medida que se desce em quintas (sentido anti-horario), as armaduras de clave ganham um grau a mais de bemol.
 
 ![Circle of Fifths for Major Keys](external/images/unit1/circle-of-fifths-major.svg)
 
 Figura 2.3.4. Ciclo de Quintas para Tonalidades Maiores
 
-Observe as tonalidades sobrepostas na parte inferior do ciclo. $\text{B}$ maior e enarmonicamente equivalente a $\text{C}^♭$ maior, $\text{F}^♯$ maior e enarmonicamente equivalente a $\text{G}^♭$ maior, e $\text{C}^♯$ maior e enarmonicamente equivalente a $\text{D}^♭$ maior.
+Observe as tonalidades sobrepostas na parte inferior do ciclo. B maior e enarmonicamente equivalente a C♭ maior, F♯ maior e enarmonicamente equivalente a G♭ maior, e C♯ maior e enarmonicamente equivalente a D♭ maior.
 
 ###  Subsecao 2.3.1 Identificando Armaduras de Clave
 

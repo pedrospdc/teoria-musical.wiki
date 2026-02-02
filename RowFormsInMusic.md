@@ -12,7 +12,7 @@ As series tambem podem ser apresentadas contrapontisticamente ou harmonicamente.
 
 Figura 34.5.2. Dois exemplos de tetracordes de uma serie apresentados contrapontisticamente
 
-No exemplo final desta secao, as duas series sao apresentadas em textura de melodia-acompanhamento, com P$\text{}_{0}$ contendo a melodia e R$\text{}_{0}$ ocorrendo como acordes.
+No exemplo final desta secao, as duas series sao apresentadas em textura de melodia-acompanhamento, com P₀ contendo a melodia e R₀ ocorrendo como acordes.
 
 ![](external/images/unit12/12-tone-basic-row-chords-in-music.svg)
 

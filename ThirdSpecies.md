@@ -8,11 +8,11 @@ Na terceira especie, escreve-se quatro seminimas para cada semibreve no cantus f
 
      1. Se o cantus firmus estiver na voz inferior, o penultimo compasso da voz superior pode ser:
 
-        1. $\hat{4} $–$\hat{5} $–$\hat{6} $–$\hat{7} $, ou
+        1. 4̂–5̂–6̂–7̂, ou
 
-        2. $\hat{2} $–$\hat{1} $–$\hat{6} $–$\hat{7} $ (a _cambiata_ — veja 5.b. abaixo)
+        2. 2̂–1̂–6̂–7̂ (a _cambiata_ — veja 5.b. abaixo)
 
-     2. Se o _cantus firmus_ estiver na parte superior, o penultimo compasso da voz inferior e $\hat{7} $–$\hat{5} $–$\hat{6} $–$\hat{7} $.
+     2. Se o _cantus firmus_ estiver na parte superior, o penultimo compasso da voz inferior e 7̂–5̂–6̂–7̂.
 
 ![](external/images/unit10/ctrpt-3rd-sp-concluding-formulas.svg)
 

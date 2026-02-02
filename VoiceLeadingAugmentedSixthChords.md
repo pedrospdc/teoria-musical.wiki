@@ -2,28 +2,28 @@
 
 Pode ser util [revisar os tres tipos de acordes de sexta aumentada](TypesOfAugmentedSixthChords.html "Secao 21.2: Tipos de Acordes de Sexta Aumentada") antes de discutir como se conduzem as vozes deles.
 
-A alteracao mais marcante nos tres acordes de sexta aumentada e sustenido$\hat{4} $, que quase sempre resolve ascendentemente para $\hat{5} $.
+A alteracao mais marcante nos tres acordes de sexta aumentada e sustenido4̂, que quase sempre resolve ascendentemente para 5̂.
 
 ![](external/images/unit9/vl-aug6-to-V.svg)
 
-Figura 29.4.1. Sustenido$\hat{4} $ para $\hat{5} $ na resolucao para V
+Figura 29.4.1. Sustenido4̂ para 5̂ na resolucao para V
 
-O grau sustenido$\hat{4} $ tambem resolve para $\hat{5} $ quando um acorde de sexta aumentada resolve para o acorde de $\text{}^{6}_{4}$ Cadencial.
+O grau sustenido4̂ tambem resolve para 5̂ quando um acorde de sexta aumentada resolve para o acorde de ⁶₄ Cadencial.
 
 ![](external/images/unit9/vl-aug6-to-cad-64.svg)
 
-Figura 29.4.2. Sustenido$\hat{4} $ para $\hat{5} $ na resolucao para o $\text{}^{6}_{4}$ Cadencial
+Figura 29.4.2. Sustenido4̂ para 5̂ na resolucao para o ⁶₄ Cadencial
 
-Com o acorde de sexta aumentada alema enarmonico (abreviado $\text{EnGer}^{+6}$, contendo bemol$\hat{6} $, $\hat{1} $, sustenido$\hat{2} $ e sustenido$\hat{4} $), sustenido$\hat{2} $ e sustenido$\hat{4} $ resolvem ascendentemente para membros de um acorde maior de $\text{I}^{6}_{4}$.
+Com o acorde de sexta aumentada alema enarmonico (abreviado EnGer⁺⁶, contendo bemol6̂, 1̂, sustenido2̂ e sustenido4̂), sustenido2̂ e sustenido4̂ resolvem ascendentemente para membros de um acorde maior de I⁶₄.
 
 ![](external/images/unit9/vl-en-ger-aug6-to-cad-64.svg)
 
-Figura 29.4.3. Sustenido$\hat{2} $ e sustenido$\hat{4} $ resolvendo ascendentemente em um $\text{EnGer}^{+6}$
+Figura 29.4.3. Sustenido2̂ e sustenido4̂ resolvendo ascendentemente em um EnGer⁺⁶
 
-A excecao a regra de sustenido$\hat{4} $ para $\hat{5} $ ocorre quando um acorde de sexta aumentada resolve para $\text{V}^{7}$; nesse caso, sustenido$\hat{4} $ resolve para bequadro$\hat{4} $, que e a setima do acorde de $\text{V}^{7}$.
+A excecao a regra de sustenido4̂ para 5̂ ocorre quando um acorde de sexta aumentada resolve para V⁷; nesse caso, sustenido4̂ resolve para bequadro4̂, que e a setima do acorde de V⁷.
 
 ![](external/images/unit9/vl-Fr6-to-V7.svg)
 
-Figura 29.4.4. Sustenido$\hat{4} $ para bequadro$\hat{4} $ na resolucao para $\text{V}^{7}$
+Figura 29.4.4. Sustenido4̂ para bequadro4̂ na resolucao para V⁷
 
-Se voce conduzir as vozes de um acorde de sexta aumentada para algo diferente de $\text{V}$, $\text{V}^{7}$ ou $\text{i}^{6}_{4}$, mova todas as vozes suavemente, evitando paralelismos indesejaveis e empregando dobramentos adequados.
+Se voce conduzir as vozes de um acorde de sexta aumentada para algo diferente de V, V⁷ ou i⁶₄, mova todas as vozes suavemente, evitando paralelismos indesejaveis e empregando dobramentos adequados.
