@@ -1,117 +1,117 @@
-##  Exercises 26.13 Exercícios Práticos
+##  Exercicios 26.13 Exercicios Praticos
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Day One 
+Dia Um
 
 #### 1.
 
-For bass movement of a 3rd or 6th, in the superior voices hold two common tones and move the other voice by step. For bass movement of a 2nd, move the superior voices in contrary motion to the bass with the exception of the deceptive progressão, which has special rules. Keep track of doubling by specifying which voice has the root, third, or fifth for each acorde. 
+Para movimento do baixo por 3a ou 6a, nas vozes superiores mantenha duas notas comuns e mova a outra voz por grau conjunto. Para movimento do baixo por 2a, mova as vozes superiores em movimento contrario ao baixo, com excecao da progressao deceptiva, que possui regras especiais. Acompanhe o dobramento especificando qual voz tem a fundamental, a terca ou a quinta de cada acorde.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-3rds-6ths.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-3rds-6ths-ANSWER.svg)
 
 #### 2.
 
-For bass movement of a 4th, either (1) hold one common tone and move the two voices by step, or (2) move the superior voices in the same direction. Keep track of doubling by specifying which voice has the root, third, or fifth for each acorde. 
+Para movimento do baixo por 4a, (1) mantenha uma nota comum e mova as duas vozes por grau conjunto, ou (2) mova as vozes superiores na mesma direcao. Acompanhe o dobramento especificando qual voz tem a fundamental, a terca ou a quinta de cada acorde.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-4ths.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-4ths-ANSWER.svg)
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Day Two 
+Dia Dois
 
 #### 3.
 
-Given the bass line and figured bass symbols, analyze the Roman numerals below the pauta and add soprano, alto, and tenor parts in “chorale-style,” following rules of good condução de vozes. Choose the beginning register for each superior part carefully, considering the number of times the bass moves by the intervalo of a 2nd. 
+Dada a linha de baixo e os simbolos de baixo cifrado, analise os algarismos romanos abaixo da pauta e adicione as partes de soprano, contralto e tenor em "estilo coral", seguindo as regras de boa conducao de vozes. Escolha cuidadosamente o registro inicial de cada voz superior, considerando o numero de vezes que o baixo se move por intervalo de 2a.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-day-2-dmin.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-day-2-dmin-ANSWER.svg)
 
 #### 4.
 
-Given the bass line, analyze the Roman numerals below the pauta and add soprano, alto, and tenor parts in “teclado-style” (all three superior voices in the treble clave), following rules of good condução de vozes. Choose the beginning register for each superior part carefully, considering the direction of the bass line. 
+Dada a linha de baixo, analise os algarismos romanos abaixo da pauta e adicione as partes de soprano, contralto e tenor em "estilo pianistico" (todas as tres vozes superiores na clave de sol), seguindo as regras de boa conducao de vozes. Escolha cuidadosamente o registro inicial de cada voz superior, considerando a direcao da linha do baixo.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-day-2-Gmaj.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-day-2-Gmaj-ANSWER.svg)
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Day Three 
+Dia Tres
 
 #### 5.
 
-Analyze the Roman numerals in the blanks below the pauta and the doublings of the acordes in the squares—specifying Root, 3rd, or 5th—for J.S. Bach’s Chorale 367, Befiehl du deine Wege. 
+Analise os algarismos romanos nos espacos abaixo da pauta e os dobramentos dos acordes nos quadrados — especificando Fundamental, 3a ou 5a — para o Coral 367 de J.S. Bach, Befiehl du deine Wege.
 
 ![](external/images/unit8/PRAC-EXER-analyze-1st-inv-voicings.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit8/PRAC-EXER-analyze-1st-inv-voicings-ANSWER.svg)
 
 #### 6.
 
-Given the bass line and [figured bass symbols](FiguredBassInversionSymbols.html "Seção 16.2: Figured Bass Inversion Symbols"), analyze the Roman numerals and add soprano, alto, and tenor parts in chorale style. Review the special rule for doubling in diminished tríades in first inversion. You may wish to review [figured bass with chromatic alterations](FiguredBassAdditionalInformation.html#FiguredBassWithChromaticAlterations "Figura 16.5.2"). 
+Dada a linha de baixo e os [simbolos de baixo cifrado](FiguredBassInversionSymbols.html "Secao 16.2: Simbolos de Inversao no Baixo Cifrado"), analise os algarismos romanos e adicione as partes de soprano, contralto e tenor em estilo coral. Revise a regra especial de dobramento em triades diminutas em primeira inversao. Voce pode querer revisar o [baixo cifrado com alteracoes cromaticas](FiguredBassAdditionalInformation.html#FiguredBassWithChromaticAlterations "Figura 16.5.2").
 
 ![](external/images/unit8/PRAC-EXER-1st-inv-w-fig-bass.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit8/PRAC-EXER-1st-inv-w-fig-bass-ANSWER.svg)
 
 #### 7.
 
-Harmonize the melody making sure your progressão follows the [Harmonic Flowchart](HarmonicFunction.html#HarmonicFlowchart "Subsection 9.4.1: The Harmonic Flowchart") (analyze the [harmonic function](HarmonicFunction.html "Seção 9.4: Harmonic Function") of each acorde, abbreviated as “HF”), then add alto, tenor, and bass parts in chorale style following rules of good condução de vozes. Use first-inversion acordes to make a smoother bass line. 
+Harmonize a melodia certificando-se de que sua progressao segue o [Fluxograma Harmonico](HarmonicFunction.html#HarmonicFlowchart "Subsecao 9.4.1: O Fluxograma Harmonico") (analise a [funcao harmonica](HarmonicFunction.html "Secao 9.4: Funcao Harmonica") de cada acorde, abreviada como "FH"), depois adicione as partes de contralto, tenor e baixo em estilo coral, seguindo as regras de boa conducao de vozes. Use acordes em primeira inversao para criar uma linha de baixo mais suave.
 
 ![](external/images/unit8/PRAC-EXER-1st-inv-harmonize-mel.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit8/PRAC-EXER-1st-inv-harmonize-mel-ANSWER.svg)
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Day Four 
+Dia Quatro
 
 #### 8.
 
-Analyze the figured bass symbols to specify Roman numerals with inversion symbols below the pauta. Add soprano, alto, and tenor parts in teclado style. Specify root, third, and fifth for every acorde. Additionally, specify the six-four acorde type (pedal, passing, or cadential). 
+Analise os simbolos de baixo cifrado para especificar algarismos romanos com simbolos de inversao abaixo da pauta. Adicione as partes de soprano, contralto e tenor em estilo pianistico. Especifique fundamental, terca e quinta para cada acorde. Alem disso, especifique o tipo de acorde de quarta e sexta (pedal, passagem ou cadencial).
 
 ![](external/images/unit8/PRAC-EXER-2nd-inv-fig-bass.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit8/PRAC-EXER-2nd-inv-fig-bass-ANSWER.svg)
 
 #### 9.
 
-For the given Roman numeral progressão, provide soprano, alto, tenor, and bass voices in chorale style. Be careful not to exceed any voice’s range. Specify root, third, and fifth for every acorde. Additionally, specify the six-four acorde type. 
+Para a progressao de algarismos romanos dada, forneca as vozes de soprano, contralto, tenor e baixo em estilo coral. Tenha cuidado para nao exceder a extensao de nenhuma voz. Especifique fundamental, terca e quinta para cada acorde. Alem disso, especifique o tipo de acorde de quarta e sexta.
 
 ![](external/images/unit8/PRAC-EXER-2nd-inv-Rom-num.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit8/PRAC-EXER-2nd-inv-Rom-num-ANSWER.svg)
 
-Click [here to download the first homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_38.pdf)
+Clique [aqui para baixar a primeira tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_38.pdf)
 
-Click [here to download the second homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_39.pdf)
+Clique [aqui para baixar a segunda tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_39.pdf)
 
-Click [here to download the third homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_40.pdf)
+Clique [aqui para baixar a terceira tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_40.pdf)
 
-Click [here to download the fourth homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_41.pdf)
+Clique [aqui para baixar a quarta tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_41.pdf)
 
-PDF versions of the textbook, homework exercises, and exercícios práticos can be found at [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)
+Versoes em PDF do livro-texto, exercicios de tarefa e exercicios praticos podem ser encontrados em [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)

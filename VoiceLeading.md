@@ -1,15 +1,15 @@
-##  Seção 26.1 Condução de Vozes
+##  Secao 26.1 Conducao de Vozes
 
-Condução de vozes, also known as part writing, refers to rules about melodic motions of voices involved in harmonic progressions. The primary concerns behind condução de vozes rules are independence of parts, voicing of acordes, and economy of melodic motion for the sake of singable parts. 
+A conducao de vozes, tambem conhecida como escrita a vozes, refere-se as regras sobre os movimentos melodicos das vozes envolvidas em progressoes harmonicas. As principais preocupacoes por tras das regras de conducao de vozes sao a independencia das partes, a disposicao dos acordes e a economia de movimento melodico em prol de partes cantaveis.
 
-“SATB” condução de vozes refers to four-part acordes scored for soprano (S), alto (A), tenor (T), and bass (B) voices. Three-part acordes are often specified as SAB (soprano, alto, bass) but could be scored for any combination of the three voice types. SATB condução de vozes will also be referred to as “chorale-style” condução de vozes. 
+A conducao de vozes "SATB" refere-se a acordes a quatro vozes escritos para soprano (S), contralto (A), tenor (T) e baixo (B). Acordes a tres vozes sao frequentemente especificados como SAB (soprano, contralto, baixo), mas podem ser escritos para qualquer combinacao dos tres tipos vocais. A conducao de vozes SATB tambem sera chamada de conducao de vozes em "estilo coral".
 
 ![](external/images/unit8/voiceleading-satb-example.svg)
 
-Figura 26.1.1. Soprano, Alto, Tenor, and Bass voices on the grand pauta in “chorale-style” condução de vozes
+Figura 26.1.1. Vozes de soprano, contralto, tenor e baixo na pauta dupla em conducao de vozes "estilo coral"
 
-“Piano-style” condução de vozes means the three superior parts are in the superior pauta (the right hand part) and the bass is the only voice em clave de fá (the left hand part). 
+A conducao de vozes em "estilo pianistico" significa que as tres vozes superiores estao na pauta superior (parte da mao direita) e o baixo e a unica voz na clave de fa (parte da mao esquerda).
 
 ![](external/images/unit8/voiceleading-piano-style-example.svg)
 
-Figura 26.1.2. “Piano-style” condução de vozes
+Figura 26.1.2. Conducao de vozes em "estilo pianistico"

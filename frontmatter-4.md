@@ -1,9 +1,9 @@
-##  Acknowledgements Acknowledgements
+##  Agradecimentos
 
-I owe a huge thanks to Robert Beezer for recommending PreTeXt (formerly “MathBook XML”) as a means to author Music Theory for the 21st–Century Classroom. His work creating the “world” of PreTeXt made it easier than I could have imagined to create this text in all its forms (online, PDF, and print). 
+Devo um enorme agradecimento a Robert Beezer por recomendar o PreTeXt (anteriormente "MathBook XML") como meio para produzir o Teoria Musical para a Sala de Aula do Seculo XXI. Seu trabalho criando o "mundo" do PreTeXt tornou mais facil do que eu poderia imaginar criar este texto em todas as suas formas (online, PDF e impresso).
 
-Also of incredible value, and without whom this text would not exist, is Jahrme Risner, who helped me wrap my head around the nitty gritty of PreTeXt and patiently coached me through entering commands in the terminal. 
+Tambem de valor inestimavel, e sem o qual este texto nao existiria, e Jahrme Risner, que me ajudou a compreender os detalhes tecnicos do PreTeXt e pacientemente me orientou na execucao de comandos no terminal.
 
-I wish to thank my colleague, Gwynne Kuhner Brown, for co–piloting the use of this text at the University of Puget Sound and for suggesting extremely helpful clarifications and corrections. 
+Desejo agradecer a minha colega, Gwynne Kuhner Brown, por co-pilotar o uso deste texto na University of Puget Sound e por sugerir esclarecimentos e correcoes extremamente uteis.
 
-Finally, I must thank my wife, Dawn Padula, Director of Vocal Studies at the University of Puget Sound and musician extraordinaire, for entertaining my endless questions about my choices for musical examples and the clarity of explanations and diagrams.
+Por fim, devo agradecer a minha esposa, Dawn Padula, Diretora de Estudos Vocais na University of Puget Sound e musicista extraordinaria, por acolher minhas interminaveis perguntas sobre minhas escolhas de exemplos musicais e a clareza das explicacoes e diagramas.

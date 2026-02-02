@@ -1,10 +1,10 @@
-##  Seção 24.7 Ternary Form
+##  Secao 24.7 Forma Ternaria
 
-Ternary form is usually diagrammed as ABA and is described as “statement, digression, restatement.” 1 
+A forma ternaria e geralmente diagramada como ABA e descrita como "exposicao, digressao, reexposicao". 1
 
-Green, Douglass M. Form in Tonal Music: an Introduction to Analysis. 2d ed., Holt, Rinehart and Winston, 1979, p. 84
+Green, Douglass M. Form in Tonal Music: an Introduction to Analysis. 2a ed., Holt, Rinehart and Winston, 1979, p. 84
 
-A piece in a rather simple and straightforward ternary is shown below. 
+Uma peca em uma forma ternaria bastante simples e direta e mostrada abaixo.
 
 ![](external/images/unit7/bin-tern-ternary-mozart-k15mm-A.svg)
 
@@ -18,32 +18,32 @@ A piece in a rather simple and straightforward ternary is shown below.
 
 ![](external/images/unit7/bin-tern-ternary-mozart-k15mm-F.svg)
 
-Figura 24.7.1. Mozart, Andante in E-bemol major, K. 15mm
+Figura 24.7.1. Mozart, Andante em Mi bemol maior, K. 15mm
 
-Below is a diagram of K. 15mm by Mozart. 
+Abaixo esta um diagrama do K. 15mm de Mozart.
 
 ![](external/images/unit7/bin-tern-ternary-mozart-k15mm-DIAGRAM.svg)
 
-Figura 24.7.2. Diagram illustrating Binary Principle
+Figura 24.7.2. Diagrama ilustrando o Principio Binario
 
-Character pieces from the Romantic era with titles such as “Nocturne,” “Intermezzo,” and “Song Without Words,” among others, by composers such as Schubert, Chopin, Mendelssohn, Schumann, and Brahms, are often in a larger ternary form where each section might be longer than eight compassos. 
+Pecas de carater do periodo Romantico com titulos como "Noturno", "Intermezzo" e "Cancao sem Palavras", entre outros, de compositores como Schubert, Chopin, Mendelssohn, Schumann e Brahms, frequentemente estao em uma forma ternaria maior, onde cada secao pode ter mais de oito compassos.
 
-Below are examples from a larger ternary piece, Rachmaninov’s Prelude in C-sustenido minor, Op.3 No.2. 
+Abaixo estao exemplos de uma peca ternaria maior, o Preludio em Do sustenido menor de Rachmaninov, Op. 3 No. 2.
 
 ![](external/images/unit7/bin-tern-ternary-Rachmaninoff-A1.svg)
 
-Figura 24.7.3. Sergei Rachmaninoff, Prelude in C-sustenido minor, Op. 3 No. 2, First A section compassos 1–13
+Figura 24.7.3. Sergei Rachmaninov, Preludio em Do sustenido menor, Op. 3 No. 2, Primeira secao A, compassos 1-13
 
 ![](external/images/unit7/bin-tern-ternary-Rachmaninoff-B.svg)
 
-Figura 24.7.4. Rachmaninov, Prelude in C-sustenido minor, Op.3 No.2, B section compassos 14–42
+Figura 24.7.4. Rachmaninov, Preludio em Do sustenido menor, Op. 3 No. 2, Secao B, compassos 14-42
 
 ![](external/images/unit7/bin-tern-ternary-Rachmaninoff-A2.svg)
 
-Figura 24.7.5. Rachmaninov, Prelude in C-sustenido minor, Op.3 No.2, Second A section compassos 45–61
+Figura 24.7.5. Rachmaninov, Preludio em Do sustenido menor, Op. 3 No. 2, Segunda secao A, compassos 45-61
 
-###  Subsection 24.7.1 Compound Ternary
+###  Subsecao 24.7.1 Ternaria Composta
 
-A compound ternary is a ternary form in which one of the sections (the A or the B) is itself a binary or ternary form. Examples can be found in the minuet and trio as well as the da capo aria. 
+Uma ternaria composta e uma forma ternaria na qual uma das secoes (a A ou a B) e, em si mesma, uma forma binaria ou ternaria. Exemplos podem ser encontrados no minueto e trio, bem como na aria da capo.
 
-In the next section, we will examine the differences between rounded binary and ternary.
+Na proxima secao, examinaremos as diferencas entre a binaria arredondada e a ternaria.

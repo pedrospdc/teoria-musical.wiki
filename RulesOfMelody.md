@@ -1,16 +1,16 @@
-##  Seção 26.5 Rules of Melody
+##  Secao 26.5 Regras de Melodia
 
-Rules of melody have been included in books on composing, writing contraponto, and music theory for centuries. The purpose of the rules of melody as described in this text are to aid in the construction of singable melodies and to reflect a summary of melodic practice in music. (Remember that each part in an SATB composition is considered a melody.) Because these rules of melody are based stylistically on the melodies found in J.S. Bach’s 371 Chorales, you will no doubt be familiar with exceptions that have occurred in music composed since Bach’s death in 1750. 
+Regras de melodia tem sido incluidas em livros sobre composicao, contraponto e teoria musical ha seculos. O proposito das regras de melodia descritas neste texto e auxiliar na construcao de melodias cantaveis e refletir um resumo da pratica melodica na musica. (Lembre-se de que cada parte em uma composicao SATB e considerada uma melodia.) Como essas regras de melodia sao baseadas estilisticamente nas melodias encontradas nos 371 Corais de J.S. Bach, voce certamente conhecera excecoes que ocorreram na musica composta apos a morte de Bach em 1750.
 
-  1. Tendency tones (escala degrees \\(\hat{2} \\), \\(\hat{4} \\), \\(\hat{6} \\), and \\(\hat{7} \\)) should resolve: \\(\hat{7} \\) goes to \\(\hat{8} \\) and, to a lesser extent, \\(\hat{4} \\) goes to \\(\hat{3} \\) (escala degrees \\(\hat{6} \\) and \\(\hat{2} \\) both should resolve down by step) 
+  1. Notas de tendencia (graus da escala $\hat{2} $, $\hat{4} $, $\hat{6} $ e $\hat{7} $) devem resolver: $\hat{7} $ vai para $\hat{8} $ e, em menor grau, $\hat{4} $ vai para $\hat{3} $ (os graus $\hat{6} $ e $\hat{2} $ devem resolver descendo por grau conjunto)
 
-  2. Avoid augmented intervalos 
+  2. Evite intervalos aumentados
 
-  3. Leaps larger than a 4th and leaps of diminished intervalos should change direction after the leap 
+  3. Saltos maiores que uma quarta e saltos de intervalos diminutos devem mudar de direcao apos o salto
 
-  4. Consecutive leaps should outline a tríade 
+  4. Saltos consecutivos devem delinear uma triade
 
-The following example demonstrates how difficult a melody can be to sing when these rules are broken 
+O exemplo a seguir demonstra como uma melodia pode ser dificil de cantar quando essas regras sao violadas
 
 ![](external/images/unit8/voiceleading-rules-of-melody-broken.svg)
 

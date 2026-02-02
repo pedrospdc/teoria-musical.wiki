@@ -1,25 +1,25 @@
-##  Seção 7.3 Diatonic Acordes in Minor
+##  Secao 7.3 Acordes Diatonicos no Modo Menor
 
-Because there are three versions of the escala menor, there are more than seven diatonic acordes in minor. The sixth and seventh escala degrees affect all of the tríades except the tônica, making 13 possible diatonic tríades in minor. 
+Como existem tres versoes da escala menor, ha mais de sete acordes diatonicos no modo menor. O sexto e o setimo graus da escala afetam todas as triades exceto a tonica, resultando em 13 triades diatonicas possiveis no modo menor.
 
-![All diatonic tríades in A bequadro minor, A harmonic minor, and A melodic minor](external/images/unit2/Roman-numerals-dia-acordes-all-minor.svg)
+![Todas as triades diatonicas em La menor natural, La menor harmonica e La menor melodica](external/images/unit2/Roman-numerals-dia-chords-all-minor.svg)
 
-Seu navegador não suporta a <audio> tag.
+Your browser does not support the <audio> tag.
 
-Seu navegador não suporta a <audio> tag.
+Your browser does not support the <audio> tag.
 
-Seu navegador não suporta a <audio> tag.
+Your browser does not support the <audio> tag.
 
 Figura 7.3.1.
 
-However, when one analyzes a large amount of tonal music, one finds the following Roman numerals are most commonly used in minor. 
+Entretanto, quando se analisa uma grande quantidade de musica tonal, verifica-se que os seguintes algarismos romanos sao mais comumente usados no modo menor.
 
-![The most commonly used diatonic tríades in A minor: A minor, B diminished, C major, D minor, E major, F major, and G-sustenido diminished, with Roman numerals](external/images/unit2/Roman-numerals-most-common-in-minor.svg)
+![As triades diatonicas mais comumente usadas em La menor: La menor, Si diminuto, Do maior, Re menor, Mi maior, Fa maior e Sol sustenido diminuto, com algarismos romanos](external/images/unit2/Roman-numerals-most-common-in-minor.svg)
 
-Notice that both \\(\left.\text{VII}\right.\\) (the “subtonic tríade”) and \\(\left.\text{vii}^{\circ}{}\right.\\) (the “leading-tone tríade”) are included. 
+Observe que tanto $\text{VII}$ (a "triade subtonica") quanto $\text{vii}^{\circ}{}$ (a "triade da sensivel") estao incluidos.
 
-###  Definition 7.3.2.
+###  Definicao 7.3.2.
 
-The subtonic tríade (\\(\left.\text{VII}\right.\\)) is built on the lowered \\(\hat{7} \\) that occurs in _natural_ minor and requires no acidentes in minor keys. 
+A triade subtonica ($\text{VII}$) e construida sobre o $\hat{7} $ abaixado que ocorre na escala menor _natural_ e nao requer acidentes em tonalidades menores.
 
-The subtonic tríade regularly occurs in circle of fifth progressions in minor (see [Seção 9.1](CircleOfFifths.html "Seção 9.1: The Circle of Fifths Progressão")) and in rock and pop music (see [Seção 9.6](SubtonicVIIinPopMusic.html "Seção 9.6: The Subtonic VII Acorde in Popular Music")). The leading-tone tríade (\\(\left.\text{vii}^{\circ}{}\right.\\)) is built on raised \\(\hat{7} \\) and is usually either a passing harmony or has dominante function (see [Seção 9.4](HarmonicFunction.html "Seção 9.4: Harmonic Function")).
+A triade subtonica ocorre regularmente em progressoes de ciclo de quintas no modo menor (veja a [Secao 9.1](CircleOfFifths.html "Secao 9.1: A Progressao do Ciclo de Quintas")) e na musica rock e pop (veja a [Secao 9.6](SubtonicVIIinPopMusic.html "Secao 9.6: O Acorde Subtonico VII na Musica Popular")). A triade da sensivel ($\text{vii}^{\circ}{}$) e construida sobre o $\hat{7} $ elevado e geralmente funciona como harmonia de passagem ou tem funcao dominante (veja a [Secao 9.4](HarmonicFunction.html "Secao 9.4: Funcao Harmonica")).

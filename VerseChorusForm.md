@@ -1,49 +1,49 @@
-##  Seção 12.1 Verse-Chorus Form
+##  Secao 12.1 Forma Verso-Refrao
 
-The Verse-Chorus form is arguably the most common musical form of present day popular music and is probably familiar to most readers of this text. In Verse-Chorus form, the chorus contains the “hook”—the memorable refrain—while the verse typically contains less memorable melodic material. A clear example can be found in the 1985 song “We Are the World.” 
+A forma Verso-Refrao e provavelmente a forma musical mais comum na musica popular atual e deve ser familiar para a maioria dos leitores deste texto. Na forma Verso-Refrao, o refrao contem o "gancho" -- o refrao memoravel -- enquanto o verso tipicamente contem material melodico menos memoravel. Um exemplo claro pode ser encontrado na cancao de 1985 "We Are the World."
 
-Tabela 12.1.1. Michael Jackson and Lionel Richie, “We Are The World” (1985)
+Tabela 12.1.1. Michael Jackson e Lionel Richie, "We Are The World" (1985)
 
-0:00–0:26 |  _Introduction_ , 6 compassos  
----|---  
-|   
-0:26–0:53 |  _Verse 1_ , 8 compassos  
-0:53–1:18 |  _Verse 2_ , 8 compassos  
-1:18–1:49 |  _Chorus_ , 9 compassos  
-|   
-1:49–2:14 |  _Verse 3_ , 8 compassos  
-2:14–2:41 |  _Chorus_ , 8 compassos  
-|   
-2:41–3:08 |  _Bridge_ , 8 compassos  
-|   
-3:08–3:35 |  _Chorus_ , 8 compassos  
-3:35–4:02 |  _Chorus_ , 8 compassos ending with key change  
-4:02–end |  _Chorus_ , 7 times in F major with fade out  
-  
-Common additions to the Verse-Chorus form, beside the bridge, are the pre-chorus and post-chorus. 
+0:00-0:26 |  _Introducao_ , 6 compassos
+---|---
+|
+0:26-0:53 |  _Verso 1_ , 8 compassos
+0:53-1:18 |  _Verso 2_ , 8 compassos
+1:18-1:49 |  _Refrao_ , 9 compassos
+|
+1:49-2:14 |  _Verso 3_ , 8 compassos
+2:14-2:41 |  _Refrao_ , 8 compassos
+|
+2:41-3:08 |  _Ponte_ , 8 compassos
+|
+3:08-3:35 |  _Refrao_ , 8 compassos
+3:35-4:02 |  _Refrao_ , 8 compassos terminando com mudanca de tonalidade
+4:02-final |  _Refrao_ , 7 vezes em Fa maior com fade out
 
-Tabela 12.1.2. Kurt Cobain, Krist Novoselic, and Dave Grohl, “Smells Like Teen Spirit” (1991)
+Acrescimos comuns a forma Verso-Refrao, alem da ponte, sao o pre-refrao e o pos-refrao.
 
-0:00–0:25 |  _Introduction_ , 12 compassos  
----|---  
-0:25–0:42 |  _Verse 1_ , 8 compassos  
-0:42–0:58 |  _Pre-chorus_ , 8 compassos  
-0:58–1:23 |  _Chorus_ , 12 compassos  
-1:23–1:31 |  _Post-chorus_ , 4 compassos  
-|   
-1:31–1:39 |  _Interlude_ , 4 compassos  
-1:39–1:56 |  _Verse 2_ , 8 compassos  
-1:56–2:12 |  _Pre-chorus_ , 8 compassos  
-2:12–2:37 |  _Chorus_ , 12 compassos  
-2:37–2:45 |  _Post-chorus_ , 4 compassos  
-|   
-2:45–3:02 |  _Guitar solo_ , 8 compassos  
-|   
-3:02–3:10 |  _Interlude_ , 4 compassos  
-3:10–3:26 |  _Verse 3_ , 8 compassos  
-3:26–3:42 |  _Pre-chorus_ , 8 compassos  
-3:42–4:37 |  _Chorus_ , 21 compassos  
-  
-It is worth noting that there may disagreement about labeling sections in a form. One person may call a section a “pre-chorus,” another may call it a “first chorus,” while another may call it “verse part b.” There is ambiguity in naming sections and disagreement is to be expected. 
+Tabela 12.1.2. Kurt Cobain, Krist Novoselic e Dave Grohl, "Smells Like Teen Spirit" (1991)
 
-There are “simple” and “contrasting” verse-chorus forms. A simple verse-chorus form has the same harmonic progressão for the verse and chorus (e.g., “[All About That Bass](https://youtu.be/7PCkvCPvDXk)”). The acorde progressions for the verse and chorus are different in a contrasting verse-chorus form like “We Are the World.”
+0:00-0:25 |  _Introducao_ , 12 compassos
+---|---
+0:25-0:42 |  _Verso 1_ , 8 compassos
+0:42-0:58 |  _Pre-refrao_ , 8 compassos
+0:58-1:23 |  _Refrao_ , 12 compassos
+1:23-1:31 |  _Pos-refrao_ , 4 compassos
+|
+1:31-1:39 |  _Interludio_ , 4 compassos
+1:39-1:56 |  _Verso 2_ , 8 compassos
+1:56-2:12 |  _Pre-refrao_ , 8 compassos
+2:12-2:37 |  _Refrao_ , 12 compassos
+2:37-2:45 |  _Pos-refrao_ , 4 compassos
+|
+2:45-3:02 |  _Solo de guitarra_ , 8 compassos
+|
+3:02-3:10 |  _Interludio_ , 4 compassos
+3:10-3:26 |  _Verso 3_ , 8 compassos
+3:26-3:42 |  _Pre-refrao_ , 8 compassos
+3:42-4:37 |  _Refrao_ , 21 compassos
+
+Vale notar que pode haver discordancia sobre a rotulacao das secoes em uma forma. Uma pessoa pode chamar uma secao de "pre-refrao", outra pode chama-la de "primeiro refrao", enquanto outra pode chama-la de "parte b do verso." Ha ambiguidade na nomenclatura das secoes e discordancias sao esperadas.
+
+Existem formas verso-refrao "simples" e "contrastantes." Uma forma verso-refrao simples tem a mesma progressao harmonica para o verso e o refrao (por exemplo, "[All About That Bass](https://youtu.be/7PCkvCPvDXk)"). As progressoes de acordes do verso e do refrao sao diferentes em uma forma verso-refrao contrastante como "We Are the World."

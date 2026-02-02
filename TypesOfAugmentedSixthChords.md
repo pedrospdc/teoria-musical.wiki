@@ -1,13 +1,13 @@
-##  Seção 21.2 Types of Augmented Sixth Acordes
+##  Secao 21.2 Tipos de Acordes de Sexta Aumentada
 
-There are three general types of augmented sixth acordes—the Italian augmented sixth acorde (“\\(\left.\text{It}^{+6}\right.\\)”), the French augmented sixth acorde (“\\(\left.\text{Fr}^{+6}\right.\\)”), and the German augmented sixth acorde (“\\(\left.\text{Ger}^{+6}\right.\\)”). These geographic labels have persisted throughout the years despite the fact that no reasoning has been found for these designations.  1 
+Existem tres tipos gerais de acordes de sexta aumentada -- o acorde de sexta aumentada italiana ("$\text{It}^{+6}$"), o acorde de sexta aumentada francesa ("$\text{Fr}^{+6}$") e o acorde de sexta aumentada alema ("$\text{Ger}^{+6}$"). Esses rotulos geograficos persistiram ao longo dos anos, apesar de nenhuma razao ter sido encontrada para tais designacoes.  1
 
-The 1964 Harvard Dictionary of Music states these acordes are “rather pointlessly…distinguished as ‘Italian,’ ‘German,’ and ‘French’ sixth…”
+O Dicionario Harvard de Musica de 1964 afirma que esses acordes sao "de forma bastante descabida... distinguidos como sexta 'italiana', 'alema' e 'francesa'..."
 
-All types of augmented sixth acordes contain escala degrees ♭\\(\hat{6} \\) and ♯\\(\hat{4} \\). To these two escala degrees, the \\(\left.\text{It}^{+6}\right.\\) adds \\(\hat{1} \\). The three notas of the \\(\left.\text{It}^{+6}\right.\\) (♭\\(\hat{6} \\), ♯\\(\hat{4} \\), and \\(\hat{1} \\)) form the foundation of the \\(\left.\text{Fr}^{+6}\right.\\) and \\(\left.\text{Ger}^{+6}\right.\\). The \\(\left.\text{Fr}^{+6}\right.\\) adds \\(\hat{2} \\) to the Italian augmented sixth acorde’s ♭\\(\hat{6} \\), ♯\\(\hat{4} \\), and \\(\hat{1} \\), and the \\(\left.\text{Ger}^{+6}\right.\\) adds ♭\\(\hat{3} \\) to the Italian’s ♭\\(\hat{6} \\), ♯\\(\hat{4} \\), and \\(\hat{1} \\), as is shown in the example below. 
+Todos os tipos de acordes de sexta aumentada contem os graus $\flat\hat{6} $ e $\sharp\hat{4} $. A esses dois graus, a $\text{It}^{+6}$ acrescenta $\hat{1} $. As tres notas da $\text{It}^{+6}$ ($\flat\hat{6} $, $\sharp\hat{4} $ e $\hat{1} $) formam a base da $\text{Fr}^{+6}$ e da $\text{Ger}^{+6}$. A $\text{Fr}^{+6}$ acrescenta $\hat{2} $ ao $\flat\hat{6} $, $\sharp\hat{4} $ e $\hat{1} $ da sexta aumentada italiana, e a $\text{Ger}^{+6}$ acrescenta $\flat\hat{3} $ ao $\flat\hat{6} $, $\sharp\hat{4} $ e $\hat{1} $ da italiana, como mostrado no exemplo abaixo.
 
 ![](external/images/unit4/aug-6-all-types-in-maj-and-min.svg)
 
-Figura 21.2.1. The Three Types of Augmented Sixth Acordes in Major and Minor
+Figura 21.2.1. Os Tres Tipos de Acordes de Sexta Aumentada em Maior e Menor
 
-The final acorde on the first line—the Enharmonic German \\(\left.\text{}^{+6}\right.\\) or \\(\left.\text{EnGer}^{+6}\right.\\)—respells the ♭\\(\hat{3} \\) as a ♯\\(\hat{2} \\) because the \\(\left.\text{EnGer}^{+6}\right.\\) resolves only to major \\(\left.\text{I}^{6}_{4}\right.\\). The \\(\left.\text{EnGer}^{+6}\right.\\) does not occur in minor.
+O ultimo acorde da primeira linha -- a Sexta Alema Enarmonica ou $\text{EnGer}^{+6}$ -- reescreve o $\flat\hat{3} $ como $\sharp\hat{2} $ porque a $\text{EnGer}^{+6}$ resolve apenas para o $\text{I}^{6}_{4}$ maior. A $\text{EnGer}^{+6}$ nao ocorre em menor.

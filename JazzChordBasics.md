@@ -1,47 +1,47 @@
-##  Seção 31.1 Jazz Acorde Basics
+##  Secao 31.1 Fundamentos dos Acordes de Jazz
 
-  1. Ninth acordes are common in jazz. 
+  1. Acordes de nona sao comuns no jazz.
 
-     1. Four of the five common seventh acorde types in classical and popular music will have ninths added to them; the exception is the fully diminished seventh acorde. 
+     1. Quatro dos cinco tipos comuns de acordes de setima na musica classica e popular terao nonas adicionadas; a excecao e o acorde de setima diminuta.
 
-        1. The \\(\left.\text{}^ø{}^{7}\right.\\) acorde is also labeled as \\(\left.\text{}\text{m}^{7}\left(\text{♭5}\right)\right.\\) in jazz—\\(\left.\text{C}^ø{}^{7}\right.\\) is the same as \\(\left.\text{C}\text{m}^{7}\left(\text{♭5}\right)\right.\\). 
+        1. O acorde $\text{}^ø{}^{7}$ tambem e cifrado como $\text{}\text{m}^{7}\left(\text{♭5}\right)$ no jazz -- $\text{C}^ø{}^{7}$ e o mesmo que $\text{C}\text{m}^{7}\left(\text{♭5}\right)$.
 
-     2. In lead-sheet notation, _adding “9” to a acorde symbol means the 7th is also present_. 
+     2. Na notacao de cifra, _adicionar "9" a uma cifra significa que a 7a tambem esta presente_.
 
-     3. “9” is “2” an oitava higher and always comes from the escala maior unless otherwise specified. 
+     3. "9" e "2" uma oitava acima e sempre provem da escala maior, salvo indicacao contraria.
 
-![](external/images/unit11/jazz-acorde-basic9ths.svg)
+![](external/images/unit11/jazz-chord-basic9ths.svg)
 
-  2. Alterations (maj, \\(\left.\text{}{\Delta}\right.\\), ♯, ♭, \\(\left.\text{}{+}\right.\\), m, –) are applied as follows: 
+  2. Alteracoes (maj, $\text{}{\Delta}$, ♯, ♭, $\text{}{+}$, m, --) sao aplicadas da seguinte forma:
 
-     1. “maj” or “\\(\left.\text{}{\Delta}\right.\\)” followed by 7, 9, 11, or 13 means the 7th of the acorde is major, not the 9th, 11th, or 13th. 
+     1. "maj" ou "$\text{}{\Delta}$" seguido de 7, 9, 11 ou 13 significa que a 7a do acorde e maior, nao a 9a, 11a ou 13a.
 
-     2. Lowercase “m” or the minus sign (“–”) means minor and applies to the 3rd of the acorde. 
+     2. O "m" minusculo ou o sinal de menos ("--") significa menor e se aplica a 3a do acorde.
 
-        1. The minus sign (–) is equivalent to a bemol when placed in front of 9, 11, or 13 (i.e., ♭9 and –9 mean the same thing). “\\(\left.\text{C}^♯{}\right.\\)–\\(\left.\text{}^{6}\right.\\)” (equivalent to “\\(\left.\text{C}^♯{}\text{m}^{6}\right.\\)”) means a \\(\left.\text{C}^♯{}\right.\\) minor acorde (“\\(\left.\text{C}^♯{}\right.\\)–”) with the 6th from major (A♯). “\\(\left.\text{C}^♯{}\right.\\) (add –6),” which is equivalent to “\\(\left.\text{C}^♯{}\left(\text{add ♭6}\right)\right.\\),” means a C♯ major tríade with the ♭6 added 
+        1. O sinal de menos (--) equivale a um bemol quando colocado antes de 9, 11 ou 13 (ou seja, ♭9 e --9 significam a mesma coisa). "$\text{C}^♯{}$--$\text{}^{6}$" (equivalente a "$\text{C}^♯{}\text{m}^{6}$") significa um acorde de $\text{C}^♯{}$ menor ("$\text{C}^♯{}$--") com a 6a da escala maior (La♯). "$\text{C}^♯{}$ (add --6)," que equivale a "$\text{C}^♯{}\left(\text{add ♭6}\right)$," significa uma triade de Do♯ maior com a ♭6 adicionada
 
-     3. The plus sign (\\(\left.\text{}{+}\right.\\)) can mean “augmented tríade” or is equivalent to a sustenido when placed in front of 9, 11, or 13. C\\(\left.\text{}{+}\right.\\)7 means a C augmented tríade (“C\\(\left.\text{}{+}\right.\\)”) with a minor seventh from the root to the seventh(“7”), not a C major tríade with a major 7th. 
+     3. O sinal de mais ($\text{}{+}$) pode significar "triade aumentada" ou equivale a um sustenido quando colocado antes de 9, 11 ou 13. C$\text{}{+}$7 significa uma triade de Do aumentada ("C$\text{}{+}$") com uma setima menor da fundamental ate a setima ("7"), nao uma triade de Do maior com 7a maior.
 
-     4. Chromatically altered acorde numbers (affecting 6, 9, 11, 13) are usually set apart by parentheses so as to clearly designate whether the minus, plus, or sustenido, or bemol is affecting the acorde or the added nota. For example, consider C♭9 versus C(♭9) versus C7(♭9). 
+     4. Numeros cromaticamente alterados (afetando 6, 9, 11, 13) geralmente sao separados por parenteses para designar claramente se o menos, mais, sustenido ou bemol esta afetando o acorde ou a nota adicionada. Por exemplo, considere C♭9 versus C(♭9) versus C7(♭9).
 
-![](external/images/unit11/jazz-acorde-alterations-example.svg)
+![](external/images/unit11/jazz-chord-alterations-example.svg)
 
-  3. If a acorde has a 9th but no 7th, use the term “add 9.” In popular music, sometimes “2” or “add 2” is used instead (refer to the [Acorde Labels](ChordLabels.html "Seção 31.4: Acorde Labels") section). 
+  3. Se um acorde tem uma 9a mas nao tem 7a, use o termo "add 9." Na musica popular, as vezes "2" ou "add 2" e usado (consulte a secao [Rotulos de Acordes](ChordLabels.html "Secao 31.4: Rotulos de Acordes")).
 
-  4. m\\(\left.\text{}{\Delta}\right.\\)7 Acorde: In addition to the five common seventh acorde types, jazz includes use of the minor-major seventh acorde (a minor tríade with a major seventh). This acorde will commonly have a ninth added as well. You will see the “major” symbol (\\(\left.\text{}{\Delta}\right.\\)) used primarily in jazz. Popular music typically uses “maj” instead. 
+  4. Acorde m$\text{}{\Delta}$7: Alem dos cinco tipos comuns de acordes de setima, o jazz inclui o uso do acorde menor com setima maior (uma triade menor com setima maior). Este acorde comumente tera uma nona adicionada tambem. Voce vera o simbolo "maior" ($\text{}{\Delta}$) usado principalmente no jazz. A musica popular tipicamente usa "maj" em vez disso.
 
-![](external/images/unit11/jazz-acorde-mM7-mM9.svg)
+![](external/images/unit11/jazz-chord-mM7-mM9.svg)
 
-  5. 11th and 13th Acordes: 11ths and 13ths always come from the escala maior unless otherwise specified. (“11” is “4” an oitava higher and “13” is “6” an oitava higher.) 
+  5. Acordes de 11a e 13a: 11as e 13as sempre provem da escala maior, salvo indicacao contraria. ("11" e "4" uma oitava acima e "13" e "6" uma oitava acima.)
 
-     1. All numbers up to the highest number are assumed. C9 means that the 7th is also included below the 9th. C13 means C–E–G–B♭–D–F–A—everything up to the 13th. For this reason, we will use C9(13)—to specify C–E–G–B♭–D–A—instead of C13, which would be used in the real world to describe these notas. In the real world, a composer or arranger writing C13 will assume the pianist or guitarist knows to omit the unaltered 11th because it clashes with the major 3rd of the acorde. In this music theory course we will be specific as to which notas are included and left out. 
+     1. Todos os numeros ate o numero mais alto sao assumidos. C9 significa que a 7a tambem esta incluida abaixo da 9a. C13 significa Do--Mi--Sol--Sib--Re--Fa--La -- tudo ate a 13a. Por essa razao, usaremos C9(13) -- para especificar Do--Mi--Sol--Sib--Re--La -- em vez de C13, que seria usado no mundo real para descrever essas notas. No mundo real, um compositor ou arranjador escrevendo C13 assumira que o pianista ou guitarrista sabe omitir a 11a nao alterada porque ela conflita com a 3a maior do acorde. Neste curso de teoria musical seremos especificos quanto a quais notas estao incluidas e quais sao omitidas.
 
-![](external/images/unit11/jazz-acorde-13-vs-9-13.svg)
+![](external/images/unit11/jazz-chord-13-vs-9-13.svg)
 
-  6. \\(\begin{smallmatrix}6\\\9\end{smallmatrix}\\) acordes: If a acorde has a 6th and a 9th, call it a \\(\begin{smallmatrix}6\\\9\end{smallmatrix}\\) acorde (C\\(\begin{smallmatrix}6\\\9\end{smallmatrix}\\)) instead of a \\(\begin{smallmatrix}9\\\6\end{smallmatrix}\\) acorde. The major \\(\begin{smallmatrix}6\\\9\end{smallmatrix}\\) uses the major third (C–E–G–A–D) while the minor \\(\begin{smallmatrix}6\\\9\end{smallmatrix}\\) uses the minor third (C–E♭–G–A–D). The “6” always comes from the escala maior unless otherwise specified. (Refer to the [Acorde Labels](ChordLabels.html "Seção 31.4: Acorde Labels") section for examples.) 
+  6. Acordes $\begin{smallmatrix}6\\\9\end{smallmatrix}$: Se um acorde tem uma 6a e uma 9a, chame-o de acorde $\begin{smallmatrix}6\\\9\end{smallmatrix}$ (C$\begin{smallmatrix}6\\\9\end{smallmatrix}$) em vez de acorde $\begin{smallmatrix}9\\\6\end{smallmatrix}$. O $\begin{smallmatrix}6\\\9\end{smallmatrix}$ maior usa a terca maior (Do--Mi--Sol--La--Re) enquanto o $\begin{smallmatrix}6\\\9\end{smallmatrix}$ menor usa a terca menor (Do--Mib--Sol--La--Re). A "6" sempre provem da escala maior, salvo indicacao contraria. (Consulte a secao [Rotulos de Acordes](ChordLabels.html "Secao 31.4: Rotulos de Acordes") para exemplos.)
 
-  7. Enharmonic respelling: Jazz musicians will sometimes respell double-flatted notas and double-sharped notas enharmonically because for some musicians theory was viewed more from the aspect of the piano than the pauta. This may at times include enharmonically respelling notas like B♯, C♭, E♯, and F♭ (although these notas sometimes will be used). 
+  7. Reescrita enarmonica: Musicos de jazz as vezes reescrevem notas com duplo bemol e duplo sustenido enarmonicamente, porque para alguns musicos a teoria era vista mais pela perspectiva do piano do que da partitura. Isso pode incluir, em alguns casos, a reescrita enarmonica de notas como Si♯, Dob, Mi♯ e Fab (embora essas notas as vezes sejam usadas).
 
-![](external/images/unit11/jazz-acorde-enharmonic-respellings.svg)
+![](external/images/unit11/jazz-chord-enharmonic-respellings.svg)
 
-  8. For the purposes of this text, we will assume the bass nota is the root when analyzing acordes. While slash acordes (E/C, for example) are used in jazz, this chapter is meant as an introduction to the fundamentals of jazz harmony and therefore will not include the use of slash acordes.
+  8. Para os propositos deste texto, assumiremos que a nota do baixo e a fundamental ao analisar acordes. Embora acordes com barra (E/C, por exemplo) sejam usados no jazz, este capitulo e uma introducao aos fundamentos da harmonia de jazz e, portanto, nao incluira o uso de acordes com barra.

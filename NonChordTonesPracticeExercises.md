@@ -1,61 +1,61 @@
-##  Exercises 10.12 Exercícios Práticos
+##  Exercicios 10.12 Exercicios Praticos
 
 ### 1.
 
-Fill in the blanks in the following table. 
+Preencha as lacunas na tabela a seguir.
 
-_Non-Acorde Tone Type_ | _Approached by_ | _Left by_  
----|---|---  
-| same tone | step up  
-|  | leap in opposite direction  
-| step | step in same direction  
-| leap |   
-  
-Answer.
+_Tipo de Nota Estranha_ | _Abordada por_ | _Deixada por_
+---|---|---
+| mesma nota | grau conjunto ascendente
+|  | salto na direcao oposta
+| grau conjunto | grau conjunto na mesma direcao
+| salto |
 
-_Non-Acorde Tone Type_ | _Approached by_ | _Left by_  
----|---|---  
-_RETARDATION_ | same tone | step up  
-_ESCAPE TONE_ | _STEP_ | leap in opposite direction  
-_PASSING TONE_ | step | step in same direction  
-_APPOGGIATURA_ | leap | _STEP_  
-  
+Resposta.
+
+_Tipo de Nota Estranha_ | _Abordada por_ | _Deixada por_
+---|---|---
+_RETARDO_ | mesma nota | grau conjunto ascendente
+_ESCAPADA_ | _GRAU CONJUNTO_ | salto na direcao oposta
+_NOTA DE PASSAGEM_ | grau conjunto | grau conjunto na mesma direcao
+_APOGIATURA_ | salto | _GRAU CONJUNTO_
+
 ### 2.
 
-Analyze the harmonies with lead-sheet symbols above the pauta and Roman numerals below, then analyze the non-acorde tones. 
+Analise as harmonias com cifras acima da pauta e algarismos romanos abaixo, depois analise as notas estranhas.
 
-  1. Brian Holland, Lamont Dozier, Eddie Holland, “Stop! In the Name of Love” (1965) 
+  1. Brian Holland, Lamont Dozier, Eddie Holland, "Stop! In the Name of Love" (1965)
 
 ![](external/images/unit2/PRAC-EXER-NCT-stop-in-the-name.svg)
 
-  2. Robert Schumann, Dichterliebe, Op. 48, 1. “Im wunderschönen Monat Mai” (1840) 
+  2. Robert Schumann, Dichterliebe, Op. 48, 1. "Im wunderschonen Monat Mai" (1840)
 
 ![](external/images/unit2/PRAC-EXER-NCT-im-wunderschonen.svg)
 
-Answer.
+Resposta.
 
-a. “Stop! In the Name of Love” example 
+a. Exemplo de "Stop! In the Name of Love"
 
-Lead-sheet symbols: Am, G/B, F, G 
+Cifras: Am, G/B, F, G
 
-Roman numerals: vi, V/3rd, IV IVM7, V 
+Algarismos romanos: vi, V/3a, IV IVM7, V
 
-Compasso 2: 7-6 suspension in voice part and in right hand of piano, appoggiatura in left hand of piano 
+Compasso 2: suspensao 7-6 na parte vocal e na mao direita do piano, apogiatura na mao esquerda do piano
 
-Compasso 3: 9-8 suspension (or incomplete neighbor) in voice part and right hand of piano 
+Compasso 3: suspensao 9-8 (ou bordadura incompleta) na parte vocal e na mao direita do piano
 
-Compasso 4: 6-5 suspension in voice and right hand of piano 
+Compasso 4: suspensao 6-5 na parte vocal e na mao direita do piano
 
-b. Robert Schumann example 
+b. Exemplo de Robert Schumann
 
-Pickup compasso: appoggiatura in right hand of piano; 
+Compasso de anacruse: apogiatura na mao direita do piano;
 
-Compasso 1: appoggiatura in left hand of piano; 7-6 suspension, appoggiatura in right hand of piano; Roman numeral: iv/3rd 
+Compasso 1: apogiatura na mao esquerda do piano; suspensao 7-6, apogiatura na mao direita do piano; Algarismo romano: iv/3a
 
-Compasso 2: appoggiatura in right hand; Roman numeral: V7 
+Compasso 2: apogiatura na mao direita; Algarismo romano: V7
 
-Compasso 3: 7-6 suspension, appoggiatura in voice part; 7-6 suspension, appoggiatura in right hand of piano; Roman numeral: ii/3rd, V7, Lead-sheet symbol: E7 
+Compasso 3: suspensao 7-6, apogiatura na parte vocal; suspensao 7-6, apogiatura na mao direita do piano; Algarismo romano: ii/3a, V7, Cifra: E7
 
-Compasso 4: 4-3 suspension; appoggiatura in right hand; Roman numeral: I, Lead-sheet symbol: A 
+Compasso 4: suspensao 4-3; apogiatura na mao direita; Algarismo romano: I, Cifra: A
 
-Click [here to download the homework.](http://musictheory.pugetsound.edu/hw/MT21C_HW_10.pdf)
+Clique [aqui para baixar o exercicio.](http://musictheory.pugetsound.edu/hw/MT21C_HW_10.pdf)

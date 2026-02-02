@@ -1,17 +1,17 @@
-##  Seção 31.3 Altered Dominante Seventh Acordes
+##  Secao 31.3 Acordes de Dominante com Setima Alterados
 
-Typically, a dominante seventh acorde is considered altered if either or both the 5th or 9th are chromatically raised or lowered. (“G7alt” might mean a G7 with both an altered 5th and 9th, but is vague in that it doesn’t specify how the 5th and 9th are chromatically altered.) 
+Tipicamente, um acorde de dominante com setima e considerado alterado se a 5a ou a 9a (ou ambas) forem cromaticamente elevadas ou abaixadas. ("G7alt" pode significar um G7 com 5a e 9a alteradas, mas e vago por nao especificar como a 5a e a 9a sao cromaticamente alteradas.)
 
-  1. Root, 3rd, and 7th of dominante seventh acorde remain unchanged. 
+  1. A fundamental, a 3a e a 7a do acorde de dominante com setima permanecem inalteradas.
 
-  2. 5th may be raised or lowered (♯5 or ♭5, which can also be written with pluses and minuses as \\(\left.\text{}{+}\right.\\)5 or –5) and can be respelled enharmonically (the ♯5 of a C7♯5 could be written as an A♭ instead of G♯) for ease of reading because the chromatic spelling agrees with B♭ (the 7th of the acorde)—it is easier to read a acorde where the acidentes agree (all sharps or all flats). 
+  2. A 5a pode ser elevada ou abaixada (♯5 ou ♭5, que tambem podem ser escritos com sinais de mais e menos como $\text{}{+}$5 ou --5) e pode ser reescrita enarmonicamente (a ♯5 de um C7♯5 poderia ser escrita como Lab em vez de Sol♯) para facilitar a leitura, porque a grafia cromatica concorda com o Sib (a 7a do acorde) -- e mais facil ler um acorde em que as alteracoes concordam (todos sustenidos ou todos bemois).
 
-  3. 9th may be raised or lowered (♯9 or ♭9, which can also be written in the lead-sheet symbol as +9 or –9). The ♯9 is often spelled enharmonically na pauta as ♭10 for ease of reading; therefore, a dominante seventh acorde with a ♯9 will appear to have both a major and minor 3rd (C–E–G–B♭–E♭). You may be tempted to call such a acorde a minor acorde with a ♭11, but ♭11 is not used because it is the major third of a acorde. 
+  3. A 9a pode ser elevada ou abaixada (♯9 ou ♭9, que tambem podem ser escritas na cifra como +9 ou --9). A ♯9 e frequentemente grafada enarmonicamente na pauta como ♭10 para facilitar a leitura; portanto, um acorde de dominante com setima e ♯9 parecera ter tanto uma 3a maior quanto uma 3a menor (Do--Mi--Sol--Sib--Mib). Voce pode ser tentado a chamar tal acorde de acorde menor com ♭11, mas ♭11 nao e usado porque e a terca maior do acorde.
 
-  4. Both alterations of 5 and 9 may occur simultaneously (±9/±5). 
+  4. Ambas as alteracoes de 5 e 9 podem ocorrer simultaneamente (+-9/+-5).
 
-  5. ♭13 is the enharmonic equivalent of the ♯5. In this text, ♯5 is preferred to ♭13, but you will see both on lead sheets. Also, ♭13 implies that the unaltered 5th occurs in the acorde, while ♯5 does not. 
+  5. ♭13 e o equivalente enarmonico da ♯5. Neste texto, ♯5 e preferido a ♭13, mas voce encontrara ambos em lead sheets. Alem disso, ♭13 implica que a 5a nao alterada ocorre no acorde, enquanto ♯5 nao.
 
-![](external/images/unit11/jazz-acorde-altered-acordes.svg)
+![](external/images/unit11/jazz-chord-altered-chords.svg)
 
-If you are composing or arranging and want to know when to use altered acordes, know that dominante sevenths are usually altered (with altered 5th or 9th or both) when they have dominante function (i.e., when the root is going to resolve down by a fifth). Dominante sevenths are often unaltered when they have tônica function, i.e., the first acorde in a blues.
+Se voce esta compondo ou arranjando e quer saber quando usar acordes alterados, saiba que dominantes com setima geralmente sao alterados (com 5a ou 9a alterada, ou ambas) quando tem funcao dominante (ou seja, quando a fundamental vai resolver descendo uma quinta). Dominantes com setima frequentemente nao sao alterados quando tem funcao tonica, ou seja, o primeiro acorde em um blues.

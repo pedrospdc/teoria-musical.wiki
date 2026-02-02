@@ -1,23 +1,23 @@
-##  Seção 30.5 Fourth Species Contraponto
+##  Secao 30.5 Contraponto de Quarta Especie
 
-Fourth species deals with writing suspensions (and syncopations). Because this is only a brief introduction to species contraponto, you will only encounter the cantus firmus in the inferior voice in fourth species in this text. See the fourth species rules below. 
+A quarta especie trata da escrita de suspensoes (e sincopas). Como esta e apenas uma breve introducao ao contraponto de especies, voce so encontrara o cantus firmus na voz inferior na quarta especie neste texto. Veja as regras da quarta especie abaixo.
 
-  1. Start with a half rest, then write a half nota an 8ve above the _cantus firmus_. The half nota on the 3rd beat of every compasso but the penultimate one ties across the barline to a half nota on the first beat of the succeeding compasso. 
+  1. Comece com uma pausa de minima, depois escreva uma minima uma 8a acima do _cantus firmus_. A minima no 3o tempo de cada compasso, exceto o penultimo, liga-se atraves da barra de compasso a uma minima no primeiro tempo do compasso seguinte.
 
-  2. End on a whole nota at the intervalo of an 8ve above the _cantus firmus_. 
+  2. Termine em uma semibreve no intervalo de uma 8a acima do _cantus firmus_.
 
-  3. The penultimate compasso should contain a 7-6 suspension. 
+  3. O penultimo compasso deve conter uma suspensao 7-6.
 
-  4. The half nota on the third beat of each compasso is _always_ a consonance. 
+  4. A minima no terceiro tempo de cada compasso e _sempre_ uma consonancia.
 
-  5. If the half nota after a tie is a dissonance (4th or 7th), it is a suspension and _must resolve down by step_.
+  5. Se a minima apos a ligadura for uma dissonancia (4a ou 7a), trata-se de uma suspensao e _deve resolver por grau conjunto descendente_.
 
-     1. Allowable suspensions in the superior part are 4-3 and 7-6; 9-8 and 2-1 are not allowed. 
+     1. Suspensoes permitidas na parte superior sao 4-3 e 7-6; 9-8 e 2-1 nao sao permitidas.
 
-  6. If the half nota after the tie is a consonance (1, 3, 5, 6, 8), it is a syncopation and can be left in any manner (by step or leap in any direction). 
+  6. Se a minima apos a ligadura for uma consonancia (1, 3, 5, 6, 8), trata-se de uma sincopa e pode ser deixada de qualquer maneira (por grau conjunto ou salto em qualquer direcao).
 
 ![](external/images/unit10/ctrpt-4th-sp-example.svg)
 
-Notice that all suspensions and syncopations are labeled and all dissonant intervalos are circled. 
+Observe que todas as suspensoes e sincopas estao rotuladas e todos os intervalos dissonantes estao circulados.
 
-[Go to Fourth Species Exercícios Práticos](IntroductionToCounterpointExercises.html#fourth-species-exercises "Exercise 30.9.4").
+[Ir para os Exercicios Praticos de Quarta Especie](IntroductionToCounterpointExercises.html#fourth-species-exercises "Exercicio 30.9.4").

@@ -1,12 +1,12 @@
-##  Seção 12.4 The 12-Bar Blues
+##  Secao 12.4 O Blues de 12 Compassos
 
-Associated with the Blues genre, which originated in the early 1900s, the 12-compasso blues progressão was also popular during the Swing Era of the 1930s and 1940s, (examples include “In The Mood” and “One O’Clock Jump”), as well as during the early years of Rock ‘n’ Roll in the 1950s (“Johnny B. Goode,” “Hound Dog,” “Rock around the Clock”). The basic 12-compasso blues progressão is shown below. 
+Associada ao genero Blues, que se originou no inicio dos anos 1900, a progressao de blues de 12 compassos tambem foi popular durante a Era do Swing nas decadas de 1930 e 1940 (exemplos incluem "In The Mood" e "One O'Clock Jump"), bem como durante os primeiros anos do Rock 'n' Roll na decada de 1950 ("Johnny B. Goode," "Hound Dog," "Rock around the Clock"). A progressao basica do blues de 12 compassos e mostrada abaixo.
 
-Tabela 12.4.1. Chuck Berry, “Johnny B. Goode” (1958)
+Tabela 12.4.1. Chuck Berry, "Johnny B. Goode" (1958)
 
-Bars 1–4: | I | I | I | I  
----|---|---|---|---  
-|  |  |  |   
-Bars 5–8: | IV | IV | I | I  
-|  |  |  |   
-Bars 9–12: | V | IV | I | I
+Compassos 1-4: | I | I | I | I
+---|---|---|---|---
+|  |  |  |
+Compassos 5-8: | IV | IV | I | I
+|  |  |  |
+Compassos 9-12: | V | IV | I | I

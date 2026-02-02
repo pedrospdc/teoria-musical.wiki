@@ -1,15 +1,15 @@
-##  Seção 13.1 The Perfect Authentic Cadência
+##  Secao 13.1 A Cadencia Autentica Perfeita
 
-We will now distinguish between two types of authentic (\\(\left.\text{V}\right.\\)–\\(\left.\text{I}\right.\\)) cadências: the Perfect Authentic Cadência (PAC) and the Imperfect Authentic Cadência (IAC). 
+Agora distinguiremos entre dois tipos de cadencias autenticas ($\text{V}$–$\text{I}$): a Cadencia Autentica Perfeita (CAP) e a Cadencia Autentica Imperfeita (CAI).
 
-The Perfect Authentic Cadência must meet three requirements: 
+A Cadencia Autentica Perfeita deve atender a tres requisitos:
 
-  1. \\(\left.\text{V}\right.\\)–\\(\left.\text{I}\right.\\)
+  1. $\text{V}$–$\text{I}$
 
-  2. Both acordes in root position 
+  2. Ambos os acordes em posicao fundamental
 
-  3. Tônica escala degree (\\(\hat{1} \\)) in the highest voice of the tônica acorde 
+  3. Grau da tonica ($\hat{1} $) na voz mais aguda do acorde de tonica
 
 ![](external/images/unit3/phrases-PAC-example.svg)
 
-If at least one of these requirements is not met (one or both of the acordes are inverted, tônica is not in the highest voice, or \\(\left.\text{vii}^{\circ}{}\right.\\) occurs in place of \\(\left.\text{V}\right.\\)), the cadência is an Imperfect Authentic Cadência (IAC).
+Se pelo menos um desses requisitos nao for atendido (um ou ambos os acordes estao invertidos, a tonica nao esta na voz mais aguda, ou $\text{vii}^{\circ}{}$ ocorre no lugar de $\text{V}$), a cadencia e uma Cadencia Autentica Imperfeita (CAI).

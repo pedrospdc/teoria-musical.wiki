@@ -1,40 +1,40 @@
-##  Seção 33.3 Prime Form
+##  Secao 33.3 Forma Prima
 
-Whereas normal form deals with the exact pitches as they occur in the music, prime form is usually a transposition and possibly an inversion of the normal form to its most essential form, much in the way an E♭ major tríade in second inversion belongs to the category “major tríade,” or a G\\(\left.\text{}^{7}\right.\\)/F belongs to the more general idea “dominante seventh acorde.” Perhaps because of the primacy of C in music theory—many ideas are demonstrated in their relation to the C escala maior—all prime forms are transposed to and start on C (altura integer 0). 
+Enquanto a forma normal lida com as alturas exatas como ocorrem na musica, a forma prima e geralmente uma transposicao e possivelmente uma inversao da forma normal para sua forma mais essencial, da mesma maneira que uma triade de Mib maior em segunda inversao pertence a categoria "triade maior", ou um Sol$\text{}^{7}$/Fa pertence a ideia mais geral de "acorde de setima de dominante". Talvez por causa da primazia do Do na teoria musical -- muitas ideias sao demonstradas em sua relacao com a escala de Do maior -- todas as formas primas sao transpostas para e comecam em Do (inteiro de altura 0).
 
-Following is the process for determining prime form. 
+A seguir esta o processo para determinar a forma prima.
 
-  1. Transpose the normal form—[11, 2, 3, 7] from the normal form example in the previous section—so it starts on C (altura integer 0): 0, 3, 4, 8 
+  1. Transponha a forma normal -- [11, 2, 3, 7] do exemplo de forma normal na secao anterior -- de modo que comece em Do (inteiro de altura 0): 0, 3, 4, 8
 
 ![](external/images/unit12/set-theory-prime-form-trans-to-0.svg)
 
-  2. Invert the transposed normal form (what went up now goes down). 
+  2. Inverta a forma normal transposta (o que subia agora desce).
 
 ![](external/images/unit12/set-theory-prime-form-inverting.svg)
 
-  3. Write this inverted form in ascending form (4, 8, 9, 0), then do one of the following: 
+  3. Escreva esta forma invertida em ordem ascendente (4, 8, 9, 0), entao faca um dos seguintes:
 
-     1. If there were no ties when determining normal form, proceed to the step 4. 
+     1. Se nao houve empates ao determinar a forma normal, prossiga para o passo 4.
 
-     2. If there were ties, put this inverted version through every ascending “escala” ordering to determine which is the most compact form from first nota to penultimate nota. In the example below, we see that the second ordering (the “tie loser” from normal form) is the most compact of the reorderings of the inverted normal form. 
+     2. Se houve empates, submeta esta versao invertida a todas as ordenacoes ascendentes em forma de "escala" para determinar qual e a forma mais compacta da primeira a penultima nota. No exemplo abaixo, vemos que a segunda ordenacao (a "perdedora do empate" da forma normal) e a mais compacta das reordenacoes da forma normal invertida.
 
 ![](external/images/unit12/set-theory-prime-form-reordering.svg)
 
-  4. Compare the normal form (transposed to 0) to the most compact inverted form (transposed to 0). The most compact form is the prime form. Prime form is written in parentheses with no commas: (0148). 
+  4. Compare a forma normal (transposta para 0) com a forma invertida mais compacta (transposta para 0). A forma mais compacta e a forma prima. A forma prima e escrita entre parenteses sem virgulas: (0148).
 
 ![](external/images/unit12/set-theory-prime-form-comparing-inv-to-orig.svg)
 
-     1. In the event the prime form reaches altura integers 10 or 11, use T for 10 and E for 11; for example (013568T) 
+     1. Caso a forma prima alcance os inteiros de altura 10 ou 11, use T para 10 e E para 11; por exemplo (013568T)
 
-###  Subsection 33.3.1 Application of Normal Form and Prime Form
+###  Subsecao 33.3.1 Aplicacao da Forma Normal e da Forma Prima
 
-Let’s determine normal form and prime form of the first set from the Webern excerpt. 
+Vamos determinar a forma normal e a forma prima do primeiro conjunto do trecho de Webern.
 
-The first acorde contained E♭, B, and D (3, 11, and 2). 
+O primeiro acorde continha Mib, Si e Re (3, 11 e 2).
 
 ![](external/images/unit12/set-theory-webern-op5no3-NF-of-1st-set.svg)
 
-The normal form is [11, 2, 3]. Below is the calculation to determine prime form. 
+A forma normal e [11, 2, 3]. Abaixo esta o calculo para determinar a forma prima.
 
 ![](external/images/unit12/set-theory-webern-op5no3-inversion-of-1st-set.svg)
 
@@ -42,42 +42,42 @@ The normal form is [11, 2, 3]. Below is the calculation to determine prime form.
 
 ![](external/images/unit12/set-theory-webern-op5no3-comparing-NFs-of-1st-set.svg)
 
-The prime form is (014). 
+A forma prima e (014).
 
-Now let’s determine the normal form and prime form for the third set we encountered: G♯, C, and A, or 8, 0, and 9. 
+Agora vamos determinar a forma normal e a forma prima do terceiro conjunto que encontramos: Sol#, Do e La, ou 8, 0 e 9.
 
 ![](external/images/unit12/set-theory-webern-op5no3-NF-of-2nd-set.svg)
 
-The normal form is [8, 9, 0]. 
+A forma normal e [8, 9, 0].
 
-In the example below, we transpose the normal form to zero, then invert it. 
+No exemplo abaixo, transpomos a forma normal para zero e depois a invertemos.
 
 ![](external/images/unit12/set-theory-webern-op5no3-INV-2nd-set.svg)
 
-In the following example, we put the inverted normal form through the reorderings to find the most compact form, then compare it to the normal form. 
+No exemplo a seguir, submetemos a forma normal invertida as reordenacoes para encontrar a forma mais compacta e depois a comparamos com a forma normal.
 
 ![](external/images/unit12/set-theory-webern-op5no3-PF-2nd-set.svg)
 
-We see that the third set has the same prime form—(014)—as the other sets in the opening compassos of Webern’s Op 5, No. 3. Prime form can allow us to see relationships that may not be apparent on the surface of the music. 
+Vemos que o terceiro conjunto tem a mesma forma prima -- (014) -- que os outros conjuntos nos compassos iniciais do Op. 5, No. 3 de Webern. A forma prima pode nos permitir ver relacoes que podem nao ser aparentes na superficie da musica.
 
-###  Subsection 33.3.2 Segmentation
+###  Subsecao 33.3.2 Segmentacao
 
-What about the C♯ in the cello part? Should it be included with the three notas from the acordes? Will another similarity be revealed? Segmentation is the term for “segmenting” or determining which notas to group together and analyze in a passage. Usually, segmentation is based on the music—notas sounding together as a acorde, or notas in a melodic line. However, analysts may look at every possible combination of notas to search for deeper layers of connection. 
+E quanto ao Do# na parte do violoncelo? Deveria ser incluido com as tres notas dos acordes? Outra similaridade sera revelada? Segmentacao e o termo para "segmentar" ou determinar quais notas agrupar e analisar em uma passagem. Geralmente, a segmentacao e baseada na musica -- notas soando simultaneamente como um acorde, ou notas em uma linha melodica. No entanto, analistas podem examinar todas as combinacoes possiveis de notas para buscar camadas mais profundas de conexao.
 
-Below, we examine the first two acordes with the C♯ included in each. 
+Abaixo, examinamos os dois primeiros acordes com o Do# incluido em cada um.
 
 ![](external/images/unit12/set-theory-segmentation-1st-set.svg)
 
 ![](external/images/unit12/set-theory-segmentation-1st-set-B.svg)
 
-The prime form of the first set, when including the C♯ from the cello, is (0124). 
+A forma prima do primeiro conjunto, ao incluir o Do# do violoncelo, e (0124).
 
-Here is the second acorde with the C♯ added to it. 
+Aqui esta o segundo acorde com o Do# adicionado a ele.
 
 ![](external/images/unit12/set-theory-segmentation-2nd-set.svg)
 
 ![](external/images/unit12/set-theory-segmentation-2nd-set-B.svg)
 
-The prime form of the second set, when including the C♯ from the cello, is (0236). 
+A forma prima do segundo conjunto, ao incluir o Do# do violoncelo, e (0236).
 
-We do not see any relationship between these first two sets after including the C♯ with each three-nota set. One doesn’t know this until one examines this new segmentation.
+Nao vemos nenhuma relacao entre esses dois primeiros conjuntos apos incluir o Do# em cada conjunto de tres notas. Nao se sabe isso ate que se examine essa nova segmentacao.

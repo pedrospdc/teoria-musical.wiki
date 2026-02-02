@@ -1,6 +1,6 @@
-##  Seção 35.1 Additive Minimalism
+##  Secao 35.1 Minimalismo Aditivo
 
-In Philip Glass’s version of additive minimalism as found at the beginning of his composition Two Pages (1969), he adds a repetition of a padrão but subtracts the final nota in the repetition. Each addition to the padrão is another repetition with the final nota of the previous repetition subtracted, as can be seen in the example below. (Nota: The music notation below is a transcription and analysis meant to show the additive process and is not necessarily how the music is written in the score.) 
+Na versao de Philip Glass do minimalismo aditivo, encontrada no inicio de sua composicao Two Pages (1969), ele adiciona uma repeticao de um padrao mas subtrai a nota final na repeticao. Cada adicao ao padrao e outra repeticao com a nota final da repeticao anterior subtraida, como pode ser visto no exemplo abaixo. (Nota: A notacao musical abaixo e uma transcricao e analise destinada a mostrar o processo aditivo e nao e necessariamente como a musica esta escrita na partitura.)
 
 ![](external/images/unit12/minimalism-two-pages-A.svg)
 
@@ -10,12 +10,12 @@ In Philip Glass’s version of additive minimalism as found at the beginning of 
 
 Figura 35.1.1. Glass, Two Pages (1969)
 
-The following example from Music in Fifths (1969) clearly displays additive process on its own, but is just one of dozens of steps in an additive process. 
+O exemplo a seguir de Music in Fifths (1969) exibe claramente o processo aditivo por si so, mas e apenas um de dezenas de passos em um processo aditivo.
 
 ![](external/images/unit12/minimalism-music-in-fifths.svg)
 
 Figura 35.1.2. Glass, Music in Fifths (1969)
 
-To hear additive process in Glass’s well-known Einstein on the Beach, listen to the following minute of music from Act 1, Scene 1, “Train.” Each acorde in a five–acorde cadential progressão is gradually lengthened by adding to the number of subdivisions given to each acorde. 
+Para ouvir o processo aditivo na conhecida opera Einstein on the Beach de Glass, ouca o seguinte minuto de musica do Ato 1, Cena 1, "Train". Cada acorde em uma progressao cadencial de cinco acordes e gradualmente alongado pela adicao de subdivisoes dadas a cada acorde.
 
 Figura 35.1.3. Glass, Einstein on the Beach

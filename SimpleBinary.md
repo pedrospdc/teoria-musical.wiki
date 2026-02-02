@@ -1,6 +1,6 @@
-##  Seção 24.5 Simple Binary
+##  Secao 24.5 Binaria Simples
 
-“Simple” binary is a term used to describe a binary form that does not have features like the similar endings of a balanced binary or the return of opening material like the rounded binary. You will encounter this type of binary form in music especially throughout the Baroque era, as well as in the early Classical era. 
+Binaria "simples" e um termo usado para descrever uma forma binaria que nao possui caracteristicas como os finais semelhantes da binaria equilibrada ou o retorno do material inicial como na binaria arredondada. Voce encontrara esse tipo de forma binaria na musica especialmente ao longo do periodo Barroco, bem como no inicio do periodo Classico.
 
 ![](external/images/unit7/bin-tern-simple-bin-gavotte-A.svg)
 
@@ -18,6 +18,6 @@
 
 ![](external/images/unit7/bin-tern-simple-bin-gavotte-H.svg)
 
-Figura 24.5.1. J.S. Bach, English Suite No 3 in G minor, BWV 808, Gavotte I.
+Figura 24.5.1. J.S. Bach, Suite Inglesa No. 3 em Sol menor, BWV 808, Gavotte I.
 
-Notice in the example above that the first section and second section can begin similarly in a binary form, resulting in the large-escala form AA’. The second section often features development of the primary idea from the first section. We will discuss development in the next chapter.
+Observe no exemplo acima que a primeira secao e a segunda secao podem comecar de forma semelhante em uma forma binaria, resultando na forma em larga escala AA'. A segunda secao frequentemente apresenta desenvolvimento da ideia principal da primeira secao. Discutiremos o desenvolvimento no proximo capitulo.

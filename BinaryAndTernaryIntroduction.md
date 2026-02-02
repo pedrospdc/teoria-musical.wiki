@@ -1,8 +1,8 @@
-##  Seção 24.1 Binary and Ternary Form
+##  Secao 24.1 Forma Binaria e Ternaria
 
-In this chapter we will compare the following: 
+Neste capitulo, compararemos o seguinte:
 
-Sectional versus Continuous  
----  
-Binary versus Ternary  
-Rounded Binary versus Ternary
+Seccional versus Continua
+---
+Binaria versus Ternaria
+Binaria Arredondada versus Ternaria

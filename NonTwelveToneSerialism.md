@@ -1,25 +1,25 @@
-##  Seção 34.6 Non-Twelve-Tone Serialism
+##  Secao 34.6 Serialismo Nao Dodecafonico
 
-Serialism also includes music that is not twelve-tone but does use a series of notas that maintains its order and employs inversion, retrograde, and retrograde inversion of the series. An example is found in Stravinsky’s Septet from 1953. 1 
+O serialismo tambem inclui musica que nao e dodecafonica, mas que utiliza uma serie de notas que mantem sua ordem e emprega inversao, retrogrado e retrogrado da inversao da serie. Um exemplo e encontrado no Septeto de Stravinsky de 1953. 1
 
-See Erwin Stein, “Strawinsky’s Septet (1953).” Tempo. Spring, 1954.
+Veja Erwin Stein, "Strawinsky's Septet (1953)." Tempo. Primavera, 1954.
 
-Figura 34.6.1. Stravinsky, Septet
+Figura 34.6.1. Stravinsky, Septeto
 
 ![](external/images/unit12/12-tone-stravinsky-w-reg-disp.svg)
 
-Figura 34.6.2. Series from Stravinsky’s Septet
+Figura 34.6.2. Serie do Septeto de Stravinsky
 
-Here is the series with altura-class integers (abbreviated “pc” for altura class), and without registral displacement. Arrows connect repeated notas. 
+Aqui esta a serie com inteiros de classe de altura (abreviados "ca" para classe de altura), e sem deslocamento registral. As setas conectam notas repetidas.
 
 ![](external/images/unit12/12-tone-stravinsky-wo-reg-disp.svg)
 
-Figura 34.6.3. Series from Stravinsky’s Septet showing repeated pitches
+Figura 34.6.3. Serie do Septeto de Stravinsky mostrando alturas repetidas
 
-We notice that B (altura integer 11), A (9), G (7), F♯ (6), and G♯ (8) are repeated in the series, with A, G, and G♯ occurring three times each. Below is the normal form of the 8 altura classes in the 16-nota series. 
+Notamos que Si (inteiro de altura 11), La (9), Sol (7), Fa# (6) e Sol# (8) sao repetidos na serie, com La, Sol e Sol# ocorrendo tres vezes cada. Abaixo esta a forma normal das 8 classes de altura na serie de 16 notas.
 
 ![](external/images/unit12/12-tone-stravinsky-normal-form.svg)
 
-Figura 34.6.4. Normal form of the 8 pitches in the series from Stravinsky’s Septet
+Figura 34.6.4. Forma normal das 8 alturas na serie do Septeto de Stravinsky
 
-Such a series could imply E or A as a tonal center. Nota that Stravinsky’s Septet is not strictly serial but contains serial elements. Such an example shows us that serialism can be employed in ways other than the strict, original twelve-tone version.
+Tal serie poderia implicar Mi ou La como centro tonal. Note que o Septeto de Stravinsky nao e estritamente serial, mas contem elementos seriais. Tal exemplo nos mostra que o serialismo pode ser empregado de outras formas alem da versao dodecafonica original e estrita.

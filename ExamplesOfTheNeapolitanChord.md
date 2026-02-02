@@ -1,25 +1,25 @@
-##  Seção 20.2 Examples of the Neapolitan Acorde
+##  Secao 20.2 Exemplos do Acorde Napolitano
 
 ![](external/images/unit4/neapolitan-moonlight.svg)
 
-Figura 20.2.1. Beethoven, Moonlight Sonata, Op. 27, No. 2, I (1802)
+Figura 20.2.1. Beethoven, Sonata ao Luar, Op. 27, No. 2, I (1802)
 
-For comparison, play the example above from the Moonlight Sonata and try other pre–dominante acordes in its place, like \\(\left.\text{iv}\right.\\) (\\(\left.\text{F}^♯{}\text{m}\right.\\)) or \\(\left.\text{ii}^{\circ}{}^{6}\right.\\) (\\(\left.\text{D}^♯{}^{\circ}{}\middle/\text{F}^{♯}\right.\\)), while noting the difference in effect. 
+Para comparacao, toque o exemplo acima da Sonata ao Luar e experimente outros acordes pre-dominantes em seu lugar, como $\text{iv}$ ($\text{F}^♯{}\text{m}$) ou $\text{ii}^{\circ}{}^{6}$ ($\text{D}^♯{}^{\circ}{}/\text{F}^{♯}$), observando a diferenca no efeito.
 
-The next example is a well-known movie theme. 
+O proximo exemplo e um tema de filme muito conhecido.
 
 ![](external/images/unit4/neapolitan-indiana-jones.svg)
 
-Figura 20.2.2. John Williams, Raiders of the Lost Ark, “Raiders March” (1981)
+Figura 20.2.2. John Williams, Os Cacadores da Arca Perdida, "Marcha dos Cacadores" (1981)
 
-As with the example from the Moonlight Sonata, try other pre–dominante acordes (like \\(\left.\text{IV}\right.\\), \\(\left.\text{iv}\right.\\), or \\(\left.\text{ii}^ø{}^{6}_{5}\right.\\)) in place of the Neapolitan acorde in the example above, and notice the difference in effect. 
+Assim como no exemplo da Sonata ao Luar, experimente outros acordes pre-dominantes (como $\text{IV}$, $\text{iv}$ ou $\text{ii}^ø{}^{6}_{5}$) no lugar do acorde napolitano no exemplo acima, e observe a diferenca no efeito.
 
-The next example shows the harmonic progressão from main theme of the recent Star Trek movies. 
+O proximo exemplo mostra a progressao harmonica do tema principal dos filmes recentes de Star Trek.
 
 ![](external/images/unit4/neapolitan-star-trek.svg)
 
-Figura 20.2.3. Michael Giacchino, Star Trek, “End Credits” (2009) (acordes only)
+Figura 20.2.3. Michael Giacchino, Star Trek, "Creditos Finais" (2009) (apenas acordes)
 
 ![](external/images/unit4/neapolitan-lex-luthor.svg)
 
-Figura 20.2.4. Hans Zimmer and Antonius Tom Holkenborg, Batman v Superman: Dawn of Justice, “The Red Capes are Coming” (2016) (acordes only)
+Figura 20.2.4. Hans Zimmer e Antonius Tom Holkenborg, Batman vs Superman: A Origem da Justica, "The Red Capes are Coming" (2016) (apenas acordes)

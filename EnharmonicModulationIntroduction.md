@@ -1,27 +1,27 @@
-##  Seção 23.1 Enharmonic Modulation
+##  Secao 23.1 Modulacao Enarmonica
 
-In an enharmonic modulation, the pivot acorde is almost always misspelled in one of the keys and therefore must be reconceptualized enharmonically by the analyst. In this regard, an enharmonic modulation is a harmonic pun. 
+Na modulacao enarmonica, o acorde pivo quase sempre esta grafado incorretamente em uma das tonalidades e, portanto, deve ser reconceitualizado enarmonicamente pelo analista. Nesse sentido, a modulacao enarmonica e um trocadilho harmonico.
 
-Here is a pun from Shakespeare’s Richard III, Act 1, Scene 1: 
+Aqui esta um trocadilho de Shakespeare em Ricardo III, Ato 1, Cena 1:
 
 Now is the winter of our discontent
 
 Made glorious summer by this sun of York
 
-The “sun” of York is the _son_ of York, King Edward IV. 
+O "sun" (sol) de York e o _son_ (filho) de York, o Rei Eduardo IV.
 
-Here is a simple enharmonic modulation: 
+Aqui esta uma modulacao enarmonica simples:
 
 ![](external/images/unit6/enh-mod-first-enh-mod-ex.svg)
 
-Figura 23.1.1. Enharmonic Modulation from C major to B minor
+Figura 23.1.1. Modulacao Enarmonica de Do Maior para Si menor
 
-Like a verbal pun, this harmonic pun is effective because the third acorde (\\(\left.\text{G}^{7}\right.\\)) has two “meanings”—in the context of C major, \\(\left.\text{G}^{7}\right.\\) is \\(\left.\text{V}^{7}\right.\\) and the root wants to cadência down a fifth to C, but the \\(\left.\text{G}^{7}\right.\\) is a [\\(\left.\text{Ger}^{+6}\right.\\)](TypesOfAugmentedSixthChords.html "Seção 21.2: Types of Augmented Sixth Acordes") in the context of B minor, where the root of the \\(\left.\text{G}^{7}\right.\\) wants to progress down a semitom to a acorde of dominante function, \\(\left.\text{i}^{6}_{4}\right.\\) in the example above. 
+Assim como um trocadilho verbal, esse trocadilho harmonico e eficaz porque o terceiro acorde ($\text{G}^{7}$) tem dois "significados" -- no contexto de Do Maior, $\text{G}^{7}$ e $\text{V}^{7}$ e a fundamental quer cadenciar uma quinta abaixo para Do, mas o $\text{G}^{7}$ e uma [$\text{Ger}^{+6}$](TypesOfAugmentedSixthChords.html "Secao 21.2: Tipos de Acordes de Sexta Aumentada") no contexto de Si menor, onde a fundamental do $\text{G}^{7}$ quer progredir meio tom abaixo para um acorde com funcao de dominante, $\text{i}^{6}_{4}$ no exemplo acima.
 
 ![](external/images/unit6/enh-mod-G7-as-Ger-aug-six.svg)
 
 Figura 23.1.2.
 
-Notice that the \\(\left.\text{G}^{7}\right.\\) can only be spelled correctly in one of the keys—either as a dominante seventh acorde on G (G–B–D–F) or as a \\(\left.\text{Ger}^{+6}\right.\\) on G (G–B–D–E♯), hence the term “enharmonic modulation.” The analyst must envision the other spelling (the one not shown) to understand the double context, in the same way “sun of York” must be envisioned as “son of York.” 
+Note que o $\text{G}^{7}$ so pode ser grafado corretamente em uma das tonalidades -- ou como um acorde de setima da dominante sobre Sol (Sol-Si-Re-Fa) ou como uma $\text{Ger}^{+6}$ sobre Sol (Sol-Si-Re-Mi#), dai o termo "modulacao enarmonica". O analista deve visualizar a outra grafia (aquela nao mostrada) para entender o duplo contexto, da mesma forma que "sun of York" deve ser visualizado como "son of York".
 
-We will encounter two sonorities used in enharmonic modulations: the dominante seventh sonority and the diminished seventh sonority.
+Encontraremos duas sonoridades usadas em modulacoes enarmonicas: a sonoridade de setima da dominante e a sonoridade de setima diminuta.

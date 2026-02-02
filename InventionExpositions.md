@@ -1,55 +1,55 @@
-##  Seção 30.7 Invention Expositions
+##  Secao 30.7 Exposicoes de Invencoes
 
-J.S. Bach’s Two-Part Inventions were not only intended as instructional teclado pieces but also as examples of how to compose. In this section we will wed our species contraponto knowledge with our knowledge of harmony in order to write a four-compasso invention exposition using Bach’s C major and E minor inventions as models. Nota the I–I–V–V–I harmonic progressão. 
+As Invencoes a Duas Vozes de J.S. Bach nao foram apenas concebidas como pecas didaticas para teclado, mas tambem como exemplos de como compor. Nesta secao, uniremos nosso conhecimento de contraponto de especies com nosso conhecimento de harmonia para escrever uma exposicao de invencao de quatro compassos, usando as invencoes em Do maior e Mi menor de Bach como modelos. Observe a progressao harmonica I–I–V–V–I.
 
 ![](external/images/unit10/inv-c-major-inv-ex-1.svg)
 
-Figura 30.7.1. Bach, Invention No. 1 in C Major, BWV 772
+Figura 30.7.1. Bach, Invencao No. 1 em Do Maior, BWV 772
 
 ![](external/images/unit10/inv-e-minor-inv-ex-1b.svg)
 
-Figura 30.7.2. Bach, Invention No. 7 in E Minor, BWV 778
+Figura 30.7.2. Bach, Invencao No. 7 em Mi Menor, BWV 778
 
-###  Subsection 30.7.1 How to Write an Invention Exposition
+###  Subsecao 30.7.1 Como Escrever uma Exposicao de Invencao
 
-In the majority of examples, you will be given an invention theme in the first compasso, which you will write an oitava inferior in the bass part in the second compasso, then a perfect fifth higher than the first compasso in the third compasso, the fourth compasso will be the third compasso transposed down one oitava, and, finally, you will end on the intervalo of a 10th—tônica in the bass part and \\(\hat{3} \\) in the superior part. Please see the example below. 
+Na maioria dos exemplos, voce recebera um tema de invencao no primeiro compasso, que voce escrevera uma oitava abaixo na parte do baixo no segundo compasso, depois uma quinta justa acima do primeiro compasso no terceiro compasso, o quarto compasso sera o terceiro compasso transposto uma oitava abaixo e, finalmente, voce terminara no intervalo de uma decima — tonica na parte do baixo e $\hat{3} $ na parte superior. Veja o exemplo abaixo.
 
-![](external/images/unit10/inv-sample-in-e-bemol-bare-bones.svg)
+![](external/images/unit10/inv-sample-in-e-flat-bare-bones.svg)
 
 Figura 30.7.3.
 
-###  Subsection 30.7.2 Altering Themes to Fit the Harmonies
+###  Subsecao 30.7.2 Alterando Temas para se Adequar as Harmonias
 
-  1. You may find that a theme that leads naturally from I to V needs its contour altered _when progressing from V to I in compassos 4 to 5_ in order to emphasize the V acorde and the dominante-to-tônica harmonic motion. Modify the contour to emphasize the V acorde at the end of the compasso, altering as few notas as possible. 
+  1. Voce pode descobrir que um tema que conduz naturalmente de I a V precisa ter seu contorno alterado _ao progredir de V a I nos compassos 4 a 5_ para enfatizar o acorde de V e o movimento harmonico de dominante para tonica. Modifique o contorno para enfatizar o acorde de V no final do compasso, alterando o menor numero de notas possivel.
 
 ![](external/images/unit10/inv-w-stuttering-ending.svg)
 
 ![](external/images/unit10/inv-w-stuttering-fixed.svg)
 
-  2. Additionally, you may be given themes that land on \\(\hat{3} \\) on the downbeat of the second compasso, not the \\(\hat{5} \\) that occurred in the Bach C major and E minor invention expositions. You will need to alter the theme at the end of compasso 2 to emphasize the I acorde as well as make the first bass nota of the third compasso the \\(\hat{5} \\) escala degree. 
+  2. Alem disso, voce pode receber temas que chegam em $\hat{3} $ no tempo forte do segundo compasso, e nao no $\hat{5} $ que ocorreu nas exposicoes das invencoes em Do maior e Mi menor de Bach. Voce precisara alterar o tema no final do compasso 2 para enfatizar o acorde de I, bem como fazer com que a primeira nota do baixo no terceiro compasso seja o $\hat{5} $ grau da escala.
 
 ![](external/images/unit10/inv-ends-on-3-wrong.svg)
 
 ![](external/images/unit10/inv-ends-on-3-right.svg)
 
-  3. Finally, when a theme in minor containing the \\(\hat{2} \\) and \\(\hat{3} \\) escala degrees in the first two compassos is transposed up a fifth in the succeeding two compassos, escala degrees \\(\hat{2} \\) and ♭\\(\hat{3} \\) _will be transposed to ↑ \\(\hat{6} \\) and ↑\\(\hat{7} \\)_. The reasoning is that ↑\\(\hat{7} \\) is the 3rd of the V acorde, and ↑\\(\hat{6} \\) is a step below, typically a passing tone. Another way to think of this is to _use the melodic escala menor in the 3rd and 4th measures_. 
+  3. Por fim, quando um tema em modo menor contendo os graus $\hat{2} $ e $\hat{3} $ nos dois primeiros compassos e transposto uma quinta acima nos dois compassos seguintes, os graus $\hat{2} $ e $\flat$$\hat{3} $ _serao transpostos para $\uparrow$$\hat{6} $ e $\uparrow$$\hat{7} $_. A razao e que $\uparrow$$\hat{7} $ e a terca do acorde de V, e $\uparrow$$\hat{6} $ esta um grau abaixo, tipicamente uma nota de passagem. Outra maneira de pensar nisso e _usar a escala menor melodica nos 3o e 4o compassos_.
 
 ![](external/images/unit10/inv-mapping-3-to-7.svg)
 
-###  Subsection 30.7.3 Adding Contraponto to the Theme Statements
+###  Subsecao 30.7.3 Adicionando Contraponto as Apresentacoes do Tema
 
-After copying and transposing the theme throughout this four-compasso invention exposition, you will need to add contraponto to accompany the statements of the theme in the second, third, and fourth compassos. Unlike species contraponto, your contraponto in these invention expositions _must emphasize the harmony_ in each compasso. 
+Apos copiar e transpor o tema ao longo desta exposicao de invencao de quatro compassos, voce precisara adicionar contraponto para acompanhar as apresentacoes do tema nos segundo, terceiro e quarto compassos. Diferentemente do contraponto de especies, seu contraponto nestas exposicoes de invencao _deve enfatizar a harmonia_ em cada compasso.
 
 ![](external/images/unit10/inv-writ-ctrpt-bad.svg)
 
 ![](external/images/unit10/inv-writ-ctrpt-good.svg)
 
-You may find the need to create “microharmonies” within a compasso with some themes, such as a I–IV–I or I–\\(\left.\text{vii}^{\circ}{}^{6}\right.\\)–I progressão even though the overriding harmony of the compasso is the I acorde. Examples are found in the first two compassos of the C major invention. 
+Voce pode encontrar a necessidade de criar "micro-harmonias" dentro de um compasso com alguns temas, como uma progressao I–IV–I ou I–$\text{vii}^{\circ}{}^{6}$–I, mesmo que a harmonia predominante do compasso seja o acorde de I. Exemplos sao encontrados nos dois primeiros compassos da invencao em Do maior.
 
 ![](external/images/unit10/inv-microharmonies.svg)
 
-Figura 30.7.4. Microharmonies in the C Major Invention by J.S. Bach
+Figura 30.7.4. Micro-harmonias na Invencao em Do Maior de J.S. Bach
 
-Given these pieces of information, you are prepared to begin writing tonal contraponto in two parts. 
+Com essas informacoes, voce esta preparado para comecar a escrever contraponto tonal a duas vozes.
 
-[Go to the Invention Exposition Exercícios Práticos](IntroductionToCounterpointExercises.html#invention-exposition-exercises "Exercise 30.9.5").
+[Ir para os Exercicios Praticos de Exposicao de Invencao](IntroductionToCounterpointExercises.html#invention-exposition-exercises "Exercicio 30.9.5").

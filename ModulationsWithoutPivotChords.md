@@ -1,42 +1,42 @@
-##  Seção 22.7 Modulations Without Pivot Acordes
+##  Secao 22.7 Modulacoes sem Acordes Pivo
 
-This section contains the following subsections below: 
+Esta secao contem as seguintes subsecoes abaixo:
 
-  * [Direct Modulation](ModulationsWithoutPivotChords.html#DirectModulation "Subsection 22.7.1: Direct Modulation")
+  * [Modulacao Direta](ModulationsWithoutPivotChords.html#DirectModulation "Subsecao 22.7.1: Modulacao Direta")
 
-  * [Common-Tone Modulation](ModulationsWithoutPivotChords.html#CommonToneModulation "Subsection 22.7.2: Common-Tone Modulation")
+  * [Modulacao por Nota Comum](ModulationsWithoutPivotChords.html#CommonToneModulation "Subsecao 22.7.2: Modulacao por Nota Comum")
 
-  * [Sequential Modulation](ModulationsWithoutPivotChords.html#SequentialModulation "Subsection 22.7.3: Sequential Modulation")
+  * [Modulacao Sequencial](ModulationsWithoutPivotChords.html#SequentialModulation "Subsecao 22.7.3: Modulacao Sequencial")
 
-###  Subsection 22.7.1 Direct Modulation
+###  Subsecao 22.7.1 Modulacao Direta
 
-Direct modulation (also known as phrase modulation) is a type of modulation where a composer decides to move suddenly to a new key without using pivot acordes or preparing the new tônica with its dominante. 
+A modulacao direta (tambem conhecida como modulacao de frase) e um tipo de modulacao em que o compositor decide mover-se subitamente para uma nova tonalidade sem usar acordes pivo ou preparar a nova tonica com sua dominante.
 
 ![](external/images/unit5/mod-direct-schwanegesang-no-2-A.svg)
 
 ![](external/images/unit5/mod-direct-schwanegesang-no-2-B.svg)
 
-Figura 22.7.1. Schubert, Schwanegesang, D. 957, “Liebesbotschaft” (1828)
+Figura 22.7.1. Schubert, Schwanegesang, D. 957, "Liebesbotschaft" (1828)
 
-In the example below from the second song of the same song cycle as the example above, Schubert does not attempt to change gradually from C minor to A♭ major, but instead stops on a half cadência in C minor and begins on the tônica in A♭ major in the next compasso. 
+No exemplo abaixo, da segunda cancao do mesmo ciclo de cancoes do exemplo acima, Schubert nao tenta mudar gradualmente de Do menor para La bemol Maior, mas sim para em uma semicadencia em Do menor e comeca na tonica em La bemol Maior no compasso seguinte.
 
 ![](external/images/unit5/mod-direct-schwanegesang-no-2b.svg)
 
-Figura 22.7.2. Schubert, Schwanegesang, D. 957, “Kriegers Ahnung” (1828)
+Figura 22.7.2. Schubert, Schwanegesang, D. 957, "Kriegers Ahnung" (1828)
 
-Direct modulation is the most common type of “modulation” found in popular music. At the beginning of this chapter we defined this type of modulation in popular music as “key change.” 
+A modulacao direta e o tipo mais comum de "modulacao" encontrado na musica popular. No inicio deste capitulo, definimos este tipo de modulacao na musica popular como "mudanca de tom".
 
 ![](external/images/unit5/mod-direct-titanic.svg)
 
-Figura 22.7.3. James Horner and Will Jennings, “My Heart Will Go On” (1997)
+Figura 22.7.3. James Horner e Will Jennings, "My Heart Will Go On" (1997)
 
-With direct modulation, composers do not make any attempt to connect two different keys through any pivot acordes or common tones. In the next section, we examine how composers connect two keys through a common tone. 
+Na modulacao direta, os compositores nao fazem nenhuma tentativa de conectar duas tonalidades diferentes por meio de acordes pivo ou notas comuns. Na proxima secao, examinaremos como os compositores conectam duas tonalidades por meio de uma nota comum.
 
-###  Subsection 22.7.2 Common-Tone Modulation
+###  Subsecao 22.7.2 Modulacao por Nota Comum
 
-In common-tone modulation, two acordes are connected through a single nota to bridge the distância between two keys. 
+Na modulacao por nota comum, dois acordes sao conectados por meio de uma unica nota para fazer a ponte entre duas tonalidades.
 
-In the following example, the nota C♯ acts as a hinge between a C♯ major acorde (\\(\left.\text{V}\right.\\) in F♯ minor) and an A dominante seventh acorde (\\(\left.\text{V}^{7}\right.\\) in D major). 
+No exemplo a seguir, a nota Do sustenido atua como uma dobrадица entre um acorde de Do sustenido Maior ($\text{V}$ em Fa sustenido menor) e um acorde de La com setima da dominante ($\text{V}^{7}$ em Re Maior).
 
 ![](external/images/unit5/mod-CT-beeth-2-A.svg)
 
@@ -44,53 +44,53 @@ In the following example, the nota C♯ acts as a hinge between a C♯ major aco
 
 ![](external/images/unit5/mod-CT-beeth-2-C.svg)
 
-Figura 22.7.4. Beethoven, Symphony No. 2 in D major, Op. 36, I. (1801–1802)
+Figura 22.7.4. Beethoven, Sinfonia No. 2 em Re Maior, Op. 36, I. (1801-1802)
 
-In the next example, the nota A acts as a hinge between an A major acorde (\\(\left.\text{V}\right.\\) in D minor) and an F major acorde (\\(\left.\text{I}\right.\\) in F major). 
+No proximo exemplo, a nota La atua como uma dobradica entre um acorde de La Maior ($\text{V}$ em Re menor) e um acorde de Fa Maior ($\text{I}$ em Fa Maior).
 
 ![](external/images/unit5/mod-CT-schubert-898-A.svg)
 
 ![](external/images/unit5/mod-CT-schubert-898-B.svg)
 
-Figura 22.7.5. Schubert, Piano Trio No. 1 in B-bemol major, D. 898, I. (1828)
+Figura 22.7.5. Schubert, Trio para Piano No. 1 em Si bemol Maior, D. 898, I. (1828)
 
-####  Subsubsection 22.7.2.1 Chromatic Mediants
+####  Subsubsecao 22.7.2.1 Mediantes Cromaticas
 
-In a common-tone modulation, the two acordes connecting the two keys are typically in a chromatic mediant relationship. Chromatic mediants are acordes with roots a third apart that share only one common tone and have the same quality (both are major or both are minor). 
+Na modulacao por nota comum, os dois acordes que conectam as duas tonalidades estao tipicamente em uma relacao de mediante cromatica. Mediantes cromaticas sao acordes com fundamentais a uma distancia de terca que compartilham apenas uma nota em comum e possuem a mesma qualidade (ambos sao maiores ou ambos sao menores).
 
 ![](external/images/unit5/mod-CT-chrom-med-from-898.svg)
 
-Figura 22.7.6. Chromatic mediant relationship in [Figura 22.7.5](ModulationsWithoutPivotChords.html#D898 "Figura 22.7.5")
+Figura 22.7.6. Relacao de mediante cromatica na [Figura 22.7.5](ModulationsWithoutPivotChords.html#D898 "Figura 22.7.5")
 
-Any major or minor tríade will have four chromatic mediants, as shown in the example below. 
+Qualquer triade maior ou menor tera quatro mediantes cromaticas, como mostrado no exemplo abaixo.
 
 ![](external/images/unit5/mod-CT-chrom-med-all-mediants-of-c.svg)
 
-Figura 22.7.7. Chromatic mediants of the C major and C minor tríades
+Figura 22.7.7. Mediantes cromaticas das triades de Do Maior e Do menor
 
-Below are examples chromatic mediants that do not involve modulation. In fact, the progressão in the following three examples are found in the last compasso of [Figura 22.7.7](ModulationsWithoutPivotChords.html#chromatic-mediants "Figura 22.7.7"), the progressão from \\(\left.\text{i}\right.\\) to ♭\\(\left.\text{vi}\right.\\) (mostrada como Cm to A♭m in the example above). 
+Abaixo estao exemplos de mediantes cromaticas que nao envolvem modulacao. Na verdade, a progressao nos tres exemplos a seguir e encontrada no ultimo compasso da [Figura 22.7.7](ModulationsWithoutPivotChords.html#chromatic-mediants "Figura 22.7.7"), a progressao de $\text{i}$ para $\flat\text{vi}$ (mostrada como Dom para Labm no exemplo acima).
 
 ![](external/images/unit5/mod-CT-chrom-med-tarnhelm.svg)
 
-Figura 22.7.8. Richard Wagner, Das Rheingold, Scene 3 (1854)
+Figura 22.7.8. Richard Wagner, Das Rheingold, Cena 3 (1854)
 
 ![](external/images/unit5/mod-CT-chrom-med-vader.svg)
 
-Figura 22.7.9. John Williams, Star Wars: Return of the Jedi, “Main Title (The Story Continues)” (1983)
+Figura 22.7.9. John Williams, Star Wars: O Retorno de Jedi, "Main Title (The Story Continues)" (1983)
 
 ![](external/images/unit5/mod-CT-chrom-med-duel-of-fates.svg)
 
-Figura 22.7.10. John Williams, The Phantom Menace, “Duel of the Fates” (1999)
+Figura 22.7.10. John Williams, A Ameaca Fantasma, "Duel of the Fates" (1999)
 
-###  Subsection 22.7.3 Sequential Modulation
+###  Subsecao 22.7.3 Modulacao Sequencial
 
-Modulation can also be accomplished by sequence. In a sequential modulation, a melody and its accompanying harmonies are repeated at a new altura level to establish or lead to a new key. In the following example, the sequence of the original idea occurs in the new key. 
+A modulacao tambem pode ser realizada por sequencia. Em uma modulacao sequencial, uma melodia e suas harmonias acompanhantes sao repetidas em um novo nivel de altura para estabelecer ou conduzir a uma nova tonalidade. No exemplo a seguir, a sequencia da ideia original ocorre na nova tonalidade.
 
 ![](external/images/unit5/mod-sequential-beethoven-op2-no1.svg)
 
-Figura 22.7.11. Beethoven, Piano Sonata Op. 2, No. 1, III. (1795)
+Figura 22.7.11. Beethoven, Sonata para Piano Op. 2, No. 1, III. (1795)
 
-In the following example, an idea in C major is repeated up a step in D major, then up another step in E minor before reaching an F♯\\(\left.\text{}^{\circ}{}\right.\\) acorde, a acorde with dominante function in G major. 
+No exemplo a seguir, uma ideia em Do Maior e repetida um tom acima em Re Maior, depois mais um tom acima em Mi menor, antes de chegar a um acorde de Fa sustenido$\text{}^{\circ}{}$, um acorde com funcao de dominante em Sol Maior.
 
 ![](external/images/unit5/mod-seq-K314-A.svg)
 
@@ -98,14 +98,14 @@ In the following example, an idea in C major is repeated up a step in D major, t
 
 ![](external/images/unit5/mod-seq-K314-C.svg)
 
-Figura 22.7.12. Mozart, Oboe Concerto in C major, K. 314, III. (1777)
+Figura 22.7.12. Mozart, Concerto para Oboe em Do Maior, K. 314, III. (1777)
 
-In the next example, after a cadência in G minor, an idea in F minor is repeated down a tom inteiro in E♭ minor to achieve the change of key to E♭ major, which is the starting key of this aria, as can be seen in the armadura de clave. 
+No proximo exemplo, apos uma cadencia em Sol menor, uma ideia em Fa menor e repetida um tom abaixo em Mi bemol menor para alcancar a mudanca de tonalidade para Mi bemol Maior, que e a tonalidade inicial desta aria, como pode ser visto na armadura de clave.
 
 ![](external/images/unit5/mod-seq-mi-tradi-A.svg)
 
 ![](external/images/unit5/mod-seq-mi-tradi-B.svg)
 
-Figura 22.7.13. Mozart, Don Giovanni, K. 527, “Mi tradi quell’alma ingrata” (1787)
+Figura 22.7.13. Mozart, Don Giovanni, K. 527, "Mi tradi quell'alma ingrata" (1787)
 
-While this is by no means an exhaustive list of modulatory techniques, it should give you a sense of some of the different means composers use to change keys.
+Embora esta nao seja de forma alguma uma lista exaustiva de tecnicas modulatorias, ela deve dar a voce uma nocao de alguns dos diferentes meios que os compositores usam para mudar de tonalidade.

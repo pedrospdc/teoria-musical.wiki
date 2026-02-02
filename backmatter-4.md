@@ -1,28 +1,28 @@
-##  Index Index
+##  Indice Remissivo
 
-11th acordes [Item](JazzChordBasics.html#JazzChordBasics-2-5 "Item 5")
+11th chords [Item](JazzChordBasics.html#JazzChordBasics-2-5 "Item 5")
 
-13th acordes [Item](JazzChordBasics.html#JazzChordBasics-2-5 "Item 5")
+13th chords [Item](JazzChordBasics.html#JazzChordBasics-2-5 "Item 5")
 
-1950s progressão [Paragraph](HarmonicFunction.html#I-vi-IV-V-2 "Paragraph")
+1950s progression [Paragraph](HarmonicFunction.html#I-vi-IV-V-2 "Paragraph")
 
 3–2 son clave [Paragraph](ThreeTwoClave.html#ThreeTwoClave-2-1 "Paragraph")
 
 8ve [Paragraph](OctaveRegisters.html#OctaveRegisters-4 "Paragraph")
 
-\\(\begin{smallmatrix}6\\\9\end{smallmatrix}\\) acordes [Item](JazzChordBasics.html#JazzChordBasics-2-6 "Item 6")
+$\begin{smallmatrix}6\\\9\end{smallmatrix}$ chords [Item](JazzChordBasics.html#JazzChordBasics-2-6 "Item 6")
 
-acidentes [Paragraph](Acidentes.html#Acidentes-2 "Paragraph")
+accidentals [Paragraph](Accidentals.html#Accidentals-2 "Paragraph")
 
 afterbeats [Paragraph](AfterbeatsOffbeats.html#Afterbeats-2 "Paragraph")
 
-altered acordes
+altered chords
 
 definition of [Paragraph](AlteredDominantSeventhChords.html#AlteredDominantSeventhChords-2 "Paragraph")
 
-alto clave [Paragraph](OctaveRegisters.html#OctaveRegisters-11 "Paragraph")
+alto clef [Paragraph](OctaveRegisters.html#OctaveRegisters-11 "Paragraph")
 
-Amazing Grace [Figura](cadências.html#PlagalCadenceExamples-3 "Figura 7.4.3")
+Amazing Grace [Figure](cadences.html#PlagalCadenceExamples-3 "Figure 7.4.3")
 
 antecedent
 
@@ -40,89 +40,89 @@ definition of [Paragraph](SetTheorySection.html#SetTheorySection-2-1 "Paragraph"
 
 augmentation [Paragraph](MelodicAlteration.html#AugmentationAndDiminution-2 "Paragraph")
 
-augmented intervalos [Paragraph](AugmentedAndDiminishedIntervals.html#AugmentedAndDiminishedIntervals-2 "Paragraph")
+augmented intervals [Paragraph](AugmentedAndDiminishedIntervals.html#AugmentedAndDiminishedIntervals-2 "Paragraph")
 
-augmented sixth acorde types
+augmented sixth chord types
 
-French augmented sixth acorde [Paragraph](TypesOfAugmentedSixthChords.html#TypesOfAugmentedSixthChords-2 "Paragraph")
+French augmented sixth chord [Paragraph](TypesOfAugmentedSixthChords.html#TypesOfAugmentedSixthChords-2 "Paragraph")
 
-German augmented sixth acorde [Paragraph](TypesOfAugmentedSixthChords.html#TypesOfAugmentedSixthChords-2 "Paragraph")
+German augmented sixth chord [Paragraph](TypesOfAugmentedSixthChords.html#TypesOfAugmentedSixthChords-2 "Paragraph")
 
-Italian augmented sixth acorde [Paragraph](TypesOfAugmentedSixthChords.html#TypesOfAugmentedSixthChords-2 "Paragraph")
+Italian augmented sixth chord [Paragraph](TypesOfAugmentedSixthChords.html#TypesOfAugmentedSixthChords-2 "Paragraph")
 
-augmented sixth acordes [Paragraph](AugmentedSixthIntroduction.html#AugmentedSixthIntroduction-2 "Paragraph")
+augmented sixth chords [Paragraph](AugmentedSixthIntroduction.html#AugmentedSixthIntroduction-2 "Paragraph")
 
-authentic cadência
+authentic cadence
 
-definition of [Item](cadências.html#AuthenticCadence "Item 1")
+definition of [Item](cadences.html#AuthenticCadence "Item 1")
 
-musical examples [Subsection](cadências.html#AuthenticCadenceExamples "Subsection 7.4.1: Examples of Authentic Cadences")
+musical examples [Subsection](cadences.html#AuthenticCadenceExamples "Subsection 7.4.1: Examples of Authentic Cadences")
 
 Bach, J.S.
 
-Brandenburg Concerto No. 2 in F Major, BWV 1047, I. [Figura](CircleOfFifths.html#CircleOfFifths-3 "Figura 9.1.1")
+Brandenburg Concerto No. 2 in F Major, BWV 1047, I. [Figure](CircleOfFifths.html#CircleOfFifths-3 "Figure 9.1.1")
 
-Chorale 103, “Nun ruhen alle Wälder”, BWV 392 [Figura](VoiceLeadingFirstInversionTriads.html#VoicingFirstInversion-6-1-2 "Figura 26.8.3")
+Chorale 103, “Nun ruhen alle Wälder”, BWV 392 [Figure](VoiceLeadingFirstInversionTriads.html#VoicingFirstInversion-6-1-2 "Figure 26.8.3")
 
-Chorale 106, “Jesu Leiden, Pein und Tod”, BWV 245/28 [Figura](VoiceLeadingFirstInversionTriads.html#VoicingFirstInversion-6-2-2 "Figura 26.8.4")
+Chorale 106, “Jesu Leiden, Pein und Tod”, BWV 245/28 [Figure](VoiceLeadingFirstInversionTriads.html#VoicingFirstInversion-6-2-2 "Figure 26.8.4")
 
-Chorale 153, “Alle Menschen müssen sterben”, BWV 262 [Figura](VoiceLeadingFirstInversionTriads.html#VoicingFirstInversion-4 "Figura 26.8.2")
+Chorale 153, “Alle Menschen müssen sterben”, BWV 262 [Figure](VoiceLeadingFirstInversionTriads.html#VoicingFirstInversion-4 "Figure 26.8.2")
 
-Chorale 204, “Wer weiß, wie nahe mir”, BWV 166 [Figura](VoiceLeadingSecondInversionTriads.html#VoiceLeadingSecondInversionTriads-3 "Figura 26.9.1")
+Chorale 204, “Wer weiß, wie nahe mir”, BWV 166 [Figure](VoiceLeadingSecondInversionTriads.html#VoiceLeadingSecondInversionTriads-3 "Figure 26.9.1")
 
-Chorale 237, “Gott lebel noch”, BWV 320 [Figura](VoiceLeadingFirstInversionTriads.html#VoicingFirstInversion-3 "Figura 26.8.1")
+Chorale 237, “Gott lebel noch”, BWV 320 [Figure](VoiceLeadingFirstInversionTriads.html#VoicingFirstInversion-3 "Figure 26.8.1")
 
-Chorale 323, “Allein Gott in der Höh’ sei Erh’”, BWV 104 [Figura](VoiceLeadingNCTsIntro.html#VoiceLeadingNCTsIntro-4 "Figura 28.1.2")
+Chorale 323, “Allein Gott in der Höh’ sei Erh’”, BWV 104 [Figure](VoiceLeadingNCTsIntro.html#VoiceLeadingNCTsIntro-4 "Figure 28.1.2")
 
-Chorale 323, “Wie schön leuchtet der Morgenstern”, BWV 172 [Figura](VoiceLeadingNCTsIntro.html#VoiceLeadingNCTsIntro-3 "Figura 28.1.1")
+Chorale 323, “Wie schön leuchtet der Morgenstern”, BWV 172 [Figure](VoiceLeadingNCTsIntro.html#VoiceLeadingNCTsIntro-3 "Figure 28.1.1")
 
-Chorale 328, “Liebster Jesu, wir sind hier,” BWV 373 [Figura](Suspension.html#Suspension-12 "Figura 10.9.5")
+Chorale 328, “Liebster Jesu, wir sind hier,” BWV 373 [Figure](Suspension.html#Suspension-12 "Figure 10.9.5")
 
-Chorale 342, “Lobt Gott, ihr Christen, allzugleich”, BWV 376 [Figura](WhenToUseSeventhChords.html#WhenToUseSeventhChords-3 "Figura 27.5.1")
+Chorale 342, “Lobt Gott, ihr Christen, allzugleich”, BWV 376 [Figure](WhenToUseSeventhChords.html#WhenToUseSeventhChords-3 "Figure 27.5.1")
 
-Chorale 4, “Es ist das Heil uns kommen her” [Figura](ModulationsWithDiatonicPivotChords.html#HarmonicFunctionsofDiatonicPivotChords-7 "Figura 22.4.5")
+Chorale 4, “Es ist das Heil uns kommen her” [Figure](ModulationsWithDiatonicPivotChords.html#HarmonicFunctionsofDiatonicPivotChords-7 "Figure 22.4.5")
 
-Chorale 8, “Freuet euch, ihr Christen”, BWV 40 [Figura](ModulationsWithDiatonicPivotChords.html#HarmonicFunctionsofDiatonicPivotChords-8 "Figura 22.4.6")
+Chorale 8, “Freuet euch, ihr Christen”, BWV 40 [Figure](ModulationsWithDiatonicPivotChords.html#HarmonicFunctionsofDiatonicPivotChords-8 "Figure 22.4.6")
 
 English Suite No 3 in G minor, BWV 808
 
-Gavotte I. [Seção](SimpleBinary.html "Seção 24.5: Simple Binary")
+Gavotte I. [Section](SimpleBinary.html "Section 24.5: Simple Binary")
 
-English Suite No. 4 in F Major, BWV 809, Sarabande [Figura](TonicizationVersusModulation.html#TonicizationVersusModulation-15 "Figura 22.2.5") [Figura](TonicizationVersusModulation.html#TonicizationVersusModulation-17 "Figura 22.2.6") [Figura](ModulationsWithDiatonicPivotChords.html#ModulationsWithDiatonicPivotChords-2-3 "Figura 22.4.1") [Figura](ModulationsWithDiatonicPivotChords.html#HarmonicFunctionsofDiatonicPivotChords-4 "Figura 22.4.4") [Figura](HowToRecognizeAKeyAfterAModulation.html#HowToRecognizeAKeyAfterAModulation-4 "Figura 22.5.1")
+English Suite No. 4 in F Major, BWV 809, Sarabande [Figure](TonicizationVersusModulation.html#TonicizationVersusModulation-15 "Figure 22.2.5") [Figure](TonicizationVersusModulation.html#TonicizationVersusModulation-17 "Figure 22.2.6") [Figure](ModulationsWithDiatonicPivotChords.html#ModulationsWithDiatonicPivotChords-2-3 "Figure 22.4.1") [Figure](ModulationsWithDiatonicPivotChords.html#HarmonicFunctionsofDiatonicPivotChords-4 "Figure 22.4.4") [Figure](HowToRecognizeAKeyAfterAModulation.html#HowToRecognizeAKeyAfterAModulation-4 "Figure 22.5.1")
 
-French Suite No. 1 in D Minor, BWV 812, Sarabande [Figura](Suspension.html#Suspension-16 "Figura 10.9.7") [Figura](Picardy3rd.html#Picardy3rd-4 "Figura 19.5.1")
+French Suite No. 1 in D Minor, BWV 812, Sarabande [Figure](Suspension.html#Suspension-16 "Figure 10.9.7") [Figure](Picardy3rd.html#Picardy3rd-4 "Figure 19.5.1")
 
-Herz und Mund und Tat und Leben BWV 147, X. “Jesus bleibet Freude” (“Jesu, Joy of Man’s Desiring”) [Figura](SecondaryDiminishedChordSection.html#SecondaryDiminishedChordSection-5 "Figura 18.1.2")
+Herz und Mund und Tat und Leben BWV 147, X. “Jesus bleibet Freude” (“Jesu, Joy of Man’s Desiring”) [Figure](SecondaryDiminishedChordSection.html#SecondaryDiminishedChordSection-5 "Figure 18.1.2")
 
-Invention No. 1 in C Major, BWV 772 [Figura](MelodicAlteration.html#InversionSection-4 "Figura 11.2.1") [Figura](MelodicAlteration.html#invention1-aug-and-ext "Figura 11.2.5") [Figura](FragmentSection.html#FragmentSection-6 "Figura 11.3.2") [Figura](FragmentSection.html#FragmentSection-8 "Figura 11.3.3") [Figura](InventionExpositions.html#InventionExpositions-2-2 "Figura 30.7.1") [Figura](InventionExpositions.html#AddingCounterpoint-6 "Figura 30.7.4")
+Invention No. 1 in C Major, BWV 772 [Figure](MelodicAlteration.html#InversionSection-4 "Figure 11.2.1") [Figure](MelodicAlteration.html#invention1-aug-and-ext "Figure 11.2.5") [Figure](FragmentSection.html#FragmentSection-6 "Figure 11.3.2") [Figure](FragmentSection.html#FragmentSection-8 "Figure 11.3.3") [Figure](InventionExpositions.html#InventionExpositions-2-2 "Figure 30.7.1") [Figure](InventionExpositions.html#AddingCounterpoint-6 "Figure 30.7.4")
 
-Invention No. 7 in E Minor, BWV 778 [Figura](InventionExpositions.html#InventionExpositions-2-3 "Figura 30.7.2")
+Invention No. 7 in E Minor, BWV 778 [Figure](InventionExpositions.html#InventionExpositions-2-3 "Figure 30.7.2")
 
-Invention No. 8 in F major, BWV 779 [Seção](BalancedBinary.html "Seção 24.3: Balanced Binary")
+Invention No. 8 in F major, BWV 779 [Section](BalancedBinary.html "Section 24.3: Balanced Binary")
 
 Mass in B minor, BWV 232
 
-Crucifixus [Figura](DescendingChromaticBassLines.html#DescendingChromaticBassLines-4 "Figura 21.7.2")
+Crucifixus [Figure](DescendingChromaticBassLines.html#DescendingChromaticBassLines-4 "Figure 21.7.2")
 
-Kyrie II [Figura](IntroductionToCounterpointExercises.html#IntroductionToCounterpointExercises-6-2-1-7 "Figura 30.9.1")
+Kyrie II [Figure](IntroductionToCounterpointExercises.html#IntroductionToCounterpointExercises-6-2-1-7 "Figure 30.9.1")
 
 Well-Tempered Clavier, Book I
 
 Fugue 2 in C minor, BWV 846 [Paragraph](FugueAnalysis.html#FugueAnalysis-4 "Paragraph")
 
-Fugue 3 in C-sustenido major, BWV 848 [Figura](SpeciesCounterpoint.html#SpeciesCounterpoint-4 "Figura 30.1.1")
+Fugue 3 in C-sharp major, BWV 848 [Figure](SpeciesCounterpoint.html#SpeciesCounterpoint-4 "Figure 30.1.1")
 
-Prelude 1 in C major [Figura](HarmonicFunction.html#TonicPredominantDominantTonicProgression-4 "Figura 9.4.9") [Figura](PedalPoint.html#PedalPoint-3 "Figura 10.8.1")
+Prelude 1 in C major [Figure](HarmonicFunction.html#TonicPredominantDominantTonicProgression-4 "Figure 9.4.9") [Figure](PedalPoint.html#PedalPoint-3 "Figure 10.8.1")
 
 Barber, Samuel
 
-Adagio for Strings [Figura](Suspension.html#Suspension-8 "Figura 10.9.3") [Figura](Texture.html#Texture-4 "Figura 14.1.1")
+Adagio for Strings [Figure](Suspension.html#Suspension-8 "Figure 10.9.3") [Figure](Texture.html#Texture-4 "Figure 14.1.1")
 
 Bartók, Béla
 
-Piano Concerto No. 2, II. [Figura](QuintalHarmony.html#QuintalHarmony-8 "Figura 32.3.4")
+Piano Concerto No. 2, II. [Figure](QuintalHarmony.html#QuintalHarmony-8 "Figure 32.3.4")
 
-bass clave [Paragraph](Notation.html#Notation-4 "Paragraph")
+bass clef [Paragraph](Notation.html#Notation-4 "Paragraph")
 
 beat [Paragraph](meter.html#meter-3 "Paragraph")
 
@@ -130,67 +130,67 @@ beats per minute [Paragraph](meter.html#meter-4 "Paragraph")
 
 Beethoven
 
-32 Variations in C minor, WoO 80 [Figura](DescendingChromaticBassLines.html#DescendingChromaticBassLines-5 "Figura 21.7.3")
+32 Variations in C minor, WoO 80 [Figure](DescendingChromaticBassLines.html#DescendingChromaticBassLines-5 "Figure 21.7.3")
 
-8 Lieder Op. 52, No. 4 "Maigesang" [Figura](ModulationPracticeExercises.html#ModulationPracticeExercises-2-4-1-5 "Figura 22.8.1")
+8 Lieder Op. 52, No. 4 "Maigesang" [Figure](ModulationPracticeExercises.html#ModulationPracticeExercises-2-4-1-5 "Figure 22.8.1")
 
 Bagatelle in A minor, WoO 59, “Für Elise”
 
-period form [Figura](PeriodForm.html#PeriodExamples-10 "Figura 13.3.4")
+period form [Figure](PeriodForm.html#PeriodExamples-10 "Figure 13.3.4")
 
-Eleven Bagatelles, Op. 119, No. 9 [Seção](DistinguishingBetweenRoundedBinaryAndTernary.html "Seção 24.8: Distinguishing between Rounded Binary and Ternary")
+Eleven Bagatelles, Op. 119, No. 9 [Section](DistinguishingBetweenRoundedBinaryAndTernary.html "Section 24.8: Distinguishing between Rounded Binary and Ternary")
 
-Minuet in G, WoO 10, No. 2 [Figura](NeighborTones.html#NeighborTones-3 "Figura 10.3.1")
+Minuet in G, WoO 10, No. 2 [Figure](NeighborTones.html#NeighborTones-3 "Figure 10.3.1")
 
-Moonlight Sonata, Op. 27, No. 2, I [Figura](ArpeggiatedAccompaniments.html#Arpeggios-3 "Figura 14.3.1") [Figura](ExamplesOfTheNeapolitanChord.html#ExamplesOfTheNeapolitanChord-2 "Figura 20.2.1")
+Moonlight Sonata, Op. 27, No. 2, I [Figure](ArpeggiatedAccompaniments.html#Arpeggios-3 "Figure 14.3.1") [Figure](ExamplesOfTheNeapolitanChord.html#ExamplesOfTheNeapolitanChord-2 "Figure 20.2.1")
 
 Moonlight Sonata, Op. 27, No. 2, III
 
 Terminative function in Closing Theme [Subsection](FourStructuralFunctions.html#TerminativeFunction "Subsection 25.2.4: Terminative Function")
 
-Pathétique Sonata, Op. 13, I [Figura](TheFullyDiminishedSeventhAsPivotChord.html#TheFullyDiminishedSeventhAsPivotChord-9 "Figura 23.3.3")
+Pathétique Sonata, Op. 13, I [Figure](TheFullyDiminishedSeventhAsPivotChord.html#TheFullyDiminishedSeventhAsPivotChord-9 "Figure 23.3.3")
 
-Pathétique Sonata, Op. 13, I, closing theme [Figura](HarmonicFunction.html#tônica-tonprol-predom-dom-2-5 "Figura 9.4.16")
+Pathétique Sonata, Op. 13, I, closing theme [Figure](HarmonicFunction.html#tonic-tonprol-predom-dom-2-5 "Figure 9.4.16")
 
-Pathétique Sonata, Op. 13, I, Introduction [Figura](MelodicAlteration.html#RhythmicChange-6 "Figura 11.2.8")
+Pathétique Sonata, Op. 13, I, Introduction [Figure](MelodicAlteration.html#RhythmicChange-6 "Figure 11.2.8")
 
-Pathétique Sonata, Op. 13, II [Figura](VoiceLeadingSeventhChordsIntro.html#VoiceLeadingSeventhChordsIntro-4 "Figura 27.1.2")
+Pathétique Sonata, Op. 13, II [Figure](VoiceLeadingSeventhChordsIntro.html#VoiceLeadingSeventhChordsIntro-4 "Figure 27.1.2")
 
-Pathétique Sonata, Op. 13, III [Figura](RondoForm.html#RondoForm-2-6 "Figura 25.3.1")
+Pathétique Sonata, Op. 13, III [Figure](RondoForm.html#RondoForm-2-6 "Figure 25.3.1")
 
-Piano Sonata in C minor, Op. 13, (Pathétique), II [Figura](PeriodForm.html#ParallelAndContrastingPeriods-6 "Figura 13.3.7")
+Piano Sonata in C minor, Op. 13, (Pathétique), II [Figure](PeriodForm.html#ParallelAndContrastingPeriods-6 "Figure 13.3.7")
 
-Piano Sonata Op. 10, No. 1, II (double period) [Figura](DoublePeriodForm.html#DoublePeriodForm-2-4 "Figura 13.5.1")
+Piano Sonata Op. 10, No. 1, II (double period) [Figure](DoublePeriodForm.html#DoublePeriodForm-2-4 "Figure 13.5.1")
 
-Piano Sonata Op. 110, I [Figura](ModulationsWithChromaticPivotChords.html#ModulationsWithChromaticPivotChords-4-4 "Figura 22.6.2")
+Piano Sonata Op. 110, I [Figure](ModulationsWithChromaticPivotChords.html#ModulationsWithChromaticPivotChords-4-4 "Figure 22.6.2")
 
 Piano Sonata Op. 2, No. 1, I
 
-sentence structure in [Figura](SentenceStructure.html#SentenceStructure-6 "Figura 13.2.2")
+sentence structure in [Figure](SentenceStructure.html#SentenceStructure-6 "Figure 13.2.2")
 
-Piano Sonata Op. 2, No. 1, III. [Figura](ModulationsWithoutPivotChords.html#SequentialModulation-3 "Figura 22.7.11")
+Piano Sonata Op. 2, No. 1, III. [Figure](ModulationsWithoutPivotChords.html#SequentialModulation-3 "Figure 22.7.11")
 
-Piano Sonata Op. 2, No. 1, IV [Figura](AfterbeatsOffbeats.html#Afterbeats-3 "Figura 14.5.1")
+Piano Sonata Op. 2, No. 1, IV [Figure](AfterbeatsOffbeats.html#Afterbeats-3 "Figure 14.5.1")
 
-Piano Sonata Op. 2, No. 3, I. [Figura](HarmonicFunction.html#TonicDominantTonicProgression-4 "Figura 9.4.5")
+Piano Sonata Op. 2, No. 3, I. [Figure](HarmonicFunction.html#TonicDominantTonicProgression-4 "Figure 9.4.5")
 
-Piano Sonata Op. 53, I [Figura](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-15 "Figura 17.6.7")
+Piano Sonata Op. 53, I [Figure](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-15 "Figure 17.6.7")
 
-Piano Sonata Op. 53, I (repeated period) [Figura](DoublePeriodForm.html#RepeatedPeriod-3 "Figura 13.5.4")
+Piano Sonata Op. 53, I (repeated period) [Figure](DoublePeriodForm.html#RepeatedPeriod-3 "Figure 13.5.4")
 
-Sonatina in F, Anh. 5 No. 2, II. Rondo (phrase chain) [Figura](PhraseGroupsAndPhraseChains.html#PhraseGroupsAndPhraseChains-5 "Figura 13.6.2")
+Sonatina in F, Anh. 5 No. 2, II. Rondo (phrase chain) [Figure](PhraseGroupsAndPhraseChains.html#PhraseGroupsAndPhraseChains-5 "Figure 13.6.2")
 
-Symphony No. 1, Op. 21, I [Figura](MotiveSection.html#MotiveSection-4 "Figura 11.1.1")
+Symphony No. 1, Op. 21, I [Figure](MotiveSection.html#MotiveSection-4 "Figure 11.1.1")
 
-Symphony No. 2, Op. 36, I. [Figura](ModulationsWithoutPivotChords.html#CommonToneModulation-3 "Figura 22.7.4")
+Symphony No. 2, Op. 36, I. [Figure](ModulationsWithoutPivotChords.html#CommonToneModulation-3 "Figure 22.7.4")
 
-Symphony No. 5, Op. 67, I [Figura](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-2-3 "Figura 21.5.1")
+Symphony No. 5, Op. 67, I [Figure](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-2-3 "Figure 21.5.1")
 
-Symphony No. 5, Op. 67, I. (opening) [Figura](CircleOfFifths.html#CircleOfFifths-16 "Figura 9.1.10")
+Symphony No. 5, Op. 67, I. (opening) [Figure](CircleOfFifths.html#CircleOfFifths-16 "Figure 9.1.10")
 
-Symphony No. 5, Op. 67, II [Figura](TheV7andGer6asPivotChords.html#TheV7andGer6asPivotChords-13 "Figura 23.2.4") [Figura](TheFullyDiminishedSeventhAsPivotChord.html#TheFullyDiminishedSeventhAsPivotChord-11 "Figura 23.3.4")
+Symphony No. 5, Op. 67, II [Figure](TheV7andGer6asPivotChords.html#TheV7andGer6asPivotChords-13 "Figure 23.2.4") [Figure](TheFullyDiminishedSeventhAsPivotChord.html#TheFullyDiminishedSeventhAsPivotChord-11 "Figure 23.3.4")
 
-Symphony No. 7, Op. 92, I [Figura](NeapolitanIntroduction.html#NeapolitanIntroduction-5 "Figura 20.1.1")
+Symphony No. 7, Op. 92, I [Figure](NeapolitanIntroduction.html#NeapolitanIntroduction-5 "Figure 20.1.1")
 
 binary
 
@@ -204,13 +204,13 @@ binary principle [Paragraph](BinaryPrinciple.html#BinaryPrinciple-2 "Paragraph")
 
 Bizet, Georges
 
-Carmen, Habanera (“L’amour est un oiseau rebelle”) [Figura](ThreeTwoClave.html#Habanera-and-Reggaeton-3 "Figura 14.6.16")
+Carmen, Habanera (“L’amour est un oiseau rebelle”) [Figure](ThreeTwoClave.html#Habanera-and-Reggaeton-3 "Figure 14.6.16")
 
-blues progressão [Paragraph](TwelveBarBlues.html#TwelveBarBlues-2 "Paragraph") [Paragraph](StandardChordProgressions.html#StandardChordProgressions-5-2 "Paragraph")
+blues progression [Paragraph](TwelveBarBlues.html#TwelveBarBlues-2 "Paragraph") [Paragraph](StandardChordProgressions.html#StandardChordProgressions-5-2 "Paragraph")
 
 Bo Diddley beat [Paragraph](ThreeTwoClave.html#ThreeTwoClave-2-7 "Paragraph")
 
-borrowed acordes
+borrowed chords
 
 definition of [Paragraph](ModeMixtureSection.html#ModeMixtureSection-2 "Paragraph")
 
@@ -220,67 +220,67 @@ Brahms, Johannes
 
 Fünf Lieder, Op. 49
 
-“Wiegenlied” [Seção](SectionalVersusContinuous.html "Seção 24.2: Sectional versus Continuous")
+“Wiegenlied” [Section](SectionalVersusContinuous.html "Section 24.2: Sectional versus Continuous")
 
-Symphony No. 3 in F major, Op. 90, III. Poco Allegretto [Figura](ModeMixtureSection.html#ModeMixtureSection-20 "Figura 19.1.9")
+Symphony No. 3 in F major, Op. 90, III. Poco Allegretto [Figure](ModeMixtureSection.html#ModeMixtureSection-20 "Figure 19.1.9")
 
-cadência
+cadence
 
-authentic [Item](cadências.html#AuthenticCadence "Item 1")
+authentic [Item](cadences.html#AuthenticCadence "Item 1")
 
-deceptive [Item](cadências.html#DeceptiveCadence "Item 3")
+deceptive [Item](cadences.html#DeceptiveCadence "Item 3")
 
-definition of [Paragraph](cadências.html#cadências-2-1 "Paragraph")
+definition of [Paragraph](cadences.html#cadences-2-1 "Paragraph")
 
-half [Item](cadências.html#cadências-2-1-6-4 "Item 4")
+half [Item](cadences.html#cadences-2-1-6-4 "Item 4")
 
-plagal [Item](cadências.html#PlagalCadence "Item 2")
+plagal [Item](cadences.html#PlagalCadence "Item 2")
 
-cadential six-four (cadential \\(\left.\text{}^{6}_{4}\right.\\)) [Paragraph](TheCadentialSixFourChord.html#TheCadentialSixFourChord-2 "Paragraph")
+cadential six-four (cadential $\text{}^{6}_{4}$) [Paragraph](TheCadentialSixFourChord.html#TheCadentialSixFourChord-2 "Paragraph")
 
-Calloway, Reggie, “Casanova” [Figura](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-8 "Figura 14.6.6")
+Calloway, Reggie, “Casanova” [Figure](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-8 "Figure 14.6.6")
 
 Chopin, Frédéric
 
-Nocturne in E-bemol major, Op. 9, No. 2 [Figura](ModeMixturePracticeExercises.html#ModeMixturePracticeExercises-4-1-2 "Figura 19.6.1")
+Nocturne in E-flat major, Op. 9, No. 2 [Figure](ModeMixturePracticeExercises.html#ModeMixturePracticeExercises-4-1-2 "Figure 19.6.1")
 
-Prelude Op. 28, No. 20, in C minor [Figura](AsymmetricalPeriod.html#AsymmetricalPeriod-3 "Figura 13.4.1")
+Prelude Op. 28, No. 20, in C minor [Figure](AsymmetricalPeriod.html#AsymmetricalPeriod-3 "Figure 13.4.1")
 
-Waltz in A-bemol major, Op. 34 No. 1 [Figura](HarmonicFunction.html#TonicPredominantDominantTonicProgression-9 "Figura 9.4.13")
+Waltz in A-flat major, Op. 34 No. 1 [Figure](HarmonicFunction.html#TonicPredominantDominantTonicProgression-9 "Figure 9.4.13")
 
-acorde [Paragraph](TriadsIntroduction.html#TriadsIntroduction-2 "Paragraph")
+chord [Paragraph](TriadsIntroduction.html#TriadsIntroduction-2 "Paragraph")
 
 chromatic mediants [Paragraph](ModulationsWithoutPivotChords.html#ChromaticMediants-2-1 "Paragraph")
 
 circle of fifths [Paragraph](MajorKeySignatures.html#MajorKeySignatures-2-10 "Paragraph")
 
-circle of fifths (harmonic progressão)
+circle of fifths (harmonic progression)
 
-diagram [Figura](CircleOfFifths.html#CircleOfFifths-6 "Figura 9.1.3")
+diagram [Figure](CircleOfFifths.html#CircleOfFifths-6 "Figure 9.1.3")
 
-example (Bach) [Figura](CircleOfFifths.html#CircleOfFifths-3 "Figura 9.1.1")
+example (Bach) [Figure](CircleOfFifths.html#CircleOfFifths-3 "Figure 9.1.1")
 
-example (Fly Me to the Moon) [Figura](CircleOfFifths.html#fly-me-to-the-moon "Figura 9.1.7")
+example (Fly Me to the Moon) [Figure](CircleOfFifths.html#fly-me-to-the-moon "Figure 9.1.7")
 
-example (Handel) [Figura](CircleOfFifths.html#handel-passacaglia "Figura 9.1.2")
+example (Handel) [Figure](CircleOfFifths.html#handel-passacaglia "Figure 9.1.2")
 
-example (I Will Survive) [Figura](CircleOfFifths.html#i-will-survive "Figura 9.1.8")
+example (I Will Survive) [Figure](CircleOfFifths.html#i-will-survive "Figure 9.1.8")
 
-example (Love You Like a Love Song) [Figura](CircleOfFifths.html#i-love-you-like-a-love-song "Figura 9.1.9")
+example (Love You Like a Love Song) [Figure](CircleOfFifths.html#i-love-you-like-a-love-song "Figure 9.1.9")
 
-example (Mozart) [Figura](CircleOfFifths.html#mozart-k545-st "Figura 9.1.5")
+example (Mozart) [Figure](CircleOfFifths.html#mozart-k545-st "Figure 9.1.5")
 
-example (Wagner) [Figura](CircleOfFifths.html#wagner-meistersinger "Figura 9.1.6")
+example (Wagner) [Figure](CircleOfFifths.html#wagner-meistersinger "Figure 9.1.6")
 
-circle of fifths (major armaduras de clave)
+circle of fifths (major key signatures)
 
-diagram [Figura](MajorKeySignatures.html#circle-of-fifths-major "Figura 2.3.4")
+diagram [Figure](MajorKeySignatures.html#circle-of-fifths-major "Figure 2.3.4")
 
-circle of fifths (minor armaduras de clave)
+circle of fifths (minor key signatures)
 
-diagram [Figura](MinorKeySignatures.html#MinorKeySignatures-12 "Figura 3.2.1")
+diagram [Figure](MinorKeySignatures.html#MinorKeySignatures-12 "Figure 3.2.1")
 
-clave [Paragraph](Notation.html#Notation-2 "Paragraph")
+clef [Paragraph](Notation.html#Notation-2 "Paragraph")
 
 closely related keys
 
@@ -288,7 +288,7 @@ definition of [Paragraph](KeyRelationships.html#KeyRelationships-3 "Paragraph")
 
 Coltrane, John
 
-“Mr. P.C.” [Figura](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-4-5 "Figura 21.5.5")
+“Mr. P.C.” [Figure](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-4-5 "Figure 21.5.5")
 
 Columbia, the Gem of the Ocean [Exercise](RomanNumeralPracticeExercises.html#RomanNumeralPracticeExercises-4 "Exercise 7.5.3")
 
@@ -316,37 +316,37 @@ contrasting verse-chorus form [Paragraph](VerseChorusForm.html#VerseChorusForm-9
 
 Copland, Aaron
 
-Appalachian Spring [Figura](Pandiatonicism.html#Pandiatonicism-6 "Figura 32.2.2") [Figura](Pandiatonicism.html#Pandiatonicism-8 "Figura 32.2.3") [Figura](polychords.html#polychords-9 "Figura 32.4.2")
+Appalachian Spring [Figure](Pandiatonicism.html#Pandiatonicism-6 "Figure 32.2.2") [Figure](Pandiatonicism.html#Pandiatonicism-8 "Figure 32.2.3") [Figure](polychords.html#polychords-9 "Figure 32.4.2")
 
-contraponto
+counterpoint
 
 definition of [Paragraph](SpeciesCounterpoint.html#SpeciesCounterpoint-3 "Paragraph")
 
 Couperin, Franéois
 
-5 Pièces de Clavecin, 4. Le Petit-Rien (Ordre XIV, 8) (phrase group) [Figura](PhraseGroupsAndPhraseChains.html#PhraseGroupsAndPhraseChains-3 "Figura 13.6.1")
+5 Pièces de Clavecin, 4. Le Petit-Rien (Ordre XIV, 8) (phrase group) [Figure](PhraseGroupsAndPhraseChains.html#PhraseGroupsAndPhraseChains-3 "Figure 13.6.1")
 
 Davis, Miles
 
-“Tune-Up” [Figura](ShorterProgressionsFromTheCircleOfFifths.html#II-V-I-4 "Figura 9.3.2")
+“Tune-Up” [Figure](ShorterProgressionsFromTheCircleOfFifths.html#II-V-I-4 "Figure 9.3.2")
 
 Debussy, Claude
 
-Danses, II. Danse profane [Figura](Impressionism.html#Impressionism-3-1-2-2-2 "Figura 32.1.2")
+Danses, II. Danse profane [Figure](Impressionism.html#Impressionism-3-1-2-2-2 "Figure 32.1.2")
 
-Prelude to the Afternoon of a Faun [Figura](Impressionism.html#Impressionism-3-3-2-2-2 "Figura 32.1.9") [Figura](Impressionism.html#Impressionism-3-3-2-3-2 "Figura 32.1.10")
+Prelude to the Afternoon of a Faun [Figure](Impressionism.html#Impressionism-3-3-2-2-2 "Figure 32.1.9") [Figure](Impressionism.html#Impressionism-3-3-2-3-2 "Figure 32.1.10")
 
-Préludes, Book II, No. 3, La Puerto del Vino [Figura](Impressionism.html#Impressionism-3-2-2-2-2 "Figura 32.1.6") [Figura](Impressionism.html#Impressionism-3-2-2-3-2 "Figura 32.1.7")
+Préludes, Book II, No. 3, La Puerto del Vino [Figure](Impressionism.html#Impressionism-3-2-2-2-2 "Figure 32.1.6") [Figure](Impressionism.html#Impressionism-3-2-2-3-2 "Figure 32.1.7")
 
-String Quartet in G minor, Op. 10, I. [Figura](Impressionism.html#Impressionism-3-1-2-1-2 "Figura 32.1.1")
+String Quartet in G minor, Op. 10, I. [Figure](Impressionism.html#Impressionism-3-1-2-1-2 "Figure 32.1.1")
 
-Suite bergamasque, III. Clair de lune [Figura](Impressionism.html#Impressionism-3-2-2-1-2 "Figura 32.1.5")
+Suite bergamasque, III. Clair de lune [Figure](Impressionism.html#Impressionism-3-2-2-1-2 "Figure 32.1.5")
 
-deceptive cadência
+deceptive cadence
 
-definition of [Item](cadências.html#DeceptiveCadence "Item 3")
+definition of [Item](cadences.html#DeceptiveCadence "Item 3")
 
-musical examples [Subsection](cadências.html#DeceptiveCadenceExamples "Subsection 7.4.3: Examples of Deceptive Cadences") [Subsection](cadências.html#HalfCadenceExamples "Subsection 7.4.4: Examples of Half Cadences")
+musical examples [Subsection](cadences.html#DeceptiveCadenceExamples "Subsection 7.4.3: Examples of Deceptive Cadences") [Subsection](cadences.html#HalfCadenceExamples "Subsection 7.4.4: Examples of Half Cadences")
 
 developmental function
 
@@ -356,9 +356,9 @@ diatonic
 
 definition of [Paragraph](DiatonicChordsInMajor.html#DiatonicChordsInMajor-2 "Paragraph")
 
-diatonic common acorde modulation [Paragraph](ModulationsWithDiatonicPivotChords.html#ModulationsWithDiatonicPivotChords-2-2 "Paragraph")
+diatonic common chord modulation [Paragraph](ModulationsWithDiatonicPivotChords.html#ModulationsWithDiatonicPivotChords-2-2 "Paragraph")
 
-diminished intervalos [Paragraph](AugmentedAndDiminishedIntervals.html#AugmentedAndDiminishedIntervals-2 "Paragraph")
+diminished intervals [Paragraph](AugmentedAndDiminishedIntervals.html#AugmentedAndDiminishedIntervals-2 "Paragraph")
 
 diminution [Paragraph](MelodicAlteration.html#AugmentationAndDiminution-5 "Paragraph")
 
@@ -368,7 +368,7 @@ distantly related keys [Paragraph](KeyRelationships.html#KeyRelationships-5 "Par
 
 dot [Paragraph](DotsAndTies.html#DotsAndTies-4 "Paragraph")
 
-double bemol [Item](Acidentes.html#Acidentes-2-3-4 "Item")
+double flat [Item](Accidentals.html#Accidentals-2-3-4 "Item")
 
 double neighbor [Paragraph](DoubleNeighbor.html#DoubleNeighbor-2 "Paragraph")
 
@@ -376,11 +376,11 @@ double period
 
 definition of [Paragraph](DoublePeriodForm.html#DoublePeriodForm-2-2 "Paragraph")
 
-double sustenido [Item](Acidentes.html#Acidentes-2-3-3 "Item")
+double sharp [Item](Accidentals.html#Accidentals-2-3-3 "Item")
 
 duplet [Paragraph](Tuplets.html#Tuplets-7 "Paragraph")
 
-durational symbols [Figura](DurationalSymbols.html#DurationalSymbols-3 "Figura 4.2.1")
+durational symbols [Figure](DurationalSymbols.html#DurationalSymbols-3 "Figure 4.2.1")
 
 Dédé, Edmond
 
@@ -390,9 +390,9 @@ elision [Paragraph](Elision.html#Elision-2 "Paragraph")
 
 Ellington, Duke
 
-“It Don’t Mean A Thing (If It Ain’t Got That Swing)” [Figura](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-2-5 "Figura 21.5.2")
+“It Don’t Mean A Thing (If It Ain’t Got That Swing)” [Figure](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-2-5 "Figure 21.5.2")
 
-“Take the ‘A’ Train” [Figura](ShorterProgressionsFromTheCircleOfFifths.html#II-V-I-3 "Figura 9.3.1")
+“Take the ‘A’ Train” [Figure](ShorterProgressionsFromTheCircleOfFifths.html#II-V-I-3 "Figure 9.3.1")
 
 enharmonic [Paragraph](EnharmonicNotes.html#EnharmonicNotes-4 "Paragraph")
 
@@ -408,17 +408,17 @@ definition of [Paragraph](FourStructuralFunctions.html#ExpositoryFunction-2 "Par
 
 figured bass
 
-chromatic alterations to [Figura](FiguredBassAdditionalInformation.html#FiguredBassWithChromaticAlterations "Figura 16.5.2")
+chromatic alterations to [Figure](FiguredBassAdditionalInformation.html#FiguredBassWithChromaticAlterations "Figure 16.5.2")
 
 definition of [Paragraph](FiguredBassHistoricalContext.html#FiguredBassHistoricalContext-2 "Paragraph")
 
-for seventh acordes [Figura](FiguredBassInversionSymbols.html#FiguredBassInversionSymbols-4 "Figura 16.2.2")
+for seventh chords [Figure](FiguredBassInversionSymbols.html#FiguredBassInversionSymbols-4 "Figure 16.2.2")
 
-for tríades [Figura](FiguredBassInversionSymbols.html#FiguredBassInversionSymbols-3 "Figura 16.2.1")
+for triads [Figure](FiguredBassInversionSymbols.html#FiguredBassInversionSymbols-3 "Figure 16.2.1")
 
 first inversion [Paragraph](InvertedTriads.html#InvertedTriads-2-2 "Paragraph")
 
-bemol [Item](Acidentes.html#Acidentes-2-3-2 "Item")
+flat [Item](Accidentals.html#Accidentals-2-3-2 "Item")
 
 foreign keys [Paragraph](KeyRelationships.html#KeyRelationships-5 "Paragraph")
 
@@ -460,25 +460,25 @@ definition of [Item](FugueAnalysis.html#FugueAnalysis-3-3 "Item")
 
 Giacchino, Michael
 
-Star Trek, “End Credits” [Figura](ExamplesOfTheNeapolitanChord.html#ExamplesOfTheNeapolitanChord-8 "Figura 20.2.3")
+Star Trek, “End Credits” [Figure](ExamplesOfTheNeapolitanChord.html#ExamplesOfTheNeapolitanChord-8 "Figure 20.2.3")
 
 Giordani, Giuseppe
 
-Caro mio ben [Figura](V7toIVoiceLeading.html#V7toIVoiceLeading-2-4 "Figura 27.3.1")
+Caro mio ben [Figure](V7toIVoiceLeading.html#V7toIVoiceLeading-2-4 "Figure 27.3.1")
 
 Glass, Philip
 
 Einstein on the Beach
 
-Act 1, Scene 1, “Train” [Figura](AdditiveMinimalism.html#AdditiveMinimalism-11 "Figura 35.1.3")
+Act 1, Scene 1, “Train” [Figure](AdditiveMinimalism.html#AdditiveMinimalism-11 "Figure 35.1.3")
 
-Metamorphosis Two [Figura](i-VII-VI-VII.html#i-VII-VI-VII-10 "Figura 9.8.5")
+Metamorphosis Two [Figure](i-VII-VI-VII.html#i-VII-VI-VII-10 "Figure 9.8.5")
 
-Music in Fifths [Figura](AdditiveMinimalism.html#AdditiveMinimalism-9 "Figura 35.1.2")
+Music in Fifths [Figure](AdditiveMinimalism.html#AdditiveMinimalism-9 "Figure 35.1.2")
 
-Two Pages [Figura](AdditiveMinimalism.html#AdditiveMinimalism-6 "Figura 35.1.1")
+Two Pages [Figure](AdditiveMinimalism.html#AdditiveMinimalism-6 "Figure 35.1.1")
 
-grand pauta [Paragraph](OctaveRegisters.html#OctaveRegisters-13 "Paragraph")
+grand staff [Paragraph](OctaveRegisters.html#OctaveRegisters-13 "Paragraph")
 
 Gretchaninoff, Alexander
 
@@ -488,37 +488,37 @@ No. 13 “After the Ball” [Exercise](BinaryAndTernaryPracticeExercises.html#Bi
 
 guide tones [Paragraph](JazzChordVoicings.html#GuideTones-2 "Paragraph")
 
-half cadência
+half cadence
 
-definition of [Item](cadências.html#cadências-2-1-6-4 "Item 4")
+definition of [Item](cadences.html#cadences-2-1-6-4 "Item 4")
 
 Handel, George Frideric
 
 Gavotte, HWV 491 [Exercise](BinaryAndTernaryPracticeExercises.html#BinaryAndTernaryPracticeExercises-2-2 "Exercise 24.9.1")
 
-Recorder Sonata in A minor, HWV 362, I. Larghetto [Figura](FiguredBassHistoricalContext.html#FiguredBassHistoricalContext-5 "Figura 16.1.3")
+Recorder Sonata in A minor, HWV 362, I. Larghetto [Figure](FiguredBassHistoricalContext.html#FiguredBassHistoricalContext-5 "Figure 16.1.3")
 
-Rinaldo, “Lascia ch’io pianga” [Figura](Anticipation.html#Anticipation-3 "Figura 10.7.1")
+Rinaldo, “Lascia ch’io pianga” [Figure](Anticipation.html#Anticipation-3 "Figure 10.7.1")
 
-Suite in G minor, Passacaglia [Figura](CircleOfFifths.html#handel-passacaglia "Figura 9.1.2")
+Suite in G minor, Passacaglia [Figure](CircleOfFifths.html#handel-passacaglia "Figure 9.1.2")
 
-Suite No. 2 in D Major, HWV 349: II. All Hornpipe [Figura](Suspension.html#Suspension-10 "Figura 10.9.4")
+Suite No. 2 in D Major, HWV 349: II. All Hornpipe [Figure](Suspension.html#Suspension-10 "Figure 10.9.4")
 
-Xerxes, “Ombra mai fu” [Figura](BlockChordAccompaniments.html#QuarterNoteChords-3 "Figura 14.4.22")
+Xerxes, “Ombra mai fu” [Figure](BlockChordAccompaniments.html#QuarterNoteChords-3 "Figure 14.4.22")
 
 harmonic flowchart
 
-in major [Figura](HarmonicFunction.html#HarmonicFlowchartInMajor "Figura 9.4.2")
+in major [Figure](HarmonicFunction.html#HarmonicFlowchartInMajor "Figure 9.4.2")
 
-in minor [Figura](HarmonicFunction.html#HarmonicFlowchart-5 "Figura 9.4.3")
+in minor [Figure](HarmonicFunction.html#HarmonicFlowchart-5 "Figure 9.4.3")
 
 harmonic function
 
 definition of [Paragraph](HarmonicFunction.html#HarmonicFunction-2-1 "Paragraph")
 
-harmonic escala menor [Seção](MinorScales.html "Seção 3.1: Minor Scales")
+harmonic minor scale [Section](MinorScales.html "Section 3.1: Minor Scales")
 
-harmonic ritmo
+harmonic rhythm
 
 definition of [Paragraph](HarmonicRhythm.html#HarmonicRhythm-2 "Paragraph")
 
@@ -528,47 +528,47 @@ harmony [Paragraph](TriadsIntroduction.html#TriadsIntroduction-2 "Paragraph")
 
 Haydn
 
-Piano Sonata in D major, H. XVI:37, III [Figura](RondoCharacter.html#RondoCharacter-4-2-1 "Figura 25.4.2")
+Piano Sonata in D major, H. XVI:37, III [Figure](RondoCharacter.html#RondoCharacter-4-2-1 "Figure 25.4.2")
 
-String Quartet in E-bemol major, Op. 33, No. 2, IV [Figura](RondoCharacter.html#RondoCharacter-4-4-1 "Figura 25.4.4")
+String Quartet in E-flat major, Op. 33, No. 2, IV [Figure](RondoCharacter.html#RondoCharacter-4-4-1 "Figure 25.4.4")
 
-Symphony No. 104 in D major, Hob. I:104, IV [Figura](RondoCharacter.html#RondoCharacter-4-3-1 "Figura 25.4.3")
+Symphony No. 104 in D major, Hob. I:104, IV [Figure](RondoCharacter.html#RondoCharacter-4-3-1 "Figure 25.4.3")
 
 Haydn, Joseph
 
 Piano Sonata in C major, Hob. XVI:35, I [Subsection](FourStructuralFunctions.html#TransitionalFunction "Subsection 25.2.2: Transitional Function")
 
-Piano Sonata in C Major, Hob. XVI:35, III [Figura](EscapeTone.html#EscapeTone-5 "Figura 10.5.2")
+Piano Sonata in C Major, Hob. XVI:35, III [Figure](EscapeTone.html#EscapeTone-5 "Figure 10.5.2")
 
 Piano Sonata in F Major, Hob. XVI:9, III
 
-period form [Figura](PeriodForm.html#PeriodExamples-8 "Figura 13.3.3")
+period form [Figure](PeriodForm.html#PeriodExamples-8 "Figure 13.3.3")
 
-Symphony No. 94 in G major, Hob. I:94, II [Seção](SectionalVersusContinuous.html "Seção 24.2: Sectional versus Continuous")
+Symphony No. 94 in G major, Hob. I:94, II [Section](SectionalVersusContinuous.html "Section 24.2: Sectional versus Continuous")
 
 Holst, Gustav
 
-The Planets, “Uranus” [Figura](MelodicAlteration.html#AugmentationAndDiminution-6 "Figura 11.2.6")
+The Planets, “Uranus” [Figure](MelodicAlteration.html#AugmentationAndDiminution-6 "Figure 11.2.6")
 
-imperfect authentic cadência
+imperfect authentic cadence
 
 definition of [Paragraph](PerfectAuthenticCadence.html#PerfectAuthenticCadence-6 "Paragraph")
 
 Impressionism [Paragraph](Impressionism.html#Impressionism-2 "Paragraph")
 
-incomplete acordes [Definition](cadências.html#IncompleteChords "Definition 7.4.12")
+incomplete chords [Definition](cadences.html#IncompleteChords "Definition 7.4.12")
 
-intervalo class
+interval class
 
 definition of [Paragraph](IntervalVector.html#IntervalVector-3 "Paragraph")
 
-intervalo vector
+interval vector
 
 definition of [Paragraph](IntervalVector.html#IntervalVector-2 "Paragraph")
 
 intervallic change [Paragraph](MelodicAlteration.html#IntervallicChange-2 "Paragraph")
 
-intervalos
+intervals
 
 augmented [Paragraph](AugmentedAndDiminishedIntervals.html#AugmentedAndDiminishedIntervals-2 "Paragraph")
 
@@ -594,21 +594,21 @@ perfect [Paragraph](IntervalsIntroduction.html#IntervalQuality-2 "Paragraph")
 
 inversion [Paragraph](MelodicAlteration.html#InversionSection-2 "Paragraph")
 
-inverted acorde [Paragraph](InvertedTriads.html#InvertedTriads-2-1 "Paragraph")
+inverted chord [Paragraph](InvertedTriads.html#InvertedTriads-2-1 "Paragraph")
 
-inverted tríade [Paragraph](InvertedTriads.html#InvertedTriads-2-1 "Paragraph")
+inverted triad [Paragraph](InvertedTriads.html#InvertedTriads-2-1 "Paragraph")
 
 key change [Paragraph](ModulationIntroduction.html#ModulationIntroduction-2 "Paragraph")
 
-armadura de clave [Paragraph](MajorKeySignatures.html#MajorKeySignatures-2-1 "Paragraph")
+key signature [Paragraph](MajorKeySignatures.html#MajorKeySignatures-2-1 "Paragraph")
 
 Kuhlau, Friedrich
 
-Sonatina in C Major, Op. 55, No. 1, I [Figura](DoubleNeighbor.html#DoubleNeighbor-4 "Figura 10.6.2")
+Sonatina in C Major, Op. 55, No. 1, I [Figure](DoubleNeighbor.html#DoubleNeighbor-4 "Figure 10.6.2")
 
 Lasso, Orlando di
 
-_Expectatio Justorum_ [Figura](FifthSpecies.html#FifthSpecies-3 "Figura 30.6.1")
+_Expectatio Justorum_ [Figure](FifthSpecies.html#FifthSpecies-3 "Figure 30.6.1")
 
 lead-sheet symbols [Paragraph](LeadSheetSymbols.html#LeadSheetSymbols-2 "Paragraph")
 
@@ -616,11 +616,11 @@ ledger lines [Paragraph](Notation.html#Notation-2 "Paragraph")
 
 Ligeti, György
 
-Trio for Violin, Horn, and Piano, II [Figura](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-21 "Figura 14.6.12")
+Trio for Violin, Horn, and Piano, II [Figure](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-21 "Figure 14.6.12")
 
 Loesser, Frank
 
-Hans Christian Andersen, “Inchworm” [Figura](ModeMixtureSection.html#ModeMixtureSection-22 "Figura 19.1.10")
+Hans Christian Andersen, “Inchworm” [Figure](ModeMixtureSection.html#ModeMixtureSection-22 "Figure 19.1.10")
 
 M.M. (Maelzel’s Metronome) [Paragraph](meter.html#meter-4 "Paragraph")
 
@@ -628,11 +628,11 @@ Maelzel’s Metronome [Paragraph](meter.html#meter-4 "Paragraph")
 
 Mancini, Henry
 
-“The Pink Panther Theme” [Figura](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-4-7 "Figura 21.5.6")
+“The Pink Panther Theme” [Figure](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-4-7 "Figure 21.5.6")
 
 melodic bass six-four [Item](OtherOccurrencesofSixFourChords.html#OtherOccurrencesofSixFourChords-3-4 "Item 4")
 
-melodic escala menor [Seção](MinorScales.html "Seção 3.1: Minor Scales")
+melodic minor scale [Section](MinorScales.html "Section 3.1: Minor Scales")
 
 meter [Paragraph](meter.html#meter-2 "Paragraph")
 
@@ -650,7 +650,7 @@ Metheny, Pat
 
 Minuano (Six Eight) [Exercise](BasicsOfRhythmPracticeExercises.html#BasicsOfRhythmPracticeExercises-2 "Exercise 4.7.1")
 
-middle \\(\text{C}\\) [Paragraph](OctaveRegisters.html#OctaveRegisters-6 "Paragraph")
+middle $\text{C}$ [Paragraph](OctaveRegisters.html#OctaveRegisters-6 "Paragraph")
 
 minor
 
@@ -668,53 +668,53 @@ definition of [Paragraph](ModeMixtureSection.html#ModeMixtureSection-2 "Paragrap
 
 modes
 
-Aeolian [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Aeolian [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Dorian [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Dorian [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Ionian [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Ionian [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Locrian [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Locrian [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Locrian ♯2 [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Locrian ♯2 [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Lydian [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Lydian [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Lydian-Augmented [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Lydian-Augmented [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Lydian-Dominante [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Lydian-Dominant [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Mixolydian [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Mixolydian [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Mixolydian-♭\\(\hat{6} \\) [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Mixolydian-♭$\hat{6} $ [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Phrygian [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Phrygian [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Phrygian-Dorian [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Phrygian-Dorian [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
 modulation
 
-borrowed common acorde [Paragraph](ModulationsWithChromaticPivotChords.html#ModulationsWithChromaticPivotChords-4-2 "Paragraph")
+borrowed common chord [Paragraph](ModulationsWithChromaticPivotChords.html#ModulationsWithChromaticPivotChords-4-2 "Paragraph")
 
 common-tone [Paragraph](ModulationsWithoutPivotChords.html#CommonToneModulation-2-1 "Paragraph")
 
 definition of [Paragraph](ModulationIntroduction.html#ModulationIntroduction-2 "Paragraph")
 
-diatonic common acorde [Paragraph](ModulationsWithDiatonicPivotChords.html#ModulationsWithDiatonicPivotChords-2-2 "Paragraph")
+diatonic common chord [Paragraph](ModulationsWithDiatonicPivotChords.html#ModulationsWithDiatonicPivotChords-2-2 "Paragraph")
 
 direct [Paragraph](ModulationsWithoutPivotChords.html#DirectModulation-2-1 "Paragraph")
 
-enharmonic pivot acorde [Paragraph](EnharmonicModulationIntroduction.html#EnharmonicModulationIntroduction-2 "Paragraph")
+enharmonic pivot chord [Paragraph](EnharmonicModulationIntroduction.html#EnharmonicModulationIntroduction-2 "Paragraph")
 
-Neapolitan common acorde [Paragraph](ModulationsWithChromaticPivotChords.html#ModulationsWithChromaticPivotChords-5-2 "Paragraph")
+Neapolitan common chord [Paragraph](ModulationsWithChromaticPivotChords.html#ModulationsWithChromaticPivotChords-5-2 "Paragraph")
 
-secondary common acorde [Paragraph](ModulationsWithChromaticPivotChords.html#ModulationsWithChromaticPivotChords-3-2 "Paragraph")
+secondary common chord [Paragraph](ModulationsWithChromaticPivotChords.html#ModulationsWithChromaticPivotChords-3-2 "Paragraph")
 
 sequential [Paragraph](ModulationsWithoutPivotChords.html#SequentialModulation-2-1 "Paragraph")
 
 Monk, Thelonious
 
-“Blue Monk” [Figura](PassingTones.html#PassingTones-8 "Figura 10.2.3")
+“Blue Monk” [Figure](PassingTones.html#PassingTones-8 "Figure 10.2.3")
 
 motion, types of
 
@@ -732,83 +732,83 @@ definition of [Paragraph](MotiveSection.html#MotiveSection-2 "Paragraph")
 
 Mozart, W.A.
 
-Andante in E-bemol major, K. 15mm [Seção](TernaryForm.html "Seção 24.7: Ternary Form")
+Andante in E-flat major, K. 15mm [Section](TernaryForm.html "Section 24.7: Ternary Form")
 
-Ave verum corpus, K. 618 [Figura](cadências.html#DeceptiveCadenceExamples-9 "Figura 7.4.9")
+Ave verum corpus, K. 618 [Figure](cadences.html#DeceptiveCadenceExamples-9 "Figure 7.4.9")
 
-Don Giovanni, K. 527, “Mi tradi quell’alma ingrata” [Figura](ModulationsWithoutPivotChords.html#SequentialModulation-7 "Figura 22.7.13")
+Don Giovanni, K. 527, “Mi tradi quell’alma ingrata” [Figure](ModulationsWithoutPivotChords.html#SequentialModulation-7 "Figure 22.7.13")
 
-Eine kleine Nachtmusik, K. 525, I. [Figura](cadências.html#HalfCadenceExamples-3 "Figura 7.4.10")
+Eine kleine Nachtmusik, K. 525, I. [Figure](cadences.html#HalfCadenceExamples-3 "Figure 7.4.10")
 
-Eine kleine Nachtmusik, K. 525, I. (elision) [Figura](Elision.html#Elision-3 "Figura 13.7.1")
+Eine kleine Nachtmusik, K. 525, I. (elision) [Figure](Elision.html#Elision-3 "Figure 13.7.1")
 
 Eine kleine Nachtmusik, K. 525, II. [Paragraph](Eine-kleine-ii.html#Eine-kleine-ii-2 "Paragraph")
 
-Marriage of Figaro, “Voi che sapete” [Figura](cadências.html#DeceptiveCadenceExamples-3 "Figura 7.4.6")
+Marriage of Figaro, “Voi che sapete” [Figure](cadences.html#DeceptiveCadenceExamples-3 "Figure 7.4.6")
 
-Oboe Concerto in C major, K. 314, III. [Figura](ModulationsWithoutPivotChords.html#SequentialModulation-5 "Figura 22.7.12")
+Oboe Concerto in C major, K. 314, III. [Figure](ModulationsWithoutPivotChords.html#SequentialModulation-5 "Figure 22.7.12")
 
-Piano Sonata in C Major, K. 545, II [Figura](PhraseSection.html#PhraseSection-13 "Figura 11.4.5")
+Piano Sonata in C Major, K. 545, II [Figure](PhraseSection.html#PhraseSection-13 "Figure 11.4.5")
 
-Piano Sonata in D major, K. 284, III. [Seção](RoundedBinary.html "Seção 24.4: Rounded Binary")
+Piano Sonata in D major, K. 284, III. [Section](RoundedBinary.html "Section 24.4: Rounded Binary")
 
-Piano Sonata K. 279, III [Figura](AfterbeatsOffbeats.html#Afterbeats-5 "Figura 14.5.2")
+Piano Sonata K. 279, III [Figure](AfterbeatsOffbeats.html#Afterbeats-5 "Figure 14.5.2")
 
-Piano Sonata K. 283, I. [Figura](HarmonicFunction.html#TonicDominantTonicProgression-3 "Figura 9.4.4")
+Piano Sonata K. 283, I. [Figure](HarmonicFunction.html#TonicDominantTonicProgression-3 "Figure 9.4.4")
 
-Piano Sonata K. 310, I [Figura](BlockChordAccompaniments.html#EighthNoteChords-3 "Figura 14.4.16")
+Piano Sonata K. 310, I [Figure](BlockChordAccompaniments.html#EighthNoteChords-3 "Figure 14.4.16")
 
-Piano Sonata K. 331, I [Exercise](BinaryAndTernaryPracticeExercises.html#BinaryAndTernaryPracticeExercises-2-3 "Exercise 24.9.2") [Figura](VoiceLeadingSeventhChordsIntro.html#VoiceLeadingSeventhChordsIntro-7 "Figura 27.1.4")
+Piano Sonata K. 331, I [Exercise](BinaryAndTernaryPracticeExercises.html#BinaryAndTernaryPracticeExercises-2-3 "Exercise 24.9.2") [Figure](VoiceLeadingSeventhChordsIntro.html#VoiceLeadingSeventhChordsIntro-7 "Figure 27.1.4")
 
-antecendent and consequent in [Figura](PeriodForm.html#AntecedentsAndConsequents-3 "Figura 13.3.6")
+antecendent and consequent in [Figure](PeriodForm.html#AntecedentsAndConsequents-3 "Figure 13.3.6")
 
-period form [Figura](PeriodForm.html#PeriodExamples-3 "Figura 13.3.1") [Figura](TheCadentialSixFourChord.html#TheCadentialSixFourChord-3 "Figura 16.3.1")
+period form [Figure](PeriodForm.html#PeriodExamples-3 "Figure 13.3.1") [Figure](TheCadentialSixFourChord.html#TheCadentialSixFourChord-3 "Figure 16.3.1")
 
-sentence structure in [Figura](SentenceStructure.html#SentenceStructure-4 "Figura 13.2.1")
+sentence structure in [Figure](SentenceStructure.html#SentenceStructure-4 "Figure 13.2.1")
 
-Piano Sonata K. 333, I [Figura](DoubleNeighbor.html#DoubleNeighbor-6 "Figura 10.6.3") [Exercise](PhrasesInCombinationPracticeExercises.html#PhrasesInCombinationPracticeExercises-3-3 "Exercise 13.9.2: Mozart, Piano Sonata K. 333, I")
+Piano Sonata K. 333, I [Figure](DoubleNeighbor.html#DoubleNeighbor-6 "Figure 10.6.3") [Exercise](PhrasesInCombinationPracticeExercises.html#PhrasesInCombinationPracticeExercises-3-3 "Exercise 13.9.2: Mozart, Piano Sonata K. 333, I")
 
-Piano Sonata K. 545, I [Figura](ArpeggiatedAccompaniments.html#AlbertiBass-3 "Figura 14.3.8")
+Piano Sonata K. 545, I [Figure](ArpeggiatedAccompaniments.html#AlbertiBass-3 "Figure 14.3.8")
 
 Piano Sonata K. 545, I., primary theme [Item](SeventhChordsExercises.html#SeventhChordsExercises-4-1-2-2 "Item 8.4.3.b")
 
-Piano Sonata K. 545, I., secondary theme [Figura](CircleOfFifths.html#mozart-k545-st "Figura 9.1.5")
+Piano Sonata K. 545, I., secondary theme [Figure](CircleOfFifths.html#mozart-k545-st "Figure 9.1.5")
 
-Piano Sonata K. 545, II [Figura](Retardation.html#Retardation-3 "Figura 10.10.1")
+Piano Sonata K. 545, II [Figure](Retardation.html#Retardation-3 "Figure 10.10.1")
 
 Piano Sonata, K. 284, I [Subsection](FourStructuralFunctions.html#TransitionalFunction "Subsection 25.2.2: Transitional Function")
 
 Piano Sonata, K. 333, I [Subsection](FourStructuralFunctions.html#ExpositoryFunction "Subsection 25.2.1: Expository Function")
 
-sentence structure in [Figura](SentenceStructure.html#SentenceStructure-8 "Figura 13.2.3")
+sentence structure in [Figure](SentenceStructure.html#SentenceStructure-8 "Figure 13.2.3")
 
-String Quartet K. 425, IV [Figura](RondoCharacter.html#RondoCharacter-4-5-1 "Figura 25.4.5")
+String Quartet K. 425, IV [Figure](RondoCharacter.html#RondoCharacter-4-5-1 "Figure 25.4.5")
 
-String Quartet K. 428, IV [Figura](Texture.html#Texture-6 "Figura 14.1.2")
+String Quartet K. 428, IV [Figure](Texture.html#Texture-6 "Figure 14.1.2")
 
-String Quartet K. 465, IV [Figura](RondoCharacter.html#RondoCharacter-4-7-1 "Figura 25.4.7")
+String Quartet K. 465, IV [Figure](RondoCharacter.html#RondoCharacter-4-7-1 "Figure 25.4.7")
 
-Symphony No. 39 K.543, IV [Figura](RondoCharacter.html#RondoCharacter-4-6-1 "Figura 25.4.6")
+Symphony No. 39 K.543, IV [Figure](RondoCharacter.html#RondoCharacter-4-6-1 "Figure 25.4.6")
 
 Symphony No. 40, K. 550, I.
 
-harmonic function in primary theme [Figura](HarmonicFunction.html#TonicPredominantDominantTonicProgression-5 "Figura 9.4.10")
+harmonic function in primary theme [Figure](HarmonicFunction.html#TonicPredominantDominantTonicProgression-5 "Figure 9.4.10")
 
-Symphony No. 40, K. 550, I. (opening melody) [Figura](CircleOfFifths.html#mozart-k550-melody "Figura 9.1.12")
+Symphony No. 40, K. 550, I. (opening melody) [Figure](CircleOfFifths.html#mozart-k550-melody "Figure 9.1.12")
 
-Symphony No. 40, K. 550, II [Figura](Appoggiatura.html#Appoggiatura-7 "Figura 10.4.3")
+Symphony No. 40, K. 550, II [Figure](Appoggiatura.html#Appoggiatura-7 "Figure 10.4.3")
 
-Symphony No. 40, K. 550, III [Figura](PhraseSection.html#PhraseSection-11 "Figura 11.4.4")
+Symphony No. 40, K. 550, III [Figure](PhraseSection.html#PhraseSection-11 "Figure 11.4.4")
 
 Symphony No. 41, K. 551, I.
 
-Terminative function in Closing Theme [Figura](FourStructuralFunctions.html#TerminativeFunction-3 "Figura 25.2.4")
+Terminative function in Closing Theme [Figure](FourStructuralFunctions.html#TerminativeFunction-3 "Figure 25.2.4")
 
 The Magic Flute, “Ein Mädchen oder Weibchen” [Exercise](PhrasesInCombinationPracticeExercises.html#PhrasesInCombinationPracticeExercises-3-2 "Exercise 13.9.1: Mozart, "Ein Mädchen oder Weibchen,"The Magic Flute")
 
-bequadro [Item](Acidentes.html#Acidentes-2-3-5 "Item")
+natural [Item](Accidentals.html#Accidentals-2-3-5 "Item")
 
-bequadro escala menor [Seção](MinorScales.html "Seção 3.1: Minor Scales")
+natural minor scale [Section](MinorScales.html "Section 3.1: Minor Scales")
 
 Neapolitan
 
@@ -818,9 +818,9 @@ neighbor group [Paragraph](DoubleNeighbor.html#DoubleNeighbor-2 "Paragraph")
 
 neighbor tone [Paragraph](NeighborTones.html#NeighborTones-2 "Paragraph")
 
-ninth acordes [Item](JazzChordBasics.html#JazzChordBasics-2-1 "Item 1")
+ninth chords [Item](JazzChordBasics.html#JazzChordBasics-2-1 "Item 1")
 
-non-acorde tones
+non-chord tones
 
 definition of [Paragraph](NonChordTonesIntroduction.html#NonChordTonesIntroduction-2 "Paragraph")
 
@@ -828,11 +828,11 @@ normal form
 
 definition of [Paragraph](NormalForm.html#NormalForm-2 "Paragraph")
 
-oitava [Paragraph](OctaveRegisters.html#OctaveRegisters-4 "Paragraph")
+octave [Paragraph](OctaveRegisters.html#OctaveRegisters-4 "Paragraph")
 
-oitava equivalence [Paragraph](SetTheorySection.html#IntegerNotationForPitches-5 "Paragraph")
+octave equivalence [Paragraph](SetTheorySection.html#IntegerNotationForPitches-5 "Paragraph")
 
-oitava registers [Paragraph](OctaveRegisters.html#OctaveRegisters-6 "Paragraph")
+octave registers [Paragraph](OctaveRegisters.html#OctaveRegisters-6 "Paragraph")
 
 offbeats [Paragraph](AfterbeatsOffbeats.html#Offbeats-2-1 "Paragraph")
 
@@ -858,7 +858,7 @@ pedal point [Paragraph](PedalPoint.html#PedalPoint-2 "Paragraph")
 
 pedal six-four [Item](OtherOccurrencesofSixFourChords.html#OtherOccurrencesofSixFourChords-3-3 "Item 3")
 
-Perfect Authentic Cadência [Paragraph](PerfectAuthenticCadence.html#PerfectAuthenticCadence-3 "Paragraph")
+Perfect Authentic Cadence [Paragraph](PerfectAuthenticCadence.html#PerfectAuthenticCadence-3 "Paragraph")
 
 period
 
@@ -876,15 +876,15 @@ phrase group
 
 definition of [Paragraph](PhraseGroupsAndPhraseChains.html#PhraseGroupsAndPhraseChains-2 "Paragraph")
 
-altura [Paragraph](Altura.html#Altura-2 "Paragraph")
+pitch [Paragraph](Pitch.html#Pitch-2 "Paragraph")
 
-altura class [Paragraph](SetTheorySection.html#IntegerNotationForPitches-5 "Paragraph")
+pitch class [Paragraph](SetTheorySection.html#IntegerNotationForPitches-5 "Paragraph")
 
-plagal cadência
+plagal cadence
 
-definition of [Item](cadências.html#PlagalCadence "Item 2")
+definition of [Item](cadences.html#PlagalCadence "Item 2")
 
-musical examples [Paragraph](cadências.html#PlagalCadenceExamples-2 "Paragraph")
+musical examples [Paragraph](cadences.html#PlagalCadenceExamples-2 "Paragraph")
 
 polychord
 
@@ -896,7 +896,7 @@ definition of [Paragraph](PrimeForm.html#PrimeForm-2-1 "Paragraph")
 
 Puccini, Giacomo
 
-Gianni Schicchi, “O mio babbino caro” [Figura](IncompleteNeighbor.html#IncompleteNeighbor-3 "Figura 10.11.1")
+Gianni Schicchi, “O mio babbino caro” [Figure](IncompleteNeighbor.html#IncompleteNeighbor-3 "Figure 10.11.1")
 
 pulse [Paragraph](meter.html#meter-3 "Paragraph")
 
@@ -904,7 +904,7 @@ Purcell, Henry
 
 Dido and Aeneas, Z. 636
 
-“When I am laid in earth” (Dido’s Lament) [Figura](DescendingChromaticBassLines.html#DescendingChromaticBassLines-3 "Figura 21.7.1")
+“When I am laid in earth” (Dido’s Lament) [Figure](DescendingChromaticBassLines.html#DescendingChromaticBassLines-3 "Figure 21.7.1")
 
 quadruplet [Paragraph](Tuplets.html#Tuplets-7 "Paragraph")
 
@@ -920,7 +920,7 @@ quintuplet [Paragraph](Tuplets.html#Tuplets-3 "Paragraph")
 
 Rachmaninoff, Sergei
 
-Prelude in C-sustenido minor, Op. 3 No. 2 [Figura](TernaryForm.html#TernaryForm-2-14 "Figura 24.7.3")
+Prelude in C-sharp minor, Op. 3 No. 2 [Figure](TernaryForm.html#TernaryForm-2-14 "Figure 24.7.3")
 
 Rahn, John
 
@@ -928,17 +928,17 @@ Basic Atonal Theory [Paragraph](SetTheorySection.html#SetTheorySection-2-1 "Para
 
 Ravel, Maurice
 
-Pavane pour une infante défunte [Figura](Impressionism.html#Impressionism-3-3-2-1-2 "Figura 32.1.8")
+Pavane pour une infante défunte [Figure](Impressionism.html#Impressionism-3-3-2-1-2 "Figure 32.1.8")
 
-Piano Trio, I. [Figura](Impressionism.html#Impressionism-3-1-2-3-2 "Figura 32.1.3") [Figura](Impressionism.html#Impressionism-3-1-2-4-2 "Figura 32.1.4")
+Piano Trio, I. [Figure](Impressionism.html#Impressionism-3-1-2-3-2 "Figure 32.1.3") [Figure](Impressionism.html#Impressionism-3-1-2-4-2 "Figure 32.1.4")
 
 Reich, Steve
 
-Clapping Music [Figura](PhaseShifting.html#PhaseShifting-3 "Figura 35.2.1")
+Clapping Music [Figure](PhaseShifting.html#PhaseShifting-3 "Figure 35.2.1")
 
-Piano Phase [Figura](PhaseShifting.html#PhaseShifting-5 "Figura 35.2.2")
+Piano Phase [Figure](PhaseShifting.html#PhaseShifting-5 "Figure 35.2.2")
 
-Three Movements, II. [Figura](PhaseShifting.html#PhaseShifting-11 "Figura 35.2.5")
+Three Movements, II. [Figure](PhaseShifting.html#PhaseShifting-11 "Figure 35.2.5")
 
 relative minor [Paragraph](MinorKeySignatures.html#MinorKeySignatures-7 "Paragraph")
 
@@ -958,87 +958,87 @@ root position [Paragraph](InvertedTriads.html#InvertedTriads-2-2 "Paragraph")
 
 Rossini, Gioachino
 
-William Tell Overture [Figura](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-4-3 "Figura 21.5.4")
+William Tell Overture [Figure](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-4-3 "Figure 21.5.4")
 
 Saint-Georges, Joseph Bologne, Chevalier de
 
-Violin Concerto No. 9 in G major, Op. 8, III. [Figura](RondoCharacter.html#RondoCharacter-4-1-1 "Figura 25.4.1")
+Violin Concerto No. 9 in G major, Op. 8, III. [Figure](RondoCharacter.html#RondoCharacter-4-1-1 "Figure 25.4.1")
 
-escala degree names [Paragraph](ScaleDegreeNames.html#ScaleDegreeNames-2 "Paragraph")
+scale degree names [Paragraph](ScaleDegreeNames.html#ScaleDegreeNames-2 "Paragraph")
 
-escalas
+scales
 
-Altered [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Altered [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-bebop dominante [Paragraph](JazzScales.html#JazzScales-4-2 "Paragraph")
+bebop dominant [Paragraph](JazzScales.html#JazzScales-4-2 "Paragraph")
 
-bebop escala maior [Paragraph](harmonizing-bebop-escala.html#harmonizing-bebop-escala-2 "Paragraph")
+bebop major scale [Paragraph](harmonizing-bebop-scale.html#harmonizing-bebop-scale-2 "Paragraph")
 
-Blues escala [Paragraph](JazzScales.html#JazzScales-3-2 "Paragraph")
+Blues scale [Paragraph](JazzScales.html#JazzScales-3-2 "Paragraph")
 
-diminished escala [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+diminished scale [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Diminished-Whole Tone [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Diminished-Whole Tone [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Hexatonic [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Hexatonic [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Octatonic (Half-Whole) [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Octatonic (Half-Whole) [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Octatonic (Whole-Half) [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Octatonic (Whole-Half) [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
-Whole Tone [Tabela](JazzScales.html#TableOfScales-3 "Tabela 31.9.4: Tabela of Scales")
+Whole Tone [Table](JazzScales.html#TableOfScales-3 "Table 31.9.4: Table of Scales")
 
 Schoenberg, Arnold
 
-Chamber Symphony No. 1, Op. 9 [Figura](QuintalHarmony.html#QuintalHarmony-4 "Figura 32.3.1")
+Chamber Symphony No. 1, Op. 9 [Figure](QuintalHarmony.html#QuintalHarmony-4 "Figure 32.3.1")
 
-Suite for Piano, Op. 25 [Figura](TwelveToneTechnique.html#TwelveToneTechnique-2-1 "Figura 34.1.1")
+Suite for Piano, Op. 25 [Figure](TwelveToneTechnique.html#TwelveToneTechnique-2-1 "Figure 34.1.1")
 
 Schubert
 
 20 Minuets, D. 41
 
-No. 18 in F major [Seção](RoundedBinary.html "Seção 24.4: Rounded Binary")
+No. 18 in F major [Section](RoundedBinary.html "Section 24.4: Rounded Binary")
 
-Piano Trio No. 1 in B-bemol major, D. 898, I. [Figura](ModulationsWithoutPivotChords.html#D898 "Figura 22.7.5")
+Piano Trio No. 1 in B-flat major, D. 898, I. [Figure](ModulationsWithoutPivotChords.html#D898 "Figure 22.7.5")
 
 Schwanegesang, D. 957
 
-“Abschied” [Seção](TonicizationVersusModulation.html "Seção 22.2: Tonicization versus Modulation") [Figura](ModulationsWithChromaticPivotChords.html#ModulationsWithChromaticPivotChords-3-3 "Figura 22.6.1")
+“Abschied” [Section](TonicizationVersusModulation.html "Section 22.2: Tonicization versus Modulation") [Figure](ModulationsWithChromaticPivotChords.html#ModulationsWithChromaticPivotChords-3-3 "Figure 22.6.1")
 
-“Der Atlas” [Figura](TheFullyDiminishedSeventhAsPivotChord.html#TheFullyDiminishedSeventhAsPivotChord-13 "Figura 23.3.5")
+“Der Atlas” [Figure](TheFullyDiminishedSeventhAsPivotChord.html#TheFullyDiminishedSeventhAsPivotChord-13 "Figure 23.3.5")
 
-“Frühlingssehnsucht” [Figura](ModulationsWithChromaticPivotChords.html#ModulationsWithChromaticPivotChords-5-3 "Figura 22.6.3")
+“Frühlingssehnsucht” [Figure](ModulationsWithChromaticPivotChords.html#ModulationsWithChromaticPivotChords-5-3 "Figure 22.6.3")
 
-“Kriegers Ahnung” [Figura](ModulationsWithoutPivotChords.html#DirectModulation-5 "Figura 22.7.2")
+“Kriegers Ahnung” [Figure](ModulationsWithoutPivotChords.html#DirectModulation-5 "Figure 22.7.2")
 
-“Liebesbotschaft” [Figura](ModulationsWithoutPivotChords.html#DirectModulation-3 "Figura 22.7.1")
+“Liebesbotschaft” [Figure](ModulationsWithoutPivotChords.html#DirectModulation-3 "Figure 22.7.1")
 
 Winterreise, D. 911
 
-“Der Wegweiser” [Figura](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-3-3 "Figura 21.5.3")
+“Der Wegweiser” [Figure](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-3-3 "Figure 21.5.3")
 
-“Die Nebensonnen” [Figura](ChoraleTexture.html#ChoraleTexture-5 "Figura 14.2.2")
+“Die Nebensonnen” [Figure](ChoraleTexture.html#ChoraleTexture-5 "Figure 14.2.2")
 
-“Frühlingstraum” [Figura](VoiceLeadingSeventhChordsIntro.html#VoiceLeadingSeventhChordsIntro-5 "Figura 27.1.3")
+“Frühlingstraum” [Figure](VoiceLeadingSeventhChordsIntro.html#VoiceLeadingSeventhChordsIntro-5 "Figure 27.1.3")
 
-“Gute Nacht” [Figura](BlockChordAccompaniments.html#EighthNoteChords-4 "Figura 14.4.17")
+“Gute Nacht” [Figure](BlockChordAccompaniments.html#EighthNoteChords-4 "Figure 14.4.17")
 
 Schumann, Clara
 
-Op. 13, No. 2, “Sie liebten sich beide” [Figura](PedalPoint.html#PedalPoint-5 "Figura 10.8.2")
+Op. 13, No. 2, “Sie liebten sich beide” [Figure](PedalPoint.html#PedalPoint-5 "Figure 10.8.2")
 
 Schumann, Robert
 
-Album for the Young, Op. 68, No. 16, “First Loss” [Figura](MelodicAnalysisPracticeExercises.html#MelodicAnalysisPracticeExercises-3-2-1-3 "Figura 11.6.2")
+Album for the Young, Op. 68, No. 16, “First Loss” [Figure](MelodicAnalysisPracticeExercises.html#MelodicAnalysisPracticeExercises-3-2-1-3 "Figure 11.6.2")
 
-Album for the Young, Op. 68, No. 17, “Little Morning Wanderer” [Figura](PeriodForm.html#RepeatedPhrase-3 "Figura 13.3.9") [Figura](TonicizationVersusModulation.html#TonicizationVersusModulation-19 "Figura 22.2.7")
+Album for the Young, Op. 68, No. 17, “Little Morning Wanderer” [Figure](PeriodForm.html#RepeatedPhrase-3 "Figure 13.3.9") [Figure](TonicizationVersusModulation.html#TonicizationVersusModulation-19 "Figure 22.2.7")
 
 Dichterliebe, Op. 48
 
-“Am leuchtenden Sommermorgen” [Figura](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-5-3 "Figura 21.5.9")
+“Am leuchtenden Sommermorgen” [Figure](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-5-3 "Figure 21.5.9")
 
-“Ich grolle nicht” [Figura](BlockChordAccompaniments.html#EighthNoteChords-5 "Figura 14.4.18")
+“Ich grolle nicht” [Figure](BlockChordAccompaniments.html#EighthNoteChords-5 "Figure 14.4.18")
 
 “Im wunderschönen Monat Mai” [Item](NonChordTonesPracticeExercises.html#NonChordTonesPracticeExercises-3-1-2-2 "Item 10.12.2.b")
 
@@ -1046,13 +1046,13 @@ Schönberg, Claude-Michel
 
 Les Miserables
 
-“One My Own” [Figura](TheV7andGer6asPivotChords.html#TheV7andGer6asPivotChords-15 "Figura 23.2.5")
+“One My Own” [Figure](TheV7andGer6asPivotChords.html#TheV7andGer6asPivotChords-15 "Figure 23.2.5")
 
 second inversion [Paragraph](InvertedTriads.html#InvertedTriads-2-2 "Paragraph")
 
-second line drumming [Figura](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-8 "Figura 14.6.6")
+second line drumming [Figure](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-8 "Figure 14.6.6")
 
-secondary diminished acorde [Paragraph](SecondaryDiminishedChordSection.html#SecondaryDiminishedChordSection-2 "Paragraph")
+secondary diminished chord [Paragraph](SecondaryDiminishedChordSection.html#SecondaryDiminishedChordSection-2 "Paragraph")
 
 sectional
 
@@ -1074,7 +1074,7 @@ definition of [Paragraph](SentenceStructure.html#SentenceStructure-2 "Paragraph"
 
 sentence structure
 
-example of [Figura](SentenceStructure.html#SentenceStructure-4 "Figura 13.2.1")
+example of [Figure](SentenceStructure.html#SentenceStructure-4 "Figure 13.2.1")
 
 sequence
 
@@ -1084,19 +1084,19 @@ sequential modulation [Paragraph](ModulationsWithoutPivotChords.html#SequentialM
 
 set theory [Paragraph](SetTheorySection.html#SetTheorySection-2-1 "Paragraph")
 
-seventh acorde
+seventh chord
 
 definition of [Paragraph](SeventhChordsIntroduction.html#SeventhChordsIntroduction-2 "Paragraph")
 
-example of 5 types [Figura](SeventhChordsIntroduction.html#SeventhChordsIntroduction-5 "Figura 8.1.1")
+example of 5 types [Figure](SeventhChordsIntroduction.html#SeventhChordsIntroduction-5 "Figure 8.1.1")
 
-sustenido [Item](Acidentes.html#Acidentes-2-3-1 "Item")
+sharp [Item](Accidentals.html#Accidentals-2-3-1 "Item")
 
 simple meter [Paragraph](meter.html#meter-6 "Paragraph")
 
 simple verse-chorus form [Paragraph](VerseChorusForm.html#VerseChorusForm-9 "Paragraph")
 
-slash acorde [Paragraph](InvertedTriads.html#SlashChords-2 "Paragraph")
+slash chord [Paragraph](InvertedTriads.html#SlashChords-2 "Paragraph")
 
 slur [Paragraph](DotsAndTies.html#DotsAndTies-3 "Paragraph")
 
@@ -1106,371 +1106,371 @@ sonatina form [Paragraph](SonataIntroduction.html#SonatinaForm-2 "Paragraph")
 
 songs (popular)
 
-CHiPs Theme [Figura](QuintalHarmony.html#QuintalHarmony-5 "Figura 32.3.2")
+CHiPs Theme [Figure](QuintalHarmony.html#QuintalHarmony-5 "Figure 32.3.2")
 
-Jeopardy! Theme [Figura](QuintalHarmony.html#QuintalHarmony-6 "Figura 32.3.3")
+Jeopardy! Theme [Figure](QuintalHarmony.html#QuintalHarmony-6 "Figure 32.3.3")
 
-“(Sittin’ On) The Dock of the Bay” (Otis Redding) [Figura](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-13 "Figura 17.6.5")
+“(Sittin’ On) The Dock of the Bay” (Otis Redding) [Figure](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-13 "Figure 17.6.5")
 
-“All About That Bass” (Meghan Trainor) [Figura](HarmonicFunction.html#TonicPredominantDominantTonicProgression-7 "Figura 9.4.12")
+“All About That Bass” (Meghan Trainor) [Figure](HarmonicFunction.html#TonicPredominantDominantTonicProgression-7 "Figure 9.4.12")
 
-“All I Do Is Win” (DJ Khaled) [Figura](i-VII-VI-VII.html#i-VII-VI-VII-9 "Figura 9.8.4")
+“All I Do Is Win” (DJ Khaled) [Figure](i-VII-VI-VII.html#i-VII-VI-VII-9 "Figure 9.8.4")
 
-“All My Ex’s Live in Texas” (George Strait) [Figura](HarmonicFunction.html#TonicDominantTonicProgression-7 "Figura 9.4.8")
+“All My Ex’s Live in Texas” (George Strait) [Figure](HarmonicFunction.html#TonicDominantTonicProgression-7 "Figure 9.4.8")
 
-“All of Me” (John Legend) [Item](HarmonicFunction.html#I-vi-IV-V-6-2-1 "Item") [Figura](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-16 "Figura 14.6.9")
+“All of Me” (John Legend) [Item](HarmonicFunction.html#I-vi-IV-V-6-2-1 "Item") [Figure](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-16 "Figure 14.6.9")
 
-“All the Things You Are” [Figura](ShorterProgressionsFromTheCircleOfFifths.html#vi-ii-V-I-3 "Figura 9.3.5")
+“All the Things You Are” [Figure](ShorterProgressionsFromTheCircleOfFifths.html#vi-ii-V-I-3 "Figure 9.3.5")
 
-“Another One Bites the Dust” (Queen) [Figura](DistinctiveBassLines.html#DistinctiveBassLines-2-5 "Figura 14.7.4")
+“Another One Bites the Dust” (Queen) [Figure](DistinctiveBassLines.html#DistinctiveBassLines-2-5 "Figure 14.7.4")
 
-“Are You Gonna Be My Girl” (Jet) [Figura](BlockChordAccompaniments.html#WalkingOnSunshineRhythm-7 "Figura 14.4.14")
+“Are You Gonna Be My Girl” (Jet) [Figure](BlockChordAccompaniments.html#WalkingOnSunshineRhythm-7 "Figure 14.4.14")
 
-“As Time Goes By” (from the motion picture Casablanca) [Figura](ShorterProgressionsFromTheCircleOfFifths.html#II-V-I-5 "Figura 9.3.3") [Figura](PassingTones.html#PassingTones-6 "Figura 10.2.2")
+“As Time Goes By” (from the motion picture Casablanca) [Figure](ShorterProgressionsFromTheCircleOfFifths.html#II-V-I-5 "Figure 9.3.3") [Figure](PassingTones.html#PassingTones-6 "Figure 10.2.2")
 
-“Baby Love” (The Supremes) [Figura](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-11 "Figura 17.6.4")
+“Baby Love” (The Supremes) [Figure](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-11 "Figure 17.6.4")
 
-“Back in Black” (AC/DC) [Figura](DistinctiveBassLines.html#DistinctiveGuitarRiffs-6 "Figura 14.7.12")
+“Back in Black” (AC/DC) [Figure](DistinctiveBassLines.html#DistinctiveGuitarRiffs-6 "Figure 14.7.12")
 
-“Back in the New York Groove” (Ace Frehley) [Figura](ThreeTwoClave.html#ThreeTwoClave-2-10 "Figura 14.6.3")
+“Back in the New York Groove” (Ace Frehley) [Figure](ThreeTwoClave.html#ThreeTwoClave-2-10 "Figure 14.6.3")
 
-“Barbara Ann” (Beach Boys) [Figura](BlockChordAccompaniments.html#WalkingOnSunshineRhythm-3 "Figura 14.4.10")
+“Barbara Ann” (Beach Boys) [Figure](BlockChordAccompaniments.html#WalkingOnSunshineRhythm-3 "Figure 14.4.10")
 
-“Barbie Girl” (Aqua) [Figura](ShorterProgressionsFromTheCircleOfFifths.html#vi-ii-V-I-5 "Figura 9.3.6")
+“Barbie Girl” (Aqua) [Figure](ShorterProgressionsFromTheCircleOfFifths.html#vi-ii-V-I-5 "Figure 9.3.6")
 
-“Beautiful Day” (U2) [Figura](ThreeTwoClave.html#four-groups-of-three-plus-two-groups-of-two-5 "Figura 14.6.23")
+“Beautiful Day” (U2) [Figure](ThreeTwoClave.html#four-groups-of-three-plus-two-groups-of-two-5 "Figure 14.6.23")
 
-“Beautiful” (Christina Aguilera) [Figura](ModeMixtureSection.html#ModeMixtureSection-10 "Figura 19.1.4")
+“Beautiful” (Christina Aguilera) [Figure](ModeMixtureSection.html#ModeMixtureSection-10 "Figure 19.1.4")
 
-“Best of You” (Foo Fighters) [Figura](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-25 "Figura 14.6.14")
+“Best of You” (Foo Fighters) [Figure](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-25 "Figure 14.6.14")
 
-“Beyond The Sea” [Figura](ShorterProgressionsFromTheCircleOfFifths.html#I-vi-ii-V-4 "Figura 9.3.8")
+“Beyond The Sea” [Figure](ShorterProgressionsFromTheCircleOfFifths.html#I-vi-ii-V-4 "Figure 9.3.8")
 
-“Blackbird” (The Beatles) [Figura](ModeMixtureSection.html#ModeMixtureSection-3 "Figura 19.1.1")
+“Blackbird” (The Beatles) [Figure](ModeMixtureSection.html#ModeMixtureSection-3 "Figure 19.1.1")
 
-“Blue Moon” [Figura](ShorterProgressionsFromTheCircleOfFifths.html#I-vi-ii-V-3 "Figura 9.3.7")
+“Blue Moon” [Figure](ShorterProgressionsFromTheCircleOfFifths.html#I-vi-ii-V-3 "Figure 9.3.7")
 
-“Born to Run” (Springsteen) [Figura](Appoggiatura.html#Appoggiatura-5 "Figura 10.4.2")
+“Born to Run” (Springsteen) [Figure](Appoggiatura.html#Appoggiatura-5 "Figure 10.4.2")
 
-“Call Me” (Blondie) [Figura](Anticipation.html#Anticipation-5 "Figura 10.7.2")
+“Call Me” (Blondie) [Figure](Anticipation.html#Anticipation-5 "Figure 10.7.2")
 
-“Can You Tell Me How to Get to Sesame Street?” [Figura](BlockChordAccompaniments.html#QuarterNoteChords-4 "Figura 14.4.23")
+“Can You Tell Me How to Get to Sesame Street?” [Figure](BlockChordAccompaniments.html#QuarterNoteChords-4 "Figure 14.4.23")
 
-“Clocks” (Coldplay) [Figura](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-24 "Figura 14.6.13")
+“Clocks” (Coldplay) [Figure](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-24 "Figure 14.6.13")
 
-“Cold As Ice” (Foreigner) [Figura](BlockChordAccompaniments.html#QuarterNoteChords-6 "Figura 14.4.25")
+“Cold As Ice” (Foreigner) [Figure](BlockChordAccompaniments.html#QuarterNoteChords-6 "Figure 14.4.25")
 
-“Cold” (Maroon 5) [Figura](ThreeTwoClave.html#Habanera-and-Reggaeton-15 "Figura 14.6.22")
+“Cold” (Maroon 5) [Figure](ThreeTwoClave.html#Habanera-and-Reggaeton-15 "Figure 14.6.22")
 
-“Colour My World” (Chicago) [Figura](ArpeggiatedAccompaniments.html#Arpeggios-8 "Figura 14.3.3")
+“Colour My World” (Chicago) [Figure](ArpeggiatedAccompaniments.html#Arpeggios-8 "Figure 14.3.3")
 
-“Could You Be Loved” (Bob Marley) [Exercise](RomanNumeralPracticeExercises.html#RomanNumeralPracticeExercises-4 "Exercise 7.5.3") [Figura](AfterbeatsOffbeats.html#Reggae-3 "Figura 14.5.4")
+“Could You Be Loved” (Bob Marley) [Exercise](RomanNumeralPracticeExercises.html#RomanNumeralPracticeExercises-4 "Exercise 7.5.3") [Figure](AfterbeatsOffbeats.html#Reggae-3 "Figure 14.5.4")
 
-“Creep” (Radiohead) [Figura](ModeMixtureSection.html#ModeMixtureSection-15 "Figura 19.1.7")
+“Creep” (Radiohead) [Figure](ModeMixtureSection.html#ModeMixtureSection-15 "Figure 19.1.7")
 
-“Criminal” (Fiona Apple) [Figura](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-4-9 "Figura 21.5.7")
+“Criminal” (Fiona Apple) [Figure](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-4-9 "Figure 21.5.7")
 
-“Day Tripper” (Beatles) [Figura](DistinctiveBassLines.html#DistinctiveBassLines-2-3 "Figura 14.7.2")
+“Day Tripper” (Beatles) [Figure](DistinctiveBassLines.html#DistinctiveBassLines-2-3 "Figure 14.7.2")
 
-“Dem Bow” (Shabba Ranks) [Figura](ThreeTwoClave.html#Habanera-and-Reggaeton-9 "Figura 14.6.17")
+“Dem Bow” (Shabba Ranks) [Figure](ThreeTwoClave.html#Habanera-and-Reggaeton-9 "Figure 14.6.17")
 
-“Desire” (U2) [Figura](SubtonicVIIinPopMusic.html#SubtonicVIIinPopMusic-10 "Figura 9.6.3") [Figura](ThreeTwoClave.html#ThreeTwoClave-2-12 "Figura 14.6.5")
+“Desire” (U2) [Figure](SubtonicVIIinPopMusic.html#SubtonicVIIinPopMusic-10 "Figure 9.6.3") [Figure](ThreeTwoClave.html#ThreeTwoClave-2-12 "Figure 14.6.5")
 
-“Despacito” (Luis Fonsi featuring Daddy Yankee) [Figura](ThreeTwoClave.html#Habanera-and-Reggaeton-11 "Figura 14.6.19")
+“Despacito” (Luis Fonsi featuring Daddy Yankee) [Figure](ThreeTwoClave.html#Habanera-and-Reggaeton-11 "Figure 14.6.19")
 
 “Disclosure” (Latch featuring Sam Smith) [Exercise](BasicsOfRhythmPracticeExercises.html#BasicsOfRhythmPracticeExercises-2 "Exercise 4.7.1")
 
-“Don’t Know Why” (Norah Jones) [Figura](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-4 "Figura 17.1.2")
+“Don’t Know Why” (Norah Jones) [Figure](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-4 "Figure 17.1.2")
 
-“Don’t Stop Believin’” (Journey) [Figura](subphrase.html#subphrase-11 "Figura 11.5.3")
+“Don’t Stop Believin’” (Journey) [Figure](subphrase.html#subphrase-11 "Figure 11.5.3")
 
-“Don’t Stop” (Fleetwood Mac) [Figura](subphrase.html#subphrase-6 "Figura 11.5.1")
+“Don’t Stop” (Fleetwood Mac) [Figure](subphrase.html#subphrase-6 "Figure 11.5.1")
 
-“Don’t You (Forget About Me)” (Simple Minds) [Figura](SubtonicVIIinPopMusic.html#SubtonicVIIinPopMusic-12 "Figura 9.6.4") [Figura](BlockChordAccompaniments.html#One-Two-And-7 "Figura 14.4.3")
+“Don’t You (Forget About Me)” (Simple Minds) [Figure](SubtonicVIIinPopMusic.html#SubtonicVIIinPopMusic-12 "Figure 9.6.4") [Figure](BlockChordAccompaniments.html#One-Two-And-7 "Figure 14.4.3")
 
-“Downtown” (Macklemore and Ryan Lewis) [Figura](DistinctiveBassLines.html#DistinctiveBassLines-2-9 "Figura 14.7.8")
+“Downtown” (Macklemore and Ryan Lewis) [Figure](DistinctiveBassLines.html#DistinctiveBassLines-2-9 "Figure 14.7.8")
 
-“Dream On” (Aerosmith) [Figura](DescendingChromaticBassLines.html#DescendingChromaticBassLines-8 "Figura 21.7.6")
+“Dream On” (Aerosmith) [Figure](DescendingChromaticBassLines.html#DescendingChromaticBassLines-8 "Figure 21.7.6")
 
 “Earth Angel” (The Penguins) [Item](HarmonicFunction.html#I-vi-IV-V-5-1-2 "Item")
 
-“Eye of the Tiger” (Survivor) [Figura](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-10 "Figura 14.6.7")
+“Eye of the Tiger” (Survivor) [Figure](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-10 "Figure 14.6.7")
 
-“Faith” (George Michael) [Figura](ThreeTwoClave.html#ThreeTwoClave-2-11 "Figura 14.6.4")
+“Faith” (George Michael) [Figure](ThreeTwoClave.html#ThreeTwoClave-2-11 "Figure 14.6.4")
 
-“Fancy” (Iggy Azalea featuring Charli XCX) [Figura](DistinctiveBassLines.html#DistinctiveBassLines-2-8 "Figura 14.7.7")
+“Fancy” (Iggy Azalea featuring Charli XCX) [Figure](DistinctiveBassLines.html#DistinctiveBassLines-2-8 "Figure 14.7.7")
 
-“Final Song” (MØ) [Figura](ThreeTwoClave.html#Habanera-and-Reggaeton-14 "Figura 14.6.21")
+“Final Song” (MØ) [Figure](ThreeTwoClave.html#Habanera-and-Reggaeton-14 "Figure 14.6.21")
 
-“Flashdance... What A Feeling” (Irene Cara) [Figura](ExceptionsCreatedBySequences.html#ExceptionsCreatedBySequences-3 "Figura 9.5.1")
+“Flashdance... What A Feeling” (Irene Cara) [Figure](ExceptionsCreatedBySequences.html#ExceptionsCreatedBySequences-3 "Figure 9.5.1")
 
-“Fly Me to the Moon” [Figura](CircleOfFifths.html#fly-me-to-the-moon "Figura 9.1.7")
+“Fly Me to the Moon” [Figure](CircleOfFifths.html#fly-me-to-the-moon "Figure 9.1.7")
 
-“Forget You” (CeeLo Green) [Figura](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-7 "Figura 17.1.5") [Figura](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-6 "Figura 17.6.2")
+“Forget You” (CeeLo Green) [Figure](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-7 "Figure 17.1.5") [Figure](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-6 "Figure 17.6.2")
 
-“Friend Like Me” (from Aladdin) [Figura](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-4-11 "Figura 21.5.8")
+“Friend Like Me” (from Aladdin) [Figure](ExamplesWithAugmentedSixthChords.html#ExamplesWithAugmentedSixthChords-4-11 "Figure 21.5.8")
 
-“Friends in Low Places” (Garth Brooks) [Figura](SecondaryDiminishedChordSection.html#SecondaryDiminishedChordSection-8 "Figura 18.1.5")
+“Friends in Low Places” (Garth Brooks) [Figure](SecondaryDiminishedChordSection.html#SecondaryDiminishedChordSection-8 "Figure 18.1.5")
 
-“Ghostbusters” (Ray Parker Jr.) [Figura](ThreeTwoClave.html#Eight-Groups-of-Three-Plus-Four-Groups-of-Two-5 "Figura 14.6.26")
+“Ghostbusters” (Ray Parker Jr.) [Figure](ThreeTwoClave.html#Eight-Groups-of-Three-Plus-Four-Groups-of-Two-5 "Figure 14.6.26")
 
-“Girl on Fire” (Alicia Keys) [Figura](LeadSheetSymbols.html#LeadSheetSymbols-7 "Figura 6.2.1")
+“Girl on Fire” (Alicia Keys) [Figure](LeadSheetSymbols.html#LeadSheetSymbols-7 "Figure 6.2.1")
 
-“Girls Just Want to Have Fun” (Cyndi Lauper) [Figura](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-12 "Figura 14.6.8")
+“Girls Just Want to Have Fun” (Cyndi Lauper) [Figure](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-12 "Figure 14.6.8")
 
-“Good Times” (Chic) [Figura](DistinctiveBassLines.html#DistinctiveBassLines-2-4 "Figura 14.7.3")
+“Good Times” (Chic) [Figure](DistinctiveBassLines.html#DistinctiveBassLines-2-4 "Figure 14.7.3")
 
-“Goodbye Yellow Brick Road” (Elton John [Figura](ModulationPracticeExercises.html#ModulationPracticeExercises-3-4-1-4 "Figura 22.8.2")
+“Goodbye Yellow Brick Road” (Elton John [Figure](ModulationPracticeExercises.html#ModulationPracticeExercises-3-4-1-4 "Figure 22.8.2")
 
-“Greatest Love of All” (Whitney Houston) [Figura](ShorterProgressionsFromTheCircleOfFifths.html#III-VI-II-V-3 "Figura 9.3.11")
+“Greatest Love of All” (Whitney Houston) [Figure](ShorterProgressionsFromTheCircleOfFifths.html#III-VI-II-V-3 "Figure 9.3.11")
 
-“Hard to Say I’m Sorry” (Chicago) [Figura](SimpleSusChords.html#SimpleSusChords-6 "Figura 6.5.1")
+“Hard to Say I’m Sorry” (Chicago) [Figure](SimpleSusChords.html#SimpleSusChords-6 "Figure 6.5.1")
 
-“Haven’t Met You Yet” (Michael Buble) [Figura](BlockChordAccompaniments.html#QuarterNoteChords-8 "Figura 14.4.27")
+“Haven’t Met You Yet” (Michael Buble) [Figure](BlockChordAccompaniments.html#QuarterNoteChords-8 "Figure 14.4.27")
 
 “Heart and Soul” [Item](HarmonicFunction.html#I-vi-IV-V-5-1-1 "Item")
 
-“Heartbreaker” (Pat Benatar) [Figura](BlockChordAccompaniments.html#EighthNoteChords-9 "Figura 14.4.20")
+“Heartbreaker” (Pat Benatar) [Figure](BlockChordAccompaniments.html#EighthNoteChords-9 "Figure 14.4.20")
 
-“Hello” (Adele) [Figura](BestsellerProgression.html#BestsellerProgression-9 "Figura 9.7.4")
+“Hello” (Adele) [Figure](BestsellerProgression.html#BestsellerProgression-9 "Figure 9.7.4")
 
-“Hey Jude” (Beatles) [Figura](HarmonicFunction.html#TonicDominantTonicProgression-6 "Figura 9.4.7") [Figura](SubtonicVIIinPopMusic.html#SubtonicVIIinPopMusic-7 "Figura 9.6.2")
+“Hey Jude” (Beatles) [Figure](HarmonicFunction.html#TonicDominantTonicProgression-6 "Figure 9.4.7") [Figure](SubtonicVIIinPopMusic.html#SubtonicVIIinPopMusic-7 "Figure 9.6.2")
 
-“Hold My Hand” (Jess Glynne) [Figura](ThreeTwoClave.html#four-groups-of-three-plus-two-groups-of-two-7 "Figura 14.6.25")
+“Hold My Hand” (Jess Glynne) [Figure](ThreeTwoClave.html#four-groups-of-three-plus-two-groups-of-two-7 "Figure 14.6.25")
 
-“Hotel California” (The Eagles) [Figura](ExceptionsCreatedBySequences.html#ExceptionsCreatedBySequences-7 "Figura 9.5.3")
+“Hotel California” (The Eagles) [Figure](ExceptionsCreatedBySequences.html#ExceptionsCreatedBySequences-7 "Figure 9.5.3")
 
-“I Got Ritmo” (Gershwin) [Tabela](AABAForm.html#AABAForm-3 "Tabela 12.2.1: George Gershwin, "I Got Ritmo" \(1930\)")
+“I Got Rhythm” (Gershwin) [Table](AABAForm.html#AABAForm-3 "Table 12.2.1: George Gershwin, "I Got Rhythm" \(1930\)")
 
-“I Want Candy” (The Strangeloves) [Figura](ThreeTwoClave.html#ThreeTwoClave-2-9 "Figura 14.6.2")
+“I Want Candy” (The Strangeloves) [Figure](ThreeTwoClave.html#ThreeTwoClave-2-9 "Figure 14.6.2")
 
-“I Want to Hold Your Hand” (Beatles) [Figura](cadências.html#AuthenticCadenceExamples-6 "Figura 7.4.2")
+“I Want to Hold Your Hand” (Beatles) [Figure](cadences.html#AuthenticCadenceExamples-6 "Figure 7.4.2")
 
-“I Want You to Want Me” (Cheap Trick) [Figura](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-5 "Figura 17.1.3") [Figura](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-8 "Figura 17.6.3") [Figura](SecondaryDiminishedChordSection.html#SecondaryDiminishedChordSection-6 "Figura 18.1.3")
+“I Want You to Want Me” (Cheap Trick) [Figure](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-5 "Figure 17.1.3") [Figure](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-8 "Figure 17.6.3") [Figure](SecondaryDiminishedChordSection.html#SecondaryDiminishedChordSection-6 "Figure 18.1.3")
 
 “I Will Always Love You” (Whitney Houston) [Item](HarmonicFunction.html#I-vi-IV-V-5-1-3 "Item")
 
-“I Will Survive” [Figura](CircleOfFifths.html#i-will-survive "Figura 9.1.8")
+“I Will Survive” [Figure](CircleOfFifths.html#i-will-survive "Figure 9.1.8")
 
-“If I Ain’t Got You” (Alicia Keys) [Figura](ArpeggiatedAccompaniments.html#Arpeggios-5 "Figura 14.3.2")
+“If I Ain’t Got You” (Alicia Keys) [Figure](ArpeggiatedAccompaniments.html#Arpeggios-5 "Figure 14.3.2")
 
-“Imagine” (John Lennon) [Figura](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-14 "Figura 17.6.6")
+“Imagine” (John Lennon) [Figure](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-14 "Figure 17.6.6")
 
-“Immigrant Song” (Led Zeppelin) [Figura](DistinctiveBassLines.html#DistinctiveGuitarRiffs-4 "Figura 14.7.10")
+“Immigrant Song” (Led Zeppelin) [Figure](DistinctiveBassLines.html#DistinctiveGuitarRiffs-4 "Figure 14.7.10")
 
-“Interstate Love Song” (Stone Temple Pilots) [Figura](DescendingChromaticBassLines.html#DescendingChromaticBassLines-9 "Figura 21.7.7")
+“Interstate Love Song” (Stone Temple Pilots) [Figure](DescendingChromaticBassLines.html#DescendingChromaticBassLines-9 "Figure 21.7.7")
 
-“Irreplaceable” (Beyoncé) [Figura](PhraseSection.html#PhraseSection-9 "Figura 11.4.3")
+“Irreplaceable” (Beyoncé) [Figure](PhraseSection.html#PhraseSection-9 "Figure 11.4.3")
 
-“It’s the Hard Knock Life” (from Annie) [Figura](BlockChordAccompaniments.html#EighthNoteChords-7 "Figura 14.4.19")
+“It’s the Hard Knock Life” (from Annie) [Figure](BlockChordAccompaniments.html#EighthNoteChords-7 "Figure 14.4.19")
 
-“I’ll Be There For You” (The Rembrandts) [Figura](HarmonicFunction.html#TonicPredominantDominantTonicProgression-10 "Figura 9.4.14")
+“I’ll Be There For You” (The Rembrandts) [Figure](HarmonicFunction.html#TonicPredominantDominantTonicProgression-10 "Figure 9.4.14")
 
-“I’m Every Woman” (Chaka Khan) [Figura](PhraseSection.html#PhraseSection-7 "Figura 11.4.2")
+“I’m Every Woman” (Chaka Khan) [Figure](PhraseSection.html#PhraseSection-7 "Figure 11.4.2")
 
-“I’m Not In Love” (10cc) [Figura](MelodicAlteration.html#IntervallicChange-5 "Figura 11.2.4")
+“I’m Not In Love” (10cc) [Figure](MelodicAlteration.html#IntervallicChange-5 "Figure 11.2.4")
 
-“I’m Yours” (Jason Mraz) [Figura](AfterbeatsOffbeats.html#Reggae-9 "Figura 14.5.8")
+“I’m Yours” (Jason Mraz) [Figure](AfterbeatsOffbeats.html#Reggae-9 "Figure 14.5.8")
 
-“Jar of Hearts” (Christina Perri) [Figura](DescendingChromaticBassLines.html#DescendingChromaticBassLines-10 "Figura 21.7.8")
+“Jar of Hearts” (Christina Perri) [Figure](DescendingChromaticBassLines.html#DescendingChromaticBassLines-10 "Figure 21.7.8")
 
-“Johnny B. Goode” (Chuck Berry) [Tabela](TwelveBarBlues.html#TwelveBarBlues-3 "Tabela 12.4.1: Chuck Berry, "Johnny B. Goode" \(1958\)")
+“Johnny B. Goode” (Chuck Berry) [Table](TwelveBarBlues.html#TwelveBarBlues-3 "Table 12.4.1: Chuck Berry, "Johnny B. Goode" \(1958\)")
 
-“Joy to the World” (Three Dog Night) [Figura](ModeMixtureSection.html#ModeMixtureSection-11 "Figura 19.1.5")
+“Joy to the World” (Three Dog Night) [Figure](ModeMixtureSection.html#ModeMixtureSection-11 "Figure 19.1.5")
 
-“Just Give Me a Reason” (Pink) [Figura](cadências.html#PlagalCadenceExamples-4 "Figura 7.4.4")
+“Just Give Me a Reason” (Pink) [Figure](cadences.html#PlagalCadenceExamples-4 "Figure 7.4.4")
 
-“Just the Way You Are” (Billy Joel) [Figura](SecondaryDiminishedChordSection.html#SecondaryDiminishedChordSection-7 "Figura 18.1.4")
+“Just the Way You Are” (Billy Joel) [Figure](SecondaryDiminishedChordSection.html#SecondaryDiminishedChordSection-7 "Figure 18.1.4")
 
-“Let’s Get It On” (Marvin Gaye) [Figura](BlockChordAccompaniments.html#One-Two-And-3 "Figura 14.4.1")
+“Let’s Get It On” (Marvin Gaye) [Figure](BlockChordAccompaniments.html#One-Two-And-3 "Figure 14.4.1")
 
 “Let’s Stay Together (Al Green)” [Exercise](BasicsOfRhythmPracticeExercises.html#BasicsOfRhythmPracticeExercises-2 "Exercise 4.7.1")
 
-“Lithium” (Nirvana) [Figura](ModeMixtureSection.html#ModeMixtureSection-17 "Figura 19.1.8")
+“Lithium” (Nirvana) [Figure](ModeMixtureSection.html#ModeMixtureSection-17 "Figure 19.1.8")
 
-“Little Brown Jug” (Glenn Miller) [Figura](DistinctiveBassLines.html#DistinctiveBassLines-2-2 "Figura 14.7.1")
+“Little Brown Jug” (Glenn Miller) [Figure](DistinctiveBassLines.html#DistinctiveBassLines-2-2 "Figure 14.7.1")
 
-“Livin’ on a Prayer” (Bon Jovi) [Figura](ModulationIntroduction.html#ModulationIntroduction-6 "Figura 22.1.3")
+“Livin’ on a Prayer” (Bon Jovi) [Figure](ModulationIntroduction.html#ModulationIntroduction-6 "Figure 22.1.3")
 
-“London Bridge is Falling Down” (Count Basie) [Figura](harmonizing-bebop-escala.html#harmonizing-bebop-escala-8 "Figura 31.11.3")
+“London Bridge is Falling Down” (Count Basie) [Figure](harmonizing-bebop-scale.html#harmonizing-bebop-scale-8 "Figure 31.11.3")
 
-“Love on the Brain” (Rihanna) [Figura](ArpeggiatedAccompaniments.html#Arpeggios-9 "Figura 14.3.4")
+“Love on the Brain” (Rihanna) [Figure](ArpeggiatedAccompaniments.html#Arpeggios-9 "Figure 14.3.4")
 
-“Love on Top” (Beyoncé) [Figura](ModulationIntroduction.html#ModulationIntroduction-4 "Figura 22.1.1")
+“Love on Top” (Beyoncé) [Figure](ModulationIntroduction.html#ModulationIntroduction-4 "Figure 22.1.1")
 
-“Love Song” (Sara Bareilles) [Figura](SimpleSusChords.html#SimpleSusChords-8 "Figura 6.5.2") [Figura](BlockChordAccompaniments.html#QuarterNoteChords-9 "Figura 14.4.28")
+“Love Song” (Sara Bareilles) [Figure](SimpleSusChords.html#SimpleSusChords-8 "Figure 6.5.2") [Figure](BlockChordAccompaniments.html#QuarterNoteChords-9 "Figure 14.4.28")
 
-“Love You Like A Love Song” [Figura](CircleOfFifths.html#i-love-you-like-a-love-song "Figura 9.1.9")
+“Love You Like A Love Song” [Figure](CircleOfFifths.html#i-love-you-like-a-love-song "Figure 9.1.9")
 
-“Love Yourself” (Justin Bieber) [Figura](cadências.html#HalfCadenceExamples-8 "Figura 7.4.13") [Figura](BlockChordAccompaniments.html#One-Two-And-16 "Figura 14.4.9")
+“Love Yourself” (Justin Bieber) [Figure](cadences.html#HalfCadenceExamples-8 "Figure 7.4.13") [Figure](BlockChordAccompaniments.html#One-Two-And-16 "Figure 14.4.9")
 
-“Maneater” (Hall and Oates) [Figura](BlockChordAccompaniments.html#WalkingOnSunshineRhythm-5 "Figura 14.4.12")
+“Maneater” (Hall and Oates) [Figure](BlockChordAccompaniments.html#WalkingOnSunshineRhythm-5 "Figure 14.4.12")
 
-“My Girl” (The Temptations) [Figura](PhraseSection.html#PhraseSection-6 "Figura 11.4.1")
+“My Girl” (The Temptations) [Figure](PhraseSection.html#PhraseSection-6 "Figure 11.4.1")
 
-“My Heart Will Go On” (from Titanic) [Figura](Appoggiatura.html#Appoggiatura-3 "Figura 10.4.1") [Figura](ModulationIntroduction.html#ModulationIntroduction-5 "Figura 22.1.2") [Figura](ModulationsWithoutPivotChords.html#DirectModulation-7 "Figura 22.7.3")
+“My Heart Will Go On” (from Titanic) [Figure](Appoggiatura.html#Appoggiatura-3 "Figure 10.4.1") [Figure](ModulationIntroduction.html#ModulationIntroduction-5 "Figure 22.1.2") [Figure](ModulationsWithoutPivotChords.html#DirectModulation-7 "Figure 22.7.3")
 
-“Never Gonna Give You Up” (Rick Astley) [Figura](ShorterProgressionsFromTheCircleOfFifths.html#III-VI-II-V-7 "Figura 9.3.13")
+“Never Gonna Give You Up” (Rick Astley) [Figure](ShorterProgressionsFromTheCircleOfFifths.html#III-VI-II-V-7 "Figure 9.3.13")
 
-“Never” (Heart) [Figura](BlockChordAccompaniments.html#One-Two-And-9 "Figura 14.4.4")
+“Never” (Heart) [Figure](BlockChordAccompaniments.html#One-Two-And-9 "Figure 14.4.4")
 
-“No Scrubs” (TLC) [Item](SeventhChordsExercises.html#SeventhChordsExercises-4-1-2-1 "Item 8.4.3.a") [Figura](ArpeggiatedAccompaniments.html#Arpeggios-15 "Figura 14.3.7")
+“No Scrubs” (TLC) [Item](SeventhChordsExercises.html#SeventhChordsExercises-4-1-2-1 "Item 8.4.3.a") [Figure](ArpeggiatedAccompaniments.html#Arpeggios-15 "Figure 14.3.7")
 
-“O-o-h Child” (The Five Stairsteps) [Figura](IVover5SusChord.html#IVover5SusChord-5 "Figura 8.2.1")
+“O-o-h Child” (The Five Stairsteps) [Figure](IVover5SusChord.html#IVover5SusChord-5 "Figure 8.2.1")
 
-“One Dance” (Drake) [Figura](ThreeTwoClave.html#Habanera-and-Reggaeton-10 "Figura 14.6.18")
+“One Dance” (Drake) [Figure](ThreeTwoClave.html#Habanera-and-Reggaeton-10 "Figure 14.6.18")
 
-“One Day I’ll Fly Away” [Figura](ModeMixtureSection.html#ModeMixtureSection-26 "Figura 19.1.12")
+“One Day I’ll Fly Away” [Figure](ModeMixtureSection.html#ModeMixtureSection-26 "Figure 19.1.12")
 
-“Part of Your World” (from The Little Mermaid) [Figura](ModeMixtureSection.html#ModeMixtureSection-13 "Figura 19.1.6")
+“Part of Your World” (from The Little Mermaid) [Figure](ModeMixtureSection.html#ModeMixtureSection-13 "Figure 19.1.6")
 
-“Party Rock Anthem” (LMFAO) [Figura](subphrase.html#subphrase-8 "Figura 11.5.2") [Figura](ThreeTwoClave.html#Other-Combinations-of-threes-and-twos-3 "Figura 14.6.29")
+“Party Rock Anthem” (LMFAO) [Figure](subphrase.html#subphrase-8 "Figure 11.5.2") [Figure](ThreeTwoClave.html#Other-Combinations-of-threes-and-twos-3 "Figure 14.6.29")
 
 “Penny Lane” (Beatles) (1967) [Item](PopFormPracticeExercises.html#PopFormPracticeExercises-2-1-2-2 "Item 12.6.1.b")
 
-“Pipeline” (The Chantays) [Figura](ArpeggiatedAccompaniments.html#AlbertiBass-5 "Figura 14.3.9")
+“Pipeline” (The Chantays) [Figure](ArpeggiatedAccompaniments.html#AlbertiBass-5 "Figure 14.3.9")
 
-“Pompeii” (Bastille) [Figura](HarmonicRhythm.html#HarmonicRhythm-4 "Figura 9.2.1")
+“Pompeii” (Bastille) [Figure](HarmonicRhythm.html#HarmonicRhythm-4 "Figure 9.2.1")
 
-“Pretty Thing” (Bo Diddley) [Figura](ThreeTwoClave.html#ThreeTwoClave-2-8 "Figura 14.6.1")
+“Pretty Thing” (Bo Diddley) [Figure](ThreeTwoClave.html#ThreeTwoClave-2-8 "Figure 14.6.1")
 
-“Problem” (Ariana Grande) [Figura](ThreeTwoClave.html#Other-Combinations-of-threes-and-twos-8 "Figura 14.6.31")
+“Problem” (Ariana Grande) [Figure](ThreeTwoClave.html#Other-Combinations-of-threes-and-twos-8 "Figure 14.6.31")
 
-“Push It” (Salt-n-Pepa) [Figura](MelodicAlteration.html#RhythmicChange-3 "Figura 11.2.7")
+“Push It” (Salt-n-Pepa) [Figure](MelodicAlteration.html#RhythmicChange-3 "Figure 11.2.7")
 
-“Raise Your Glass” (Pink) [Figura](ThreeTwoClave.html#Eight-Groups-of-Three-Plus-Four-Groups-of-Two-6 "Figura 14.6.27")
+“Raise Your Glass” (Pink) [Figure](ThreeTwoClave.html#Eight-Groups-of-Three-Plus-Four-Groups-of-Two-6 "Figure 14.6.27")
 
-“Red Red Wine” (UB40) [Figura](AfterbeatsOffbeats.html#Reggae-6 "Figura 14.5.6")
+“Red Red Wine” (UB40) [Figure](AfterbeatsOffbeats.html#Reggae-6 "Figure 14.5.6")
 
-“Reelin’ in the Years” (Steely Dan) [Figura](SubtonicVIIinPopMusic.html#SubtonicVIIinPopMusic-14 "Figura 9.6.5")
+“Reelin’ in the Years” (Steely Dan) [Figure](SubtonicVIIinPopMusic.html#SubtonicVIIinPopMusic-14 "Figure 9.6.5")
 
 “Rock ‘n’ Roll High School” (The Ramones) [Item](HarmonicFunction.html#I-vi-IV-V-5-1-4 "Item")
 
-“Rolling In The Deep” (Adele) [Figura](i-VII-VI-VII.html#i-VII-VI-VII-5 "Figura 9.8.2")
+“Rolling In The Deep” (Adele) [Figure](i-VII-VI-VII.html#i-VII-VI-VII-5 "Figure 9.8.2")
 
-“Roxanne” (The Police) [Figura](BlockChordAccompaniments.html#QuarterNoteChords-7 "Figura 14.4.26")
+“Roxanne” (The Police) [Figure](BlockChordAccompaniments.html#QuarterNoteChords-7 "Figure 14.4.26")
 
-“Rude” (by MAGIC!) [Figura](HarmonicFunction.html#I-vi-IV-V-8 "Figura 9.4.18") [Figura](AfterbeatsOffbeats.html#Reggae-10 "Figura 14.5.9") [Figura](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-26 "Figura 14.6.15")
+“Rude” (by MAGIC!) [Figure](HarmonicFunction.html#I-vi-IV-V-8 "Figure 9.4.18") [Figure](AfterbeatsOffbeats.html#Reggae-10 "Figure 14.5.9") [Figure](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-26 "Figure 14.6.15")
 
-“Saturday in the Park” (Chicago) [Figura](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-6 "Figura 17.1.4")
+“Saturday in the Park” (Chicago) [Figure](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-6 "Figure 17.1.4")
 
-“Say You Won’t Let Go” (James Arthur) [Figura](BlockChordAccompaniments.html#One-Two-And-14 "Figura 14.4.8")
+“Say You Won’t Let Go” (James Arthur) [Figure](BlockChordAccompaniments.html#One-Two-And-14 "Figure 14.4.8")
 
-“Secrets” (One Republic) [Figura](ArpeggiatedAccompaniments.html#Arpeggios-13 "Figura 14.3.6")
+“Secrets” (One Republic) [Figure](ArpeggiatedAccompaniments.html#Arpeggios-13 "Figure 14.3.6")
 
-“See You Again (Wiz Khalifa ft. Charlie Puth)” [Figura](MelodicAnalysisPracticeExercises.html#MelodicAnalysisPracticeExercises-2-2-1-4 "Figura 11.6.1")
+“See You Again (Wiz Khalifa ft. Charlie Puth)” [Figure](MelodicAnalysisPracticeExercises.html#MelodicAnalysisPracticeExercises-2-2-1-4 "Figure 11.6.1")
 
-“See You Again” (Wiz Khalifa ft. Charlie Puth) [Figura](BlockChordAccompaniments.html#One-Two-And-13 "Figura 14.4.7")
+“See You Again” (Wiz Khalifa ft. Charlie Puth) [Figure](BlockChordAccompaniments.html#One-Two-And-13 "Figure 14.4.7")
 
-“September” (Earth, Wind, and Fire) [Figura](ShorterProgressionsFromTheCircleOfFifths.html#september "Figura 9.3.12")
+“September” (Earth, Wind, and Fire) [Figure](ShorterProgressionsFromTheCircleOfFifths.html#september "Figure 9.3.12")
 
-“Shape of You” (Ed Sheeran) [Figura](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-19 "Figura 14.6.11")
+“Shape of You” (Ed Sheeran) [Figure](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-19 "Figure 14.6.11")
 
-“She’s Got a Way” (Billy Joel) [Figura](BlockChordAccompaniments.html#QuarterNoteChords-5 "Figura 14.4.24")
+“She’s Got a Way” (Billy Joel) [Figure](BlockChordAccompaniments.html#QuarterNoteChords-5 "Figure 14.4.24")
 
 “She’s Out of My Life” (Michael Jackson) [Item](PopFormPracticeExercises.html#PopFormPracticeExercises-2-1-2-1 "Item 12.6.1.a")
 
-“Silly Love Songs” (Wings) [Figura](EscapeTone.html#EscapeTone-7 "Figura 10.5.3")
+“Silly Love Songs” (Wings) [Figure](EscapeTone.html#EscapeTone-7 "Figure 10.5.3")
 
-“Sir Duke” (Stevie Wonder) [Figura](MelodicAlteration.html#SirDukeExample "Figura 11.2.10")
+“Sir Duke” (Stevie Wonder) [Figure](MelodicAlteration.html#SirDukeExample "Figure 11.2.10")
 
-“Smells Like Teen Spirit” (Nirvana) [Tabela](VerseChorusForm.html#VerseChorusForm-6 "Tabela 12.1.2: Kurt Cobain, Krist Novoselic, and Dave Grohl, "Smells Like Teen Spirit" \(1991\)")
+“Smells Like Teen Spirit” (Nirvana) [Table](VerseChorusForm.html#VerseChorusForm-6 "Table 12.1.2: Kurt Cobain, Krist Novoselic, and Dave Grohl, "Smells Like Teen Spirit" \(1991\)")
 
-“Smoke on the Water” (Deep Purple) [Figura](BlockChordAccompaniments.html#WalkingOnSunshineRhythm-9 "Figura 14.4.15")
+“Smoke on the Water” (Deep Purple) [Figure](BlockChordAccompaniments.html#WalkingOnSunshineRhythm-9 "Figure 14.4.15")
 
-“Some Nights” (fun.) [Figura](ChoraleTexture.html#ChoraleTexture-7 "Figura 14.2.3")
+“Some Nights” (fun.) [Figure](ChoraleTexture.html#ChoraleTexture-7 "Figure 14.2.3")
 
 “Someday My Prince Will Come” [Paragraph](ABACForm.html#ABACForm-2 "Paragraph")
 
-“Someone Like You” (Adele) [Figura](BestsellerProgression.html#BestsellerProgression-5 "Figura 9.7.2") [Figura](ArpeggiatedAccompaniments.html#Arpeggios-12 "Figura 14.3.5")
+“Someone Like You” (Adele) [Figure](BestsellerProgression.html#BestsellerProgression-5 "Figure 9.7.2") [Figure](ArpeggiatedAccompaniments.html#Arpeggios-12 "Figure 14.3.5")
 
-“Sorry” (Justin Bieber) [Figura](ThreeTwoClave.html#Habanera-and-Reggaeton-13 "Figura 14.6.20")
+“Sorry” (Justin Bieber) [Figure](ThreeTwoClave.html#Habanera-and-Reggaeton-13 "Figure 14.6.20")
 
-“Stairway to Heaven” (Led Zeppelin) [Figura](i-VII-VI-VII.html#i-VII-VI-VII-4 "Figura 9.8.1") [Figura](DescendingChromaticBassLines.html#DescendingChromaticBassLines-7 "Figura 21.7.5")
+“Stairway to Heaven” (Led Zeppelin) [Figure](i-VII-VI-VII.html#i-VII-VI-VII-4 "Figure 9.8.1") [Figure](DescendingChromaticBassLines.html#DescendingChromaticBassLines-7 "Figure 21.7.5")
 
-“Star Dust” (Hoagy Carmichael) [Tabela](ABACForm.html#ABACForm-4 "Tabela 12.3.1: Hoagy Carmichael, "Star Dust" \(1927\)")
+“Star Dust” (Hoagy Carmichael) [Table](ABACForm.html#ABACForm-4 "Table 12.3.1: Hoagy Carmichael, "Star Dust" \(1927\)")
 
-“Starships” (Nicki Minaj) [Figura](ThreeTwoClave.html#Other-Combinations-of-threes-and-twos-7 "Figura 14.6.30")
+“Starships” (Nicki Minaj) [Figure](ThreeTwoClave.html#Other-Combinations-of-threes-and-twos-7 "Figure 14.6.30")
 
 “Stop! In the Name of Love” (The Supremes) [Item](NonChordTonesPracticeExercises.html#NonChordTonesPracticeExercises-3-1-2-1 "Item 10.12.2.a")
 
-“Stranger in Paradise” [Figura](ShorterProgressionsFromTheCircleOfFifths.html#ii-V-I-vi-3 "Figura 9.3.10")
+“Stranger in Paradise” [Figure](ShorterProgressionsFromTheCircleOfFifths.html#ii-V-I-vi-3 "Figure 9.3.10")
 
-“Sunshine of Your Love” (Cream) [Figura](JazzScales.html#JazzScales-3-5 "Figura 31.9.2")
+“Sunshine of Your Love” (Cream) [Figure](JazzScales.html#JazzScales-3-5 "Figure 31.9.2")
 
-“Superfreak” (Rick James) [Figura](DistinctiveBassLines.html#DistinctiveBassLines-2-6 "Figura 14.7.5")
+“Superfreak” (Rick James) [Figure](DistinctiveBassLines.html#DistinctiveBassLines-2-6 "Figure 14.7.5")
 
-“Take Me to Church” (Hozier) [Figura](cadências.html#PlagalCadenceExamples-5 "Figura 7.4.5")
+“Take Me to Church” (Hozier) [Figure](cadences.html#PlagalCadenceExamples-5 "Figure 7.4.5")
 
-“Take the ‘A’ Train” [Figura](ShorterProgressionsFromTheCircleOfFifths.html#II-V-I-3 "Figura 9.3.1")
+“Take the ‘A’ Train” [Figure](ShorterProgressionsFromTheCircleOfFifths.html#II-V-I-3 "Figure 9.3.1")
 
-“That’s What I Like” (Bruno Mars) [Figura](BlockChordAccompaniments.html#One-Two-And-11 "Figura 14.4.6")
+“That’s What I Like” (Bruno Mars) [Figure](BlockChordAccompaniments.html#One-Two-And-11 "Figure 14.4.6")
 
-“The Long and Winding Road” (The Beatles) [Figura](IVover5SusChord.html#IVover5SusChord-7 "Figura 8.2.2")
+“The Long and Winding Road” (The Beatles) [Figure](IVover5SusChord.html#IVover5SusChord-7 "Figure 8.2.2")
 
-“The Very Thought of You” [Figura](MelodicAlteration.html#IntervallicChange-3 "Figura 11.2.3") [Figura](subphrase.html#subphrase-13 "Figura 11.5.4")
+“The Very Thought of You” [Figure](MelodicAlteration.html#IntervallicChange-3 "Figure 11.2.3") [Figure](subphrase.html#subphrase-13 "Figure 11.5.4")
 
-“Theme from New York, New York” (Liza Minnelli) [Figura](HarmonicFunction.html#TonicPredominantDominantTonicProgression-6 "Figura 9.4.11")
+“Theme from New York, New York” (Liza Minnelli) [Figure](HarmonicFunction.html#TonicPredominantDominantTonicProgression-6 "Figure 9.4.11")
 
-“Thinking Out Loud” (Ed Sheeran) [Figura](cadências.html#HalfCadenceExamples-4 "Figura 7.4.11") [Figura](BlockChordAccompaniments.html#One-Two-And-5 "Figura 14.4.2")
+“Thinking Out Loud” (Ed Sheeran) [Figure](cadences.html#HalfCadenceExamples-4 "Figure 7.4.11") [Figure](BlockChordAccompaniments.html#One-Two-And-5 "Figure 14.4.2")
 
-“Tik Tok” (Kesha) [Figura](BlockChordAccompaniments.html#One-Two-And-10 "Figura 14.4.5") [Figura](ThreeTwoClave.html#Other-Combinations-of-threes-and-twos-10 "Figura 14.6.32")
+“Tik Tok” (Kesha) [Figure](BlockChordAccompaniments.html#One-Two-And-10 "Figure 14.4.5") [Figure](ThreeTwoClave.html#Other-Combinations-of-threes-and-twos-10 "Figure 14.6.32")
 
-“Toxic” (Britney Spears) [Figura](MelodicAlteration.html#RetrogradeSection-3 "Figura 11.2.11")
+“Toxic” (Britney Spears) [Figure](MelodicAlteration.html#RetrogradeSection-3 "Figure 11.2.11")
 
-“Treat You Better” (Shawn Mendes) [Figura](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-18 "Figura 14.6.10")
+“Treat You Better” (Shawn Mendes) [Figure](ThreeTwoClave.html#ThreePlusThreePlusTwoRhythm-2-18 "Figure 14.6.10")
 
-“True Colors” (Cyndi Lauper) [Figura](cadências.html#DeceptiveCadenceExamples-4 "Figura 7.4.7")
+“True Colors” (Cyndi Lauper) [Figure](cadences.html#DeceptiveCadenceExamples-4 "Figure 7.4.7")
 
-“Umbrella” (Rihanna) [Figura](BestsellerProgression.html#BestsellerProgression-14 "Figura 9.7.6")
+“Umbrella” (Rihanna) [Figure](BestsellerProgression.html#BestsellerProgression-14 "Figure 9.7.6")
 
-“Under Pressure” (Queen and David Bowie) [Figura](DistinctiveBassLines.html#DistinctiveBassLines-2-7 "Figura 14.7.6")
+“Under Pressure” (Queen and David Bowie) [Figure](DistinctiveBassLines.html#DistinctiveBassLines-2-7 "Figure 14.7.6")
 
-“Underneath It All” (No Doubt) [Figura](AfterbeatsOffbeats.html#Reggae-8 "Figura 14.5.7")
+“Underneath It All” (No Doubt) [Figure](AfterbeatsOffbeats.html#Reggae-8 "Figure 14.5.7")
 
-“Walk This Way” (Aerosmith) [Figura](DistinctiveBassLines.html#DistinctiveGuitarRiffs-5 "Figura 14.7.11")
+“Walk This Way” (Aerosmith) [Figure](DistinctiveBassLines.html#DistinctiveGuitarRiffs-5 "Figure 14.7.11")
 
-“Walking On Sunshine” (Katrina and the Waves) [Figura](BlockChordAccompaniments.html#WalkingOnSunshineRhythm-6 "Figura 14.4.13")
+“Walking On Sunshine” (Katrina and the Waves) [Figure](BlockChordAccompaniments.html#WalkingOnSunshineRhythm-6 "Figure 14.4.13")
 
-“Walking on the Moon” (The Police) [Figura](AfterbeatsOffbeats.html#Reggae-5 "Figura 14.5.5")
+“Walking on the Moon” (The Police) [Figure](AfterbeatsOffbeats.html#Reggae-5 "Figure 14.5.5")
 
-“Want to Want Me” (Jason Derulo) [Figura](PassingTones.html#PassingTones-3 "Figura 10.2.1")
+“Want to Want Me” (Jason Derulo) [Figure](PassingTones.html#PassingTones-3 "Figure 10.2.1")
 
-“Warriors” (Too Many Zooz) [Figura](ThreeTwoClave.html#Eight-Groups-of-Three-Plus-Four-Groups-of-Two-7 "Figura 14.6.28")
+“Warriors” (Too Many Zooz) [Figure](ThreeTwoClave.html#Eight-Groups-of-Three-Plus-Four-Groups-of-Two-7 "Figure 14.6.28")
 
-“We Are the Champions” (Queen) [Figura](SecondaryDiminishedPracticeExercises.html#SecondaryDiminishedPracticeExercises-4-1-2 "Figura 18.5.1")
+“We Are the Champions” (Queen) [Figure](SecondaryDiminishedPracticeExercises.html#SecondaryDiminishedPracticeExercises-4-1-2 "Figure 18.5.1")
 
-“We Are The World” [Tabela](VerseChorusForm.html#VerseChorusForm-3 "Tabela 12.1.1: Michael Jackson and Lionel Richie, "We Are The World" \(1985\)")
+“We Are The World” [Table](VerseChorusForm.html#VerseChorusForm-3 "Table 12.1.1: Michael Jackson and Lionel Richie, "We Are The World" \(1985\)")
 
-“We Are Young” (fun.) [Figura](BlockChordAccompaniments.html#EighthNoteChords-11 "Figura 14.4.21")
+“We Are Young” (fun.) [Figure](BlockChordAccompaniments.html#EighthNoteChords-11 "Figure 14.4.21")
 
 “When I Fall In Love” [Paragraph](ABACForm.html#ABACForm-2 "Paragraph")
 
-“While My Guitar Gently Weeps” (The Beatles) [Figura](DescendingChromaticBassLines.html#DescendingChromaticBassLines-6 "Figura 21.7.4")
+“While My Guitar Gently Weeps” (The Beatles) [Figure](DescendingChromaticBassLines.html#DescendingChromaticBassLines-6 "Figure 21.7.4")
 
 “White Christmas” [Paragraph](ABACForm.html#ABACForm-2 "Paragraph")
 
-“Why Do Fools Fall in Love” [Figura](ShorterProgressionsFromTheCircleOfFifths.html#I-vi-ii-V-6 "Figura 9.3.9")
+“Why Do Fools Fall in Love” [Figure](ShorterProgressionsFromTheCircleOfFifths.html#I-vi-ii-V-6 "Figure 9.3.9")
 
-“Yesterday” (The Beatles) [Figura](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-3 "Figura 17.1.1") [Figura](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-3 "Figura 17.6.1")
+“Yesterday” (The Beatles) [Figure](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-3 "Figure 17.1.1") [Figure](IrregularResoltionsOfSecondaryDominants.html#IrregularResoltionsOfSecondaryDominants-3 "Figure 17.6.1")
 
-“You Can’t Hurry Love” (The Supremes) [Figura](BlockChordAccompaniments.html#WalkingOnSunshineRhythm-4 "Figura 14.4.11")
+“You Can’t Hurry Love” (The Supremes) [Figure](BlockChordAccompaniments.html#WalkingOnSunshineRhythm-4 "Figure 14.4.11")
 
-“You Know You Like It” (Aluna George, DJ Snake Remix) [Figura](ThreeTwoClave.html#four-groups-of-three-plus-two-groups-of-two-6 "Figura 14.6.24")
+“You Know You Like It” (Aluna George, DJ Snake Remix) [Figure](ThreeTwoClave.html#four-groups-of-three-plus-two-groups-of-two-6 "Figure 14.6.24")
 
-“You Really Got Me” (The Kinks) [Figura](DistinctiveBassLines.html#DistinctiveGuitarRiffs-3 "Figura 14.7.9")
+“You Really Got Me” (The Kinks) [Figure](DistinctiveBassLines.html#DistinctiveGuitarRiffs-3 "Figure 14.7.9")
 
 spacing error [Paragraph](RulesOfSpacing.html#RulesOfSpacing-2 "Paragraph")
 
-species contraponto
+species counterpoint
 
 definition of [Paragraph](SpeciesCounterpoint.html#SpeciesCounterpoint-2 "Paragraph")
 
-pauta [Paragraph](Notation.html#Notation-2 "Paragraph")
+staff [Paragraph](Notation.html#Notation-2 "Paragraph")
 
-Star-Spangled Banner [Figura](HarmonicFunction.html#DominantFunction-2 "Figura 9.4.1") [Figura](ChoraleTexture.html#ChoraleTexture-3 "Figura 14.2.1") [Figura](TheCadentialSixFourChord.html#TheCadentialSixFourChord-4 "Figura 16.3.2")
+Star-Spangled Banner [Figure](HarmonicFunction.html#DominantFunction-2 "Figure 9.4.1") [Figure](ChoraleTexture.html#ChoraleTexture-3 "Figure 14.2.1") [Figure](TheCadentialSixFourChord.html#TheCadentialSixFourChord-4 "Figure 16.3.2")
 
-musical example [Figura](cadências.html#AuthenticCadenceExamples-3 "Figura 7.4.1") [Figura](EscapeTone.html#EscapeTone-3 "Figura 10.5.1") [Figura](TheDeceptiveCadenceWithFlatSix.html#TheDeceptiveCadenceWithFlatSix-3 "Figura 19.4.1") [Figura](TheDeceptiveCadenceWithFlatSix.html#TheDeceptiveCadenceWithFlatSix-4 "Figura 19.4.2") [Figura](TheDeceptiveCadenceWithFlatSix.html#TheDeceptiveCadenceWithFlatSix-5 "Figura 19.4.3")
+musical example [Figure](cadences.html#AuthenticCadenceExamples-3 "Figure 7.4.1") [Figure](EscapeTone.html#EscapeTone-3 "Figure 10.5.1") [Figure](TheDeceptiveCadenceWithFlatSix.html#TheDeceptiveCadenceWithFlatSix-3 "Figure 19.4.1") [Figure](TheDeceptiveCadenceWithFlatSix.html#TheDeceptiveCadenceWithFlatSix-4 "Figure 19.4.2") [Figure](TheDeceptiveCadenceWithFlatSix.html#TheDeceptiveCadenceWithFlatSix-5 "Figure 19.4.3")
 
 Straus, Joseph
 
@@ -1478,29 +1478,29 @@ Introduction to Post-Tonal Theory [Paragraph](SetTheorySection.html#SetTheorySec
 
 Strauss, Richard
 
-Also Sprach Zarathustra, Op.30 [Figura](ModeMixtureSection.html#ModeMixtureSection-6 "Figura 19.1.2") [Figura](ModeMixtureSection.html#ModeMixtureSection-8 "Figura 19.1.3")
+Also Sprach Zarathustra, Op.30 [Figure](ModeMixtureSection.html#ModeMixtureSection-6 "Figure 19.1.2") [Figure](ModeMixtureSection.html#ModeMixtureSection-8 "Figure 19.1.3")
 
 Stravinsky, Igor
 
-Petrushka, Fourth Tableau: The Shrovetide Fair (Toward Evening) [Figura](Pandiatonicism.html#Pandiatonicism-4 "Figura 32.2.1") [Figura](polychords.html#polychords-11 "Figura 32.4.3")
+Petrushka, Fourth Tableau: The Shrovetide Fair (Toward Evening) [Figure](Pandiatonicism.html#Pandiatonicism-4 "Figure 32.2.1") [Figure](polychords.html#polychords-11 "Figure 32.4.3")
 
-Rite of Spring, “Dance of the Adolescents” [Figura](polychords.html#polychords-4 "Figura 32.4.1")
+Rite of Spring, “Dance of the Adolescents” [Figure](polychords.html#polychords-4 "Figure 32.4.1")
 
-Septet [Figura](NonTwelveToneSerialism.html#NonTwelveToneSerialism-3 "Figura 34.6.1")
+Septet [Figure](NonTwelveToneSerialism.html#NonTwelveToneSerialism-3 "Figure 34.6.1")
 
-subtonic tríade
+subtonic triad
 
-definition of [Definition](DiatonicChordsInMinor.html#subtonic-tríade-vs-leading-tone-tríade "Definition 7.3.2")
+definition of [Definition](DiatonicChordsInMinor.html#subtonic-triad-vs-leading-tone-triad "Definition 7.3.2")
 
 in popular music in the major mode [Paragraph](SubtonicVIIinPopMusic.html#SubtonicVIIinPopMusic-2 "Paragraph")
 
 tonicization of [Paragraph](SecondaryDominantsInMajorAndMinor.html#SecondaryDominantsInMajorAndMinor-9 "Paragraph")
 
-sus2 acorde [Paragraph](SimpleSusChords.html#SimpleSusChords-3 "Paragraph")
+sus2 chord [Paragraph](SimpleSusChords.html#SimpleSusChords-3 "Paragraph")
 
-sus4 acorde [Paragraph](SimpleSusChords.html#SimpleSusChords-3 "Paragraph")
+sus4 chord [Paragraph](SimpleSusChords.html#SimpleSusChords-3 "Paragraph")
 
-sus9 acorde [Paragraph](SimpleSusChords.html#SimpleSusChords-3 "Paragraph")
+sus9 chord [Paragraph](SimpleSusChords.html#SimpleSusChords-3 "Paragraph")
 
 suspension [Paragraph](Suspension.html#Suspension-2 "Paragraph")
 
@@ -1510,15 +1510,15 @@ Tchaikovsky
 
 The Nutcracker
 
-“Miniature Overture” [Figura](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-9 "Figura 17.1.7") [Figura](SonataIntroduction.html#SonatinaForm-3 "Figura 25.1.1")
+“Miniature Overture” [Figure](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-9 "Figure 17.1.7") [Figure](SonataIntroduction.html#SonatinaForm-3 "Figure 25.1.1")
 
-“Waltz of the Flowers” [Figura](ModeMixtureSection.html#ModeMixtureSection-24 "Figura 19.1.11") [Figura](TheV7andGer6asPivotChords.html#TheV7andGer6asPivotChords-11 "Figura 23.2.3")
+“Waltz of the Flowers” [Figure](ModeMixtureSection.html#ModeMixtureSection-24 "Figure 19.1.11") [Figure](TheV7andGer6asPivotChords.html#TheV7andGer6asPivotChords-11 "Figure 23.2.3")
 
 tempo [Paragraph](meter.html#meter-4 "Paragraph")
 
 tendency tones [Item](RulesOfMelody.html#TendencyTones "Item 1")
 
-tenor clave [Paragraph](OctaveRegisters.html#OctaveRegisters-11 "Paragraph")
+tenor clef [Paragraph](OctaveRegisters.html#OctaveRegisters-11 "Paragraph")
 
 terminative function
 
@@ -1528,7 +1528,7 @@ ternary form [Paragraph](TernaryForm.html#TernaryForm-2-1 "Paragraph")
 
 compound [Paragraph](TernaryForm.html#CompoundTernary-2 "Paragraph")
 
-tetracorde [Paragraph](TheMajorScale.html#TheMajorScale-2 "Paragraph")
+tetrachord [Paragraph](TheMajorScale.html#TheMajorScale-2 "Paragraph")
 
 texture [Paragraph](Texture.html#Texture-2 "Paragraph")
 
@@ -1536,7 +1536,7 @@ thoroughbass. _See_ figured bass
 
 tie [Paragraph](DotsAndTies.html#DotsAndTies-3 "Paragraph")
 
-fórmula de compasso [Paragraph](TimeSignature.html#TimeSignature-2 "Paragraph")
+time signature [Paragraph](TimeSignature.html#TimeSignature-2 "Paragraph")
 
 tonicization
 
@@ -1550,9 +1550,9 @@ transposition
 
 definition of [Paragraph](RomanNumeralChordSymbols.html#RomanNumeralChordSymbols-2 "Paragraph")
 
-treble clave [Paragraph](Notation.html#Notation-2 "Paragraph")
+treble clef [Paragraph](Notation.html#Notation-2 "Paragraph")
 
-tríade
+triad
 
 augmented [Paragraph](TriadsIntroduction.html#TriadsIntroduction-5 "Paragraph")
 
@@ -1578,7 +1578,7 @@ quintuplet [Paragraph](Tuplets.html#Tuplets-3 "Paragraph")
 
 triplet [Paragraph](Tuplets.html#Tuplets-3 "Paragraph")
 
-turnaround [Paragraph](StandardChordProgressions.html#turnaround-progressão-2 "Paragraph")
+turnaround [Paragraph](StandardChordProgressions.html#turnaround-progression-2 "Paragraph")
 
 twelve-tone technique
 
@@ -1600,44 +1600,44 @@ definition of [Paragraph](VoiceLeadingSeventhChordsIntro.html#VoiceLeadingSevent
 
 Vejvoda, Jaromír
 
-“Beer Barrel Polka” [Figura](AfterbeatsOffbeats.html#polka-3 "Figura 14.5.3")
+“Beer Barrel Polka” [Figure](AfterbeatsOffbeats.html#polka-3 "Figure 14.5.3")
 
 Verdi
 
-Rigoletto, “La donna è mobile” [Figura](HarmonicFunction.html#TonicDominantTonicProgression-5 "Figura 9.4.6") [Figura](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-8 "Figura 17.1.6")
+Rigoletto, “La donna è mobile” [Figure](HarmonicFunction.html#TonicDominantTonicProgression-5 "Figure 9.4.6") [Figure](ExamplesWithSecondaryDominants.html#ExamplesWithSecondaryDominants-8 "Figure 17.1.6")
 
 Verse-Chorus form [Paragraph](VerseChorusForm.html#VerseChorusForm-2 "Paragraph")
 
 Vivaldi
 
-Concerto for Two Violins and Cello in D minor, RV 565, V. [Figura](SuccessiveSeventhChords.html#SuccessiveSeventhChords-3 "Figura 27.2.1")
+Concerto for Two Violins and Cello in D minor, RV 565, V. [Figure](SuccessiveSeventhChords.html#SuccessiveSeventhChords-3 "Figure 27.2.1")
 
-condução de vozes
+voice leading
 
 definition of [Paragraph](VoiceLeading.html#VoiceLeading-2 "Paragraph")
 
 Wagner, Richard
 
-Das Rheingold, Scene 3 [Figura](ModulationsWithoutPivotChords.html#ChromaticMediants-7 "Figura 22.7.8")
+Das Rheingold, Scene 3 [Figure](ModulationsWithoutPivotChords.html#ChromaticMediants-7 "Figure 22.7.8")
 
-Die Meistersinger, Act II, Scene 6 [Figura](CircleOfFifths.html#wagner-meistersinger "Figura 9.1.6")
+Die Meistersinger, Act II, Scene 6 [Figure](CircleOfFifths.html#wagner-meistersinger "Figure 9.1.6")
 
-Tristan und Isolde, Prelude to Act I [Figura](cadências.html#DeceptiveCadenceExamples-6 "Figura 7.4.8") [Item](Impressionism.html#Impressionism-3-1 "Item 1")
+Tristan und Isolde, Prelude to Act I [Figure](cadences.html#DeceptiveCadenceExamples-6 "Figure 7.4.8") [Item](Impressionism.html#Impressionism-3-1 "Item 1")
 
 Webern, Anton
 
 5 movements for string quartet
 
-No. 3. _Sehr bewegt_ [Figura](SetTheorySection.html#AtonalMusic-3 "Figura 33.1.1")
+No. 3. _Sehr bewegt_ [Figure](SetTheorySection.html#AtonalMusic-3 "Figure 33.1.1")
 
 Williams, John
 
-Raiders of the Lost Ark, “Raiders March” [Figura](ExamplesOfTheNeapolitanChord.html#ExamplesOfTheNeapolitanChord-5 "Figura 20.2.2")
+Raiders of the Lost Ark, “Raiders March” [Figure](ExamplesOfTheNeapolitanChord.html#ExamplesOfTheNeapolitanChord-5 "Figure 20.2.2")
 
-Star Wars: Return of the Jedi, “Main Title (The Story Continues)” [Figura](ModulationsWithoutPivotChords.html#ChromaticMediants-8 "Figura 22.7.9")
+Star Wars: Return of the Jedi, “Main Title (The Story Continues)” [Figure](ModulationsWithoutPivotChords.html#ChromaticMediants-8 "Figure 22.7.9")
 
-The Phantom Menace, “Duel of the Fates” [Figura](ModulationsWithoutPivotChords.html#ChromaticMediants-9 "Figura 22.7.10")
+The Phantom Menace, “Duel of the Fates” [Figure](ModulationsWithoutPivotChords.html#ChromaticMediants-9 "Figure 22.7.10")
 
 Zimmer, Hans and Antonius Tom Holkenborg
 
-Batman v Superman: Dawn of Justice, “The Red Capes are Coming” [Figura](ExamplesOfTheNeapolitanChord.html#ExamplesOfTheNeapolitanChord-9 "Figura 20.2.4")
+Batman v Superman: Dawn of Justice, “The Red Capes are Coming” [Figure](ExamplesOfTheNeapolitanChord.html#ExamplesOfTheNeapolitanChord-9 "Figure 20.2.4")

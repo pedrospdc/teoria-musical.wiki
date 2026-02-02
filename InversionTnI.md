@@ -1,24 +1,24 @@
-##  Seção 33.8 Inversion (T\\(\text{}_{n}\\)I)
+##  Secao 33.8 Inversao (T$\text{}_{n}$I)
 
-Inverting a set using T\\(\text{}_{n}\\)I is a compound operation. The first step is to invert each nota below C using C as an axis. For example, E is a major 3rd above C, so E would invert to A♭, a major third _below_ C. 
+Inverter um conjunto usando T$\text{}_{n}$I e uma operacao composta. O primeiro passo e inverter cada nota abaixo de Do usando Do como eixo. Por exemplo, Mi esta uma terca maior acima de Do, entao Mi se inverteria para Lab, uma terca maior _abaixo_ de Do.
 
 ![](external/images/unit12/set-theory-TnI-ex-1.svg)
 
-The second step of inversion is to apply the T\\(\text{}_{n}\\) intervalo. So, to calculate T\\(\text{}_{3}\\)I for the nota E, one would first invert E to A♭ (this is T\\(\text{}_{0}\\)I), _then_ transpose the A♭ up 3 semitones to B. (Theorist Joseph Straus simplifies the nomenclature to I\\(\text{}_{n}\\) instead of T\\(\text{}_{n}\\)I, but the outcome remains the same.) 
+O segundo passo da inversao e aplicar o intervalo T$\text{}_{n}$. Assim, para calcular T$\text{}_{3}$I para a nota Mi, primeiro inverte-se Mi para Lab (isto e T$\text{}_{0}$I), _depois_ transpoe-se o Lab 3 semitons acima para Si. (O teorico Joseph Straus simplifica a nomenclatura para I$\text{}_{n}$ em vez de T$\text{}_{n}$I, mas o resultado permanece o mesmo.)
 
-Let’s try inverting a altura-class set, applying T\\(\text{}_{7}\\)I to [2, 4, 5] (or D, E, and F). Inverting the notas to the opposite side of C using C as an axis yields altura numbers 10, 8, and 7 (or B♭, A♭, and G), which in ascending order is 7, 8, and 10. Then transposing [7, 8, 10] at T\\(\text{}_{7}\\) raises each nota 7 semitones, resulting in [2, 3, 5] (or D, E♭, and F). 
+Vamos tentar inverter um conjunto de classes de altura, aplicando T$\text{}_{7}$I a [2, 4, 5] (ou Re, Mi e Fa). Invertendo as notas para o lado oposto de Do usando Do como eixo, obtemos os numeros de altura 10, 8 e 7 (ou Sib, Lab e Sol), que em ordem ascendente e 7, 8 e 10. Depois, transpondo [7, 8, 10] em T$\text{}_{7}$, elevamos cada nota 7 semitons, resultando em [2, 3, 5] (ou Re, Mib e Fa).
 
 ![](external/images/unit12/set-theory-TnI-ex-2.svg)
 
-###  Subsection 33.8.1 Identifying T\\(\text{}_{n}\\)I for Inversionally-Related Sets
+###  Subsecao 33.8.1 Identificando T$\text{}_{n}$I para Conjuntos Relacionados por Inversao
 
-To determine _n_ of T\\(\text{}_{n}\\)I for two inversionally-related sets, write the second set backward and add the notas of the two sets together. Each sum will equal _n_. Let’s use our two sets from the previous example above: [2, 4, 5] and [2, 3, 5]. 
+Para determinar _n_ de T$\text{}_{n}$I para dois conjuntos relacionados por inversao, escreva o segundo conjunto de tras para frente e some as notas dos dois conjuntos. Cada soma sera igual a _n_. Vamos usar nossos dois conjuntos do exemplo anterior acima: [2, 4, 5] e [2, 3, 5].
 
 Tabela 33.8.1.
 
-First set in order: |  | 2 | 4 | 5  
----|---|---|---|---  
-Second set backward: | + | 5 | 3 | 2  
-_n_ of T\\(\text{}_{n}\\)I: |  | 7 | 7 | 7  
-  
-This confirms the sets are related at T\\(\text{}_{7}\\)I.
+Primeiro conjunto em ordem: |  | 2 | 4 | 5
+---|---|---|---|---
+Segundo conjunto de tras para frente: | + | 5 | 3 | 2
+_n_ de T$\text{}_{n}$I: |  | 7 | 7 | 7
+
+Isso confirma que os conjuntos estao relacionados em T$\text{}_{7}$I.

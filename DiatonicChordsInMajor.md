@@ -1,9 +1,9 @@
-##  Seção 7.2 Diatonic Acordes in Major
+##  Secao 7.2 Acordes Diatonicos no Modo Maior
 
-Observe the padrão of diatonic acordes in major represented by Roman numerals. (Diatonic means notas _within_ a armadura de clave and can be contrasted with the term “chromatic.”) One sees the padrão M-m-m-M-M-m-\\(\left.\text{}^{\circ}{}\right.\\) in tríade quality. 
+Observe o padrao de acordes diatonicos no modo maior representados por algarismos romanos. (Diatonico significa notas _dentro_ de uma armadura de clave e pode ser contrastado com o termo "cromatico".) Percebe-se o padrao M-m-m-M-M-m-$\text{}^{\circ}{}$ na qualidade das triades.
 
-![All diatonic tríades in C major](external/images/unit2/Roman-numerals-dia-acordes-in-major.svg)
+![Todas as triades diatonicas em Do maior](external/images/unit2/Roman-numerals-dia-chords-in-major.svg)
 
-Seu navegador não suporta a <audio> tag.
+Your browser does not support the <audio> tag.
 
 Figura 7.2.1.

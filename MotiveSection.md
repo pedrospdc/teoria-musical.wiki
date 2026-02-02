@@ -1,37 +1,37 @@
-##  Seção 11.1 Motive
+##  Secao 11.1 Motivo
 
-A motive (or motif) is the smallest identifiable melodic idea in music. However, we will find times when it will be necessary to discuss a smaller fragment (called a “germ” by some authors) from a motive. 
+Um motivo (ou motif) e a menor ideia melodica identificavel na musica. No entanto, encontraremos situacoes em que sera necessario discutir um fragmento ainda menor (chamado de "germe" por alguns autores) dentro de um motivo.
 
-In the following example from the first movement of Beethoven’s Symphony No. 1, we find four motives within the first four compassos of the primary theme. 
+No exemplo a seguir, do primeiro movimento da Sinfonia No. 1 de Beethoven, encontramos quatro motivos nos primeiros quatro compassos do tema principal.
 
 ![](external/images/unit2/motive-beethoven-sym-1-motives.svg)
 
-Figura 11.1.1. Ludwig van Beethoven, Symphony No. 1, Op. 21, I, Motives in Primary Theme (1800)
+Figura 11.1.1. Ludwig van Beethoven, Sinfonia No. 1, Op. 21, I, Motivos no Tema Principal (1800)
 
-Later in the movement we find Beethoven extracting motives from this four-compasso phrase in order to develop them through sequences ([Definition 9.1.11](CircleOfFifths.html#sequence-definition "Definition 9.1.11")). 
+Mais adiante no movimento, encontramos Beethoven extraindo motivos dessa frase de quatro compassos para desenvolve-los por meio de sequencias ([Definicao 9.1.11](CircleOfFifths.html#sequence-definition "Definicao 9.1.11")).
 
-Here is development of motive 1. 
+Aqui esta o desenvolvimento do motivo 1.
 
 ![](external/images/unit2/motive-devt-of-mot1-beeth.svg)
 
-Figura 11.1.2. Beethoven, Symphony No. 1, I, development of motive 1
+Figura 11.1.2. Beethoven, Sinfonia No. 1, I, desenvolvimento do motivo 1
 
-Here is development of motive 2 
+Aqui esta o desenvolvimento do motivo 2
 
 ![](external/images/unit2/motive-devt-of-mot2-beethoven.svg)
 
-Figura 11.1.3. Beethoven, Symphony No. 1, I, development of motive 2
+Figura 11.1.3. Beethoven, Sinfonia No. 1, I, desenvolvimento do motivo 2
 
-Here is development of motives 2 and 3 together. 
+Aqui esta o desenvolvimento dos motivos 2 e 3 juntos.
 
 ![](external/images/unit2/motive-devt-of-mot3-beethoven.svg)
 
-Figura 11.1.4. Beethoven, Symphony No. 1, I, development of motives 2 and 3
+Figura 11.1.4. Beethoven, Sinfonia No. 1, I, desenvolvimento dos motivos 2 e 3
 
-The previous excerpt leads directly into the next, which features development of motive 4. 
+O trecho anterior leva diretamente ao proximo, que apresenta o desenvolvimento do motivo 4.
 
 ![](external/images/unit2/motive-devt-of-mot4-beethoven.svg)
 
-In the next section, we will look at some of the various ways one can alter a melody 
+Na proxima secao, veremos algumas das diversas maneiras de se alterar uma melodia
 
-Figura 11.1.5. Beethoven, Symphony No. 1, I, development of motive 4
+Figura 11.1.5. Beethoven, Sinfonia No. 1, I, desenvolvimento do motivo 4

@@ -1,85 +1,85 @@
-##  Exercises 11.6 Exercícios Práticos
+##  Exercicios 11.6 Exercicios Praticos
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Day One: 
+Dia Um:
 
 #### 1.
 
-For the following examples: 
+Para os exemplos a seguir:
 
-  * Analyze motives using numbers (1, 2, etc.) 
+  * Analise os motivos usando numeros (1, 2, etc.)
 
-  * Label lead-sheet symbols and Roman numerals when blanks are provided 
+  * Escreva os simbolos de cifra e algarismos romanos quando houver espacos em branco
 
-  * Label non-acorde tones for notas in parentheses 
+  * Identifique as notas estranhas ao acorde para as notas entre parenteses
 
-(Nota: Even though there are 11 blanks for motives, there are only six motives in this example due to motivic alteration.) 
+(Nota: Embora haja 11 espacos em branco para motivos, ha apenas seis motivos neste exemplo devido a alteracao motivica.)
 
 ![](external/images/unit2/PRAC-EXER-motive-see-you-again.svg)
 
-Figura 11.6.1. Charlie Puth, Cameron Thomaz, Andrew Cedar, Justin Franks, “See You Again” (2015)
+Figura 11.6.1. Charlie Puth, Cameron Thomaz, Andrew Cedar, Justin Franks, "See You Again" (2015)
 
-Answer.
+Resposta.
 
 ![](external/images/unit2/PRAC-EXER-motive-see-you-again-ANSWER.svg)
 
 #### 2.
 
-For the following example, alter the given motives as specified. Also, provide lead-sheet symbols and Roman numerals and analyze non-acorde tones. 
+Para o exemplo a seguir, altere os motivos dados conforme especificado. Alem disso, forneca simbolos de cifra e algarismos romanos e analise as notas estranhas ao acorde.
 
 ![](external/images/unit2/PRAC-EXER-phrase-motive-composing-1.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit2/PRAC-EXER-phrase-motive-composing-1-ANSWER.svg)
 
 #### 3.
 
-For the following example: 
+Para o exemplo a seguir:
 
-  * Write the lead-sheet symbols 
+  * Escreva os simbolos de cifra
 
-  * Write the acordes as whole notas in the bass clave pauta 
+  * Escreva os acordes como semibreves na pauta de clave de fa
 
-  * Analyze non-acorde tones, including the ones you write 
+  * Analise as notas estranhas ao acorde, incluindo as que voce escrever
 
-  * Alter the given motives as specified to fit the harmony 
+  * Altere os motivos dados conforme especificado para se adequarem a harmonia
 
-  * Specify the cadência 
+  * Especifique a cadencia
 
 ![](external/images/unit2/PRAC-EXER-phrase-motive-composing-2.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit2/PRAC-EXER-phrase-motive-composing-2-ANSWER.svg)
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Day Two: 
+Dia Dois:
 
 #### 4.
 
-For the following example: 
+Para o exemplo a seguir:
 
-  * Analyze the motives using numbers (1, 2, etc.), noting motivic alterations when applicable 
+  * Analise os motivos usando numeros (1, 2, etc.), anotando alteracoes motivicas quando aplicavel
 
-  * Analyze subphrases using letters and primes (_a_ , _a’_ , _b_ , etc.) 
+  * Analise as subfrases usando letras e linhas (_a_ , _a'_ , _b_ , etc.)
 
-  * Label lead-sheet symbols and Roman numerals when blanks are provided 
+  * Escreva os simbolos de cifra e algarismos romanos quando houver espacos em branco
 
-  * Label non-acorde tones for notas in parentheses 
+  * Identifique as notas estranhas ao acorde para as notas entre parenteses
 
 ![](external/images/unit2/PRAC-EXER-phrase-subphrase-schumann.svg)
 
-Figura 11.6.2. Robert Schumann, Album for the Young, Op. 68, No. 16, “First Loss”
+Figura 11.6.2. Robert Schumann, Album para a Juventude, Op. 68, No. 16, "Primeira Perda"
 
-Answer.
+Resposta.
 
 ![](external/images/unit2/PRAC-EXER-phrase-subphrase-schumann-ANSWER.svg)
 
-Click [here to download the first assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_11.pdf)
+Clique [aqui para baixar a primeira atividade deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_11.pdf)
 
-Click [here to download the second assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_12.pdf)
+Clique [aqui para baixar a segunda atividade deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_12.pdf)
 
-Click [here to download the Unit 2 Practice Test.](http://musictheory.pugetsound.edu/hw/MT21C_Unit_2_Practice_Test.pdf)
+Clique [aqui para baixar o Simulado da Unidade 2.](http://musictheory.pugetsound.edu/hw/MT21C_Unit_2_Practice_Test.pdf)

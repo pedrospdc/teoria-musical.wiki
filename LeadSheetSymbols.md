@@ -1,24 +1,24 @@
-##  Seção 6.2 Lead-Sheet Symbols
+##  Secao 6.2 Cifras
 
-Lead-sheet symbols (also known as “lead-sheet notation” and “lead-sheet acorde symbols”) are often used as shorthand for acordes in popular music and jazz. These symbols allow a guitarist or pianist to choose how to “voice” the acordes, i.e., how they want to arrange the notas. 
+Cifras (tambem conhecidas como "notacao de cifra" e "simbolos de acordes") sao frequentemente usadas como abreviacao para acordes na musica popular e no jazz. Esses simbolos permitem que um guitarrista ou pianista escolha como "distribuir" os acordes, ou seja, como deseja organizar as notas.
 
-![](external/images/unit1/tríades-voicings-of-C-major-tríade-B.svg)
+![](external/images/unit1/triads-voicings-of-C-major-triad-B.svg)
 
-Lead-sheet symbols for tríades communicate the _root_ and _quality_ of a acorde. 
+As cifras para triades comunicam a _fundamental_ e a _qualidade_ de um acorde.
 
-_Lead-sheet Symbol_ | _Chord Quality_ | _Notes in the Chord_  
----|---|---  
-\\(\left.\text{F}\right.\\) | major |  \\(\text{F}\\)–\\(\text{A}\\)–\\(\text{C}\\)  
-\\(\left.\text{G}\text{m}\right.\\) | minor |  \\(\text{G}\\)–\\(\text{B}^♭\\)–\\(\text{D}\\)  
-\\(\left.\text{D}^{\circ}{}\right.\\) | diminished |  \\(\text{D}\\)–\\(\text{F}\\)–\\(\text{A}^♭\\)  
-\\(\left.\text{C}{+}\right.\\) | augmented |  \\(\text{C}\\)–\\(\text{E}\\)–\\(\text{G}^♯\\)  
-  
-Here is a musical example with lead-sheet symbols and guitar tablature. 
+_Cifra_ | _Qualidade do Acorde_ | _Notas do Acorde_
+---|---|---
+$\text{F}$ | maior |  $\text{F}$-$\text{A}$-$\text{C}$
+$\text{G}\text{m}$ | menor |  $\text{G}$-$\text{B}^♭$-$\text{D}$
+$\text{D}^{\circ}{}$ | diminuto |  $\text{D}$-$\text{F}$-$\text{A}^♭$
+$\text{C}{+}$ | aumentado |  $\text{C}$-$\text{E}$-$\text{G}^♯$
+
+Aqui esta um exemplo musical com cifras e tablatura de guitarra.
 
 ![](external/images/unit1/leadsheet-girl-on-fire-A.svg)
 
 ![](external/images/unit1/leadsheet-girl-on-fire-B.svg)
 
-Figura 6.2.1. Alicia Keys, Salaam Remi, Jeff Bhasker, Billy Squier, “Girl on Fire” (2012)
+Figura 6.2.1. Alicia Keys, Salaam Remi, Jeff Bhasker, Billy Squier, "Girl on Fire" (2012)
 
-As you can see in the example above, major tríades are represented by an uppercase letter (\\(\left.\text{A}\right.\\), \\(\left.\text{E}\right.\\), and \\(\left.\text{D}\right.\\)) while minor tríades are represented with the root in uppercase followed by a lowercase “m” (e.g., \\(\left.\text{F}^♯{}\text{m}\right.\\)). Diminished tríades are represented by including the diminished symbol (\\(\left.\text{}^{\circ}{}\right.\\)) after the acorde root (e.g., \\(\left.\text{C}^{\circ}{}\right.\\)) while augmented tríades are represented by including the augmented symbol after the root (\\(\left.\text{C}{+}\right.\\)).
+Como voce pode ver no exemplo acima, triades maiores sao representadas por uma letra maiuscula ($\text{A}$, $\text{E}$ e $\text{D}$) enquanto triades menores sao representadas com a fundamental em maiuscula seguida de um "m" minusculo (por exemplo, $\text{F}^♯{}\text{m}$). Triades diminutas sao representadas incluindo o simbolo de diminuto ($\text{}^{\circ}{}$) apos a fundamental do acorde (por exemplo, $\text{C}^{\circ}{}$) enquanto triades aumentadas sao representadas incluindo o simbolo de aumentado apos a fundamental ($\text{C}{+}$).

@@ -1,25 +1,25 @@
-##  Seção 32.4 Polychords
+##  Secao 32.4 Policordes
 
-A polychord typically consists of two tríades sounding simultaneously. A polychord could also consist of two seventh acordes, or a seventh acorde and tríade. Additionally, a polychord could conceivably consist of more than two tríades or seventh acordes, since the prefix “poly” means “many.” 
+Um policorde tipicamente consiste em duas triades soando simultaneamente. Um policorde tambem pode consistir em dois acordes de setima, ou um acorde de setima e uma triade. Alem disso, um policorde poderia concebivelmente consistir em mais de duas triades ou acordes de setima, ja que o prefixo "poli" significa "muitos".
 
-Perhaps the most famous polychord is the “Rite of Spring acorde,” an E♭\\(\left.\text{}^{7}\right.\\) acorde sounding over an F♭ major acorde, which occurs during the “Dance of the Adolescents.” 
+Talvez o policorde mais famoso seja o "acorde da Sagracão da Primavera", um acorde de $\text{}^{7}$ sobre Mi bemol soando sobre um acorde de Fa bemol maior, que ocorre durante a "Danca dos Adolescentes".
 
-![](external/images/unit12/polychord-rite-acorde.svg)
+![](external/images/unit12/polychord-rite-chord.svg)
 
-Figura 32.4.1. Stravinsky, Rite of Spring, “Dance of the Adolescents”
+Figura 32.4.1. Stravinsky, A Sagracao da Primavera, "Danca dos Adolescentes"
 
-Polychords are notated using a horizontal line between the acordes instead of a slash. (The slash was used for slash acordes (see [Subsection 6.3.1](InvertedTriads.html#SlashChords "Subsection 6.3.1: "Slash" Acordes").) 
+Policordes sao notados usando uma linha horizontal entre os acordes em vez de uma barra. (A barra era usada para acordes com barra (veja [Subsecao 6.3.1](InvertedTriads.html#SlashChords "Subsecao 6.3.1: Acordes com Barra")).)
 
 ![](external/images/unit12/polychord-how-to-notate.svg)
 
-Also nota that it is not necessary to specify the inversion of each of the acordes in the polychord. 
+Note tambem que nao e necessario especificar a inversao de cada um dos acordes no policorde.
 
-In th example below, Copland voices an A major acorde below an E major acorde. 
+No exemplo abaixo, Copland dispoe um acorde de La maior abaixo de um acorde de Mi maior.
 
 ![](external/images/unit12/polychord-app-spr-e-over-a.svg)
 
 Figura 32.4.2. Copland, Appalachian Spring
 
-In the example below, features chromatically ascending dominante seventh acordes in the left hand against a repeating three-acorde cycle of G–F–C in the right hand. 
+No exemplo abaixo, temos acordes de setima de dominante ascendentes cromaticamente na mao esquerda contra um ciclo repetitivo de tres acordes Sol-Fa-Do na mao direita.
 
-Figura 32.4.3. Stravinsky, Petrushka, Fourth Tableau: The Shrovetide Fair (Toward Evening)
+Figura 32.4.3. Stravinsky, Petrushka, Quarto Quadro: A Feira de Carnaval (Ao Entardecer)

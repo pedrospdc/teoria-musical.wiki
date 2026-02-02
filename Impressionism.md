@@ -1,60 +1,60 @@
-##  Seção 32.1 Impressionism
+##  Secao 32.1 Impressionismo
 
-Impressionism is associated with Claude Debussy and Maurice Ravel in France, Ottorino Respighi in Italy, Charles Tomlinson Griffes in America, and Frederick Delius in England. We will focus on just three techniques found in the music of Debussy and Ravel: (1) the use of modes, (2) the use of superior extensions above the 7th in acorde construction in tertian harmonies (9ths, 11ths, and 13ths, which we saw in the chapter on jazz), and (3) parallelism, also known as “planing.” 
+O impressionismo esta associado a Claude Debussy e Maurice Ravel na Franca, Ottorino Respighi na Italia, Charles Tomlinson Griffes nos Estados Unidos e Frederick Delius na Inglaterra. Focaremos em apenas tres tecnicas encontradas na musica de Debussy e Ravel: (1) o uso de modos, (2) o uso de extensoes superiores acima da setima na construcao de acordes em harmonias tercianas (nonas, decimas primeiras e decimas terceiras, que vimos no capitulo sobre jazz), e (3) paralelismo, tambem conhecido como "planing".
 
-  1. _Use of modes._ Composers such as Debussy and Ravel sometimes wrote in the church modes (Phrygian, Lydian, etc.—see [Scales](JazzScales.html#TableOfScales "Subsection 31.9.3: Tabela of Scales")) as an alternative to the heavily chromatic music of Richard Wagner (listen to the influential [Prelude to Act I](https://youtu.be/ghjz6D34HPQ) of Wagner’s Tristan und Isolde). 
+  1. _Uso de modos._ Compositores como Debussy e Ravel por vezes escreviam nos modos eclesiasticos (Frigio, Lidio, etc. -- veja [Escalas](JazzScales.html#TableOfScales "Subsecao 31.9.3: Tabela de Escalas")) como alternativa a musica altamente cromatica de Richard Wagner (ouca o influente [Preludio do Ato I](https://youtu.be/ghjz6D34HPQ) de Tristao e Isolda de Wagner).
 
-     1. The first movement of Debussy’s String Quartet in G minor, Op. 10, begins in Phrygian mode. Notice that the seventh acorde that occurs on the \\(\hat{5} \\) escala degree is half-diminished in Phrygian. (The penultimate acorde in this example is not in Phrygian mode.) 
+     1. O primeiro movimento do Quarteto de Cordas em Sol menor, Op. 10, de Debussy, comeca no modo Frigio. Observe que o acorde de setima que ocorre sobre o $\hat{5} $ grau da escala e meio-diminuto no modo Frigio. (O penultimo acorde neste exemplo nao esta no modo Frigio.)
 
 ![](external/images/unit12/impress-deb-strqt-phryg.svg)
 
-Figura 32.1.1. Debussy, String Quartet in G minor, Op. 10, I.
-     2. The second movement (“Danse profane”) of Debussy’s Danses begins in Lydian mode. 
+Figura 32.1.1. Debussy, Quarteto de Cordas em Sol menor, Op. 10, I.
+     2. O segundo movimento ("Danse profane") das Danses de Debussy comeca no modo Lidio.
 
 ![](external/images/unit12/impress-deb-danses-lydian.svg)
 
 Figura 32.1.2. Debussy, Danses, II. Danse profane
-     3. The first movement of Ravel’s Piano Trio Ravel begins in the Dorian mode. Notice that the penultimate acorde is outside of the mode. 
+     3. O primeiro movimento do Trio com Piano de Ravel comeca no modo Dorico. Observe que o penultimo acorde esta fora do modo.
 
 ![](external/images/unit12/impress-ravel-trio-dorian.svg)
 
-Figura 32.1.3. Ravel, Piano Trio, I.
-     4. At the end of the first movement of Ravel’s Piano Trio, Ravel transforms the theme by placing it in the Lydian mode. In this example, the final two acordes are outside of the Lydian mode. 
+Figura 32.1.3. Ravel, Trio com Piano, I.
+     4. No final do primeiro movimento do Trio com Piano de Ravel, Ravel transforma o tema colocando-o no modo Lidio. Neste exemplo, os dois ultimos acordes estao fora do modo Lidio.
 
 ![](external/images/unit12/impress-ravel-trio-lydian.svg)
 
-Figura 32.1.4. Ravel, Piano Trio, I.
-  2. _Use of superior extensions in chords_. Debussy and Ravel used acordes containing ninths, elevenths, and thirteenths, sometimes with chromatic alterations to those superior extensions. 
+Figura 32.1.4. Ravel, Trio com Piano, I.
+  2. _Uso de extensoes superiores nos acordes_. Debussy e Ravel utilizavam acordes contendo nonas, decimas primeiras e decimas terceiras, por vezes com alteracoes cromaticas dessas extensoes superiores.
 
-     1. In compasso 15 of Debussy’s “Clair de lune” from his Suite bergamasque, Debussy uses an \\(\left.\text{E}^♭{}\text{m}^{9}\right.\\) acorde with the 9th of the acorde in the melody. 
+     1. No compasso 15 de "Clair de lune" da Suite bergamasque de Debussy, Debussy utiliza um acorde de $\text{E}^♭{}\text{m}^{9}$ com a nona do acorde na melodia.
 
 ![](external/images/unit12/impress-deb-clair-de-lune.svg)
 
 Figura 32.1.5. Debussy, Suite bergamasque, III. Clair de lune
-     2. Bar 8 of Debussy’s “La Puerta del Vino” from Book II of his Preludes, contains a \\(\left.\text{D}^♭{}^{7}\right.\\) in the left hand with the notas in the right hand alternating between the ♯9 and the ♭9. 
+     2. O compasso 8 de "La Puerta del Vino" do Livro II dos Preludes de Debussy contem um $\text{D}^♭{}^{7}$ na mao esquerda com as notas na mao direita alternando entre a #9 e a b9.
 
 ![](external/images/unit12/impress-deb-puerta-1.svg)
 
-Figura 32.1.6. Debussy, Préludes, Book II, No. 3, La Puerto del Vino
-     3. In compasso 70 of the same piece, Debussy also includes the ♯11 in the right hand, in addition to the ♯9 and ♭9. 
+Figura 32.1.6. Debussy, Preludes, Livro II, No. 3, La Puerto del Vino
+     3. No compasso 70 da mesma peca, Debussy tambem inclui a #11 na mao direita, alem da #9 e b9.
 
 ![](external/images/unit12/impress-deb-puerta-2.svg)
 
-Figura 32.1.7. Debussy, Préludes, Book II, No. 3, La Puerto del Vino
-  3. _Use of parallelism_ (also known as “planing”). In contrast to the [prohibition against parallel fifths and octaves in traditional condução de vozes](ObjectionableParallels.html "Seção 26.3: Objectionable Parallels"), both Debussy and Ravel would take a acorde voicing and move all voices in parallel motion. 
+Figura 32.1.7. Debussy, Preludes, Livro II, No. 3, La Puerto del Vino
+  3. _Uso de paralelismo_ (tambem conhecido como "planing"). Em contraste com a [proibicao de quintas e oitavas paralelas na conducao de vozes tradicional](ObjectionableParallels.html "Secao 26.3: Paralelismos Indesejaveis"), tanto Debussy quanto Ravel tomavam uma disposicao de acorde e moviam todas as vozes em movimento paralelo.
 
-     1. In Pavane pour une infante défunte, Ravel writes dominante 9th acordes in parallel motion in compasso 27. 
+     1. Em Pavane pour une infante defunte, Ravel escreve acordes de nona de dominante em movimento paralelo no compasso 27.
 
 ![](external/images/unit12/impress-ravel-pavane.svg)
 
-Figura 32.1.8. Ravel, Pavane pour une infante défunte
-     2. At 5 compassos after rehearsal number 5 in Prelude to the Afternoon of a Faun, Debussy writes chromatically ascending dominante seventh acordes. 
+Figura 32.1.8. Ravel, Pavane pour une infante defunte
+     2. A 5 compassos apos o numero de ensaio 5 no Prelude a l'apres-midi d'un faune, Debussy escreve acordes de setima de dominante ascendentes cromaticamente.
 
 ![](external/images/unit12/impress-deb-faun-parallel.svg)
 
-Figura 32.1.9. Debussy, Prelude to the Afternoon of a Faun
-     3. At 4 compassos after rehearsal number 2 in the same piece, Debussy moves seventh acordes in parallel motion. Notice that the acordes are not all of the same quality. 
+Figura 32.1.9. Debussy, Prelude a l'apres-midi d'un faune
+     3. A 4 compassos apos o numero de ensaio 2 na mesma peca, Debussy move acordes de setima em movimento paralelo. Observe que os acordes nao sao todos da mesma qualidade.
 
 ![](external/images/unit12/impress-deb-faun-parallel-2.svg)
 
-Figura 32.1.10. Debussy, Prelude to the Afternoon of a Faun
+Figura 32.1.10. Debussy, Prelude a l'apres-midi d'un faune

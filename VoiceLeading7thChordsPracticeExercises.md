@@ -1,35 +1,35 @@
-##  Exercises 27.6 Exercícios Práticos
+##  Exercicios 27.6 Exercicios Praticos
 
 ### 1.
 
-Voice lead each \\(\left.\text{V}^{7}\right.\\) acorde to the tônica using either “strict” or “free” resolution as indicated by the terms incomplete (“inc.”) and complete (“comp.”). Include armaduras de clave. 
+Conduza as vozes de cada acorde $\text{V}^{7}$ para a tonica usando resolucao "estrita" ou "livre" conforme indicado pelos termos incompleto ("inc.") e completo ("comp."). Inclua as armaduras de clave.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-7ths-V7-I.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-7ths-V7-I-ANSWER.svg)
 
 ### 2.
 
-Voice lead this circle of fifths progressão involving root position seventh acordes. Include the armadura de clave and analyze the figured bass symbols in order to place Roman numerals in the blanks below the pauta. 
+Conduza as vozes nesta progressao de ciclo de quintas envolvendo acordes de setima em posicao fundamental. Inclua a armadura de clave e analise os simbolos de baixo cifrado para colocar algarismos romanos nos espacos abaixo da pauta.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-7ths-circ-in-b.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-7ths-circ-in-b-ANSWER.svg)
 
 ### 3.
 
-Voice lead this circle of fifths progressão involving inverted seventh acordes. 
+Conduza as vozes nesta progressao de ciclo de quintas envolvendo acordes de setima invertidos.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-7ths-circ-in-G-inverted.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit8/PRAC-EXER-voiceleading-7ths-circ-in-G-inverted-ANSWER.svg)
 
-Click [here to download the homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_42.pdf)
+Clique [aqui para baixar a tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_42.pdf)
 
-Click [here to download the Unit 8 Practice Test.](http://musictheory.pugetsound.edu/hw/MT21C_Unit_8_Practice_Test.pdf)
+Clique [aqui para baixar o Simulado da Unidade 8.](http://musictheory.pugetsound.edu/hw/MT21C_Unit_8_Practice_Test.pdf)

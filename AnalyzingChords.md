@@ -1,51 +1,51 @@
-##  Seção 6.4 Analyzing Acordes
+##  Secao 6.4 Analisando Acordes
 
-When a three-nota acorde is represented by four or more notas (some of which are duplicates of the original three notas) and spread out across a grand pauta, we can arrive at a lead-sheet symbol by answering three questions: 
+Quando um acorde de tres notas e representado por quatro ou mais notas (algumas das quais sao duplicatas das tres notas originais) e distribuido ao longo de uma pauta dupla, podemos chegar a uma cifra respondendo a tres perguntas:
 
-  1. What is the root of the acorde? 
+  1. Qual e a fundamental do acorde?
 
-  2. What is the quality of the acorde (i.e., is the acorde major, minor, diminished, or augmented)? 
+  2. Qual e a qualidade do acorde (ou seja, o acorde e maior, menor, diminuto ou aumentado)?
 
-  3. What is the bass nota (i.e., is the acorde inverted)? 
+  3. Qual e a nota do baixo (ou seja, o acorde esta invertido)?
 
-To determine the root of the acorde, write all the notas only on the lines of the pauta em clave de sol (you may need to use ledger lines). 
+Para determinar a fundamental do acorde, escreva todas as notas apenas nas linhas da pauta em clave de sol (voce pode precisar usar linhas suplementares).
 
-![](external/images/unit1/tríades-analyzing-stacking-on-lines.svg)
+![](external/images/unit1/triads-analyzing-stacking-on-lines.svg)
 
-You could also choose to write all the notas only on the spaces in a pauta. 
+Voce tambem pode optar por escrever todas as notas apenas nos espacos da pauta.
 
-![](external/images/unit1/tríades-analyzing-stacking-on-spaces.svg)
+![](external/images/unit1/triads-analyzing-stacking-on-spaces.svg)
 
-The bottom nota is the root when the acorde is stacked as a tríade. In this case, the root is \\(\text{D}\\). 
+A nota inferior e a fundamental quando o acorde esta empilhado como uma triade. Neste caso, a fundamental e $\text{D}$.
 
-Next, determine the quality of the tríade (major, minor, diminished, or augmented) by analyzing if there is a M3 or m3 from the root to the 3rd, and if there is a M3 or m3 from the 3rd to 5th. 
+Em seguida, determine a qualidade da triade (maior, menor, diminuta ou aumentada) analisando se ha uma M3 ou m3 da fundamental a terca, e se ha uma M3 ou m3 da terca a quinta.
 
-![](external/images/unit1/tríades-analyzing-3rd-from-D-to-F.svg)
+![](external/images/unit1/triads-analyzing-3rd-from-D-to-F.svg)
 
-![](external/images/unit1/tríades-analyzing-3rd-from-F-to-A.svg)
+![](external/images/unit1/triads-analyzing-3rd-from-F-to-A.svg)
 
-Since there is a m3 (3 half steps) from \\(\text{D}\\) to \\(\text{F}\\) and a M3 (4 half steps) from \\(\text{F}\\) to \\(\text{A}\\), the tríade is minor. 
+Como ha uma m3 (3 semitons) de $\text{D}$ a $\text{F}$ e uma M3 (4 semitons) de $\text{F}$ a $\text{A}$, a triade e menor.
 
-Finally, determine if the acorde is inverted by checking to see if a nota other than the root is the lowest nota. Since the bass nota (lowest nota) is the root \\(\text{D}\\), the acorde is not inverted. The acorde is in root position, so the lead-sheet symbol is \\(\left.\text{D}\text{m}\right.\\). 
+Por fim, determine se o acorde esta invertido verificando se uma nota diferente da fundamental e a nota mais grave. Como a nota do baixo (nota mais grave) e a fundamental $\text{D}$, o acorde nao esta invertido. O acorde esta em posicao fundamental, portanto a cifra e $\text{D}\text{m}$.
 
-Now, try the process again. 
+Agora, tente o processo novamente.
 
-![](external/images/unit1/tríades-analyzing-2nd-acorde-to-try.svg)
+![](external/images/unit1/triads-analyzing-2nd-chord-to-try.svg)
 
-On scratch paper, stack the notas only on lines in the treble clave to determine the root. 
+Em um rascunho, empilhe as notas apenas nas linhas da clave de sol para determinar a fundamental.
 
-![](external/images/unit1/tríades-analyzing-2nd-acorde-stacked.svg)
+![](external/images/unit1/triads-analyzing-2nd-chord-stacked.svg)
 
-The root is \\(\text{E}\\). 
+A fundamental e $\text{E}$.
 
-Analyze the quality of the tríade by measuring from \\(\text{E}\\) to \\(\text{G}\\) and from \\(\text{G}\\) to \\(\text{B}^♭\\). 
+Analise a qualidade da triade medindo de $\text{E}$ a $\text{G}$ e de $\text{G}$ a $\text{B}^♭$.
 
-![](external/images/unit1/tríades-analyzing-2nd-acorde-on-piano.svg)
+![](external/images/unit1/triads-analyzing-2nd-chord-on-piano.svg)
 
-It is an \\(\text{E}\\) diminished tríade (\\(\left.\text{E}^{\circ}{}\right.\\)). 
+E uma triade diminuta de $\text{E}$ ($\text{E}^{\circ}{}$).
 
-Finally, determine if the acorde is inverted. Is the root (\\(\text{E}\\)) the lowest nota? 
+Por fim, determine se o acorde esta invertido. A fundamental ($\text{E}$) e a nota mais grave?
 
-![](external/images/unit1/tríades-analyzing-2nd-acorde-to-try.svg)
+![](external/images/unit1/triads-analyzing-2nd-chord-to-try.svg)
 
-Since the lowest nota is \\(\text{G}\\), the acorde is inverted. Our lead-sheet symbol is \\(\left.\text{E}^{\circ}{}\middle/\text{G}\right.\\), which means we have an \\(\left.\text{E}^{\circ}{}\right.\\) acorde with a \\(\text{G}\\) in the bass.
+Como a nota mais grave e $\text{G}$, o acorde esta invertido. Nossa cifra e $\text{E}^{\circ}{}/\text{G}$, o que significa que temos um acorde $\text{E}^{\circ}{}$ com $\text{G}$ no baixo.

@@ -1,15 +1,15 @@
-##  Seção 31.5 How to Write Jazz Acordes
+##  Secao 31.5 Como Escrever Acordes de Jazz
 
-To write a jazz acorde after being given a lead-sheet symbol, begin with all of the major notas up to the 13th. 
+Para escrever um acorde de jazz a partir de uma cifra, comece com todas as notas maiores ate a 13a.
 
-Let’s work through this with the following label: Dm\\(\left.\text{}{\Delta}\right.\\)11\. 
+Vamos trabalhar isso com a seguinte cifra: Dm$\text{}{\Delta}$11\.
 
-Dm means D–F–A. The \\(\left.\text{}{\Delta}\right.\\)11 means there is a major 7th, regular 9th, and regular 11th, not that there is a major 11th. Remember, D11 would mean a D7 acorde with the 9 and 11 (all acorde members up to the 11th—D, F♯, A, C, E, G). D\\(\left.\text{}{\Delta}\right.\\)11 would mean a D\\(\left.\text{}{\Delta}\right.\\)7 acorde with all members up to the 11 (D, F♯, A, C♯, E, G). 
+Dm significa Re--Fa--La. O $\text{}{\Delta}$11 significa que ha uma setima maior, nona regular e decima primeira regular, nao uma decima primeira maior. Lembre-se, D11 significaria um acorde D7 com a 9 e a 11 (todos os membros do acorde ate a 11a -- Re, Fa♯, La, Do, Mi, Sol). D$\text{}{\Delta}$11 significaria um acorde D$\text{}{\Delta}$7 com todos os membros ate a 11 (Re, Fa♯, La, Do♯, Mi, Sol).
 
-![](external/images/unit11/jazz-acorde-writing-dmM11.svg)
+![](external/images/unit11/jazz-chord-writing-dmM11.svg)
 
-Let’s try this with another acorde: E7\\(\left.\text{}\left(\begin{smallmatrix}\text{♯11}\\\\\text{♯9}\\\\\text{♯5}\end{smallmatrix}\right)\right.\\). 
+Vamos tentar com outro acorde: E7$\text{}\left(\begin{smallmatrix}\text{♯11}\\\\\text{♯9}\\\\\text{♯5}\end{smallmatrix}\right)$.
 
-E7 means we have E–G♯–B–D. When we look at the altered notas, we see ♯5, so we add a B♯, then change it to a C♮ because that agrees chromatically with the 7th, D. When we add ♯9, we add F𝄪, which looks overly complicated, so we enharmonically respell it as G♮, which agrees chromatically with the D (7th) and C (♯5). The ♯11 can be an A♯, an augmented 2nd above the G (the ♯9), or we can respell it as a B♭. Both A♯ and B♭ are acceptable, although the superior notas of D–G–B♭ form a G minor tríade and therefore are easy to sightread. 
+E7 significa que temos Mi--Sol♯--Si--Re. Ao olhar as notas alteradas, vemos ♯5, entao adicionamos Si♯, e depois mudamos para Do♮ porque concorda cromaticamente com a 7a, Re. Ao adicionar ♯9, adicionamos Fa𝄪, que parece excessivamente complicado, entao reescrevemos enarmonicamente como Sol♮, que concorda cromaticamente com o Re (7a) e o Do (♯5). A ♯11 pode ser um La♯, uma 2a aumentada acima do Sol (a ♯9), ou podemos reescreve-la como Sib. Tanto La♯ quanto Sib sao aceitaveis, embora as notas superiores Re--Sol--Sib formem uma triade de Sol menor e, portanto, sejam faceis de ler a primeira vista.
 
-![](external/images/unit11/jazz-acorde-writing-E7alt.svg)
+![](external/images/unit11/jazz-chord-writing-E7alt.svg)

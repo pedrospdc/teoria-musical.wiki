@@ -1,73 +1,73 @@
-##  Seção 19.1 Mode Mixture
+##  Secao 19.1 Mistura de Modos
 
-Mode mixture typically consists of borrowing acordes from the parallel minor during a passage in a major key. “Borrowed acordes” refers to borrowing acordes from minor and is synonymous with mode mixture. In the examples that follow, notice the lowered chromaticisms—♭\\(\hat{6} \\) is most common but ♭\\(\hat{3} \\) and ♭\\(\hat{7} \\) also occur in borrowed acordes. 
+A mistura de modos consiste tipicamente em emprestar acordes do modo menor paralelo durante uma passagem em tonalidade maior. "Acordes emprestados" refere-se ao emprestimo de acordes do modo menor e e sinonimo de mistura de modos. Nos exemplos a seguir, observe os cromatismos descendentes -- $\flat\hat{6} $ e o mais comum, mas $\flat\hat{3} $ e $\flat\hat{7} $ tambem ocorrem em acordes emprestados.
 
 ![](external/images/unit4/mode-mix-blackbird.svg)
 
-Figura 19.1.1. Lennon-McCartney, “Blackbird” (1968)
+Figura 19.1.1. Lennon-McCartney, "Blackbird" (1968)
 
-Notice the emotional effect of switching to the minor mode. 
+Observe o efeito emocional da mudanca para o modo menor.
 
-A famous example that progresses from the major \\(\left.\text{I}\right.\\) acorde immediately to the minor \\(\left.\text{i}\right.\\) acorde is Richard Strauss’s Also Sprach Zarathustra. 
+Um exemplo famoso que progride do acorde maior $\text{I}$ diretamente para o acorde menor $\text{i}$ e Assim Falou Zaratustra de Richard Strauss.
 
 ![](external/images/unit4/mode-mix-also-sprach-1.svg)
 
-Figura 19.1.2. Richard Strauss, Also Sprach Zarathustra, Op.30 (1896)
+Figura 19.1.2. Richard Strauss, Assim Falou Zaratustra, Op.30 (1896)
 
-Later during the opening of Also Sprach Zarathustra, another borrowed acorde occurs. 
+Mais adiante na abertura de Assim Falou Zaratustra, outro acorde emprestado aparece.
 
 ![](external/images/unit4/mode-mix-also-sprach-2.svg)
 
-Figura 19.1.3. Richard Strauss, Also Sprach Zarathustra, Op.30 (1896)
+Figura 19.1.3. Richard Strauss, Assim Falou Zaratustra, Op.30 (1896)
 
-The next three examples have the padrão \\(\hat{1} \\)–♭\\(\hat{7} \\)–\\(\hat{6} \\)–♭\\(\hat{6} \\) in the bass line. 
+Os tres exemplos seguintes possuem o padrao $\hat{1} $--$\flat\hat{7} $--$\hat{6} $--$\flat\hat{6} $ na linha do baixo.
 
 ![](external/images/unit4/mode-mix-beautiful.svg)
 
-Figura 19.1.4. Linda Perry, “Beautiful” (2002)
+Figura 19.1.4. Linda Perry, "Beautiful" (2002)
 
 ![](external/images/unit4/mode-mix-three-dog-night.svg)
 
-Figura 19.1.5. Hoyt Axton, “Joy to the World” (1970)
+Figura 19.1.5. Hoyt Axton, "Joy to the World" (1970)
 
-This same bass line can be found (in the same harmonic ritmo) in “Part of Your World.” 
+Essa mesma linha de baixo pode ser encontrada (no mesmo ritmo harmonico) em "Part of Your World."
 
-Figura 19.1.6. Howard Ashman and Alan Menken, The Little Mermaid, “Part of Your World” (1989)
+Figura 19.1.6. Howard Ashman e Alan Menken, A Pequena Sereia, "Part of Your World" (1989)
 
-In the next example by Radiohead, the \\(\left.\text{iv}\right.\\) acorde (borrowed from minor) is preceded by the major \\(\left.\text{IV}\right.\\) acorde. 
+No proximo exemplo do Radiohead, o acorde $\text{iv}$ (emprestado do modo menor) e precedido pelo acorde maior $\text{IV}$.
 
 ![](external/images/unit4/mode-mix-creep.svg)
 
-Figura 19.1.7. Thom Yorke, Jonny Greenwood, Colin Greenwood, Ed O’Brien, Philip Selway, Albert Hammond, and Mike Hazlewood, “Creep” (1992)
+Figura 19.1.7. Thom Yorke, Jonny Greenwood, Colin Greenwood, Ed O'Brien, Philip Selway, Albert Hammond e Mike Hazlewood, "Creep" (1992)
 
-Mode mixture is also found in the music of the band Nirvana. 
+A mistura de modos tambem e encontrada na musica da banda Nirvana.
 
 ![](external/images/unit4/mode-mix-lithium.svg)
 
-Figura 19.1.8. Kurt Cobain, “Lithium” (1992)
+Figura 19.1.8. Kurt Cobain, "Lithium" (1992)
 
-In the example above for “Lithium,” the Roman numerals are analyzed as tríades instead of “5” acordes because the third of the acorde is either implied or occurs in the voice part (not shown). 
+No exemplo acima de "Lithium", os algarismos romanos sao analisados como triades em vez de acordes "5" porque a terca do acorde esta implicita ou ocorre na parte vocal (nao mostrada).
 
-In the next example from the third movement Brahms’s Third Symphony, the \\(\left.\text{I}\right.\\) acorde alternates twice with a borrowed acorde. There are three flats in the armadura de clave because this movement began in C minor, but this section occurs later in the movement and is in C major. 
+No proximo exemplo, do terceiro movimento da Terceira Sinfonia de Brahms, o acorde $\text{I}$ alterna duas vezes com um acorde emprestado. Ha tres bemois na armadura de clave porque este movimento comecou em Do menor, mas esta secao ocorre mais adiante no movimento e esta em Do maior.
 
 ![](external/images/unit4/mode-mix-brahms-3-iii.svg)
 
-Figura 19.1.9. Johannes Brahms, Symphony No. 3 in F major, Op. 90, III. Poco Allegretto (1883)
+Figura 19.1.9. Johannes Brahms, Sinfonia No. 3 em Fa maior, Op. 90, III. Poco Allegretto (1883)
 
-A similar alternation between the \\(\left.\text{I}\right.\\) acorde and a borrowed acorde (♭\\(\left.\text{VII}^{7}\right.\\)) happens in “Inchworm,” from the movie Hans Christian Andersen. Notice the special quality of the borrowed ♭\\(\hat{6} \\) in the superior melody. 
+Uma alternancia semelhante entre o acorde $\text{I}$ e um acorde emprestado ($\flat\text{VII}^{7}$) ocorre em "Inchworm", do filme Hans Christian Andersen. Observe a qualidade especial do $\flat\hat{6} $ emprestado na melodia superior.
 
 ![](external/images/unit4/mode-mix-inchworm.svg)
 
-Figura 19.1.10. Frank Loesser, Hans Christian Andersen, “Inchworm” (1952)
+Figura 19.1.10. Frank Loesser, Hans Christian Andersen, "Inchworm" (1952)
 
-A famous example of mode mixture occurs in the “Waltz of the Flowers” from Tchaikovsky’s Nutcracker. 
+Um exemplo famoso de mistura de modos ocorre na "Valsa das Flores" do Quebra-Nozes de Tchaikovsky.
 
 ![](external/images/unit4/mode-mix-waltz-of-the-flowers.svg)
 
-Figura 19.1.11. Tchaikovsky, Nutcracker, “Waltz of the Flowers” (1892)
+Figura 19.1.11. Tchaikovsky, O Quebra-Nozes, "Valsa das Flores" (1892)
 
-A similar melody occurs in “One Day I’ll Fly Away,” which, though it has a different harmonization, still uses mode mixture. 
+Uma melodia semelhante ocorre em "One Day I'll Fly Away", que, embora tenha uma harmonizacao diferente, ainda utiliza mistura de modos.
 
 ![](external/images/unit4/mode-mix-one-day-ill-fly.svg)
 
-Figura 19.1.12. Joe Sample and Will Jennings, “One Day I’ll Fly Away” (1980)
+Figura 19.1.12. Joe Sample e Will Jennings, "One Day I'll Fly Away" (1980)

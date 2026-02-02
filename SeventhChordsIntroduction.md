@@ -1,27 +1,27 @@
-##  Seção 8.1 Introduction to Seventh Acordes
+##  Secao 8.1 Introducao aos Acordes de Setima
 
-A seventh acorde adds to a tríade another nota a third higher than the fifth. Acordes, being built in thirds, have members that are odd numbers—third, fifth, seventh, and we will eventually discuss extensions of the ninth, eleventh, and thirteenth. The fifteenth would be the double oitava, so acordes only extend as high as the thirteenth. 
+Um acorde de setima adiciona a uma triade mais uma nota uma terca acima da quinta. Os acordes, sendo construidos em tercas, possuem membros que sao numeros impares -- terca, quinta, setima, e eventualmente discutiremos as extensoes de nona, decima primeira e decima terceira. A decima quinta seria a oitava dupla, portanto os acordes se estendem apenas ate a decima terceira.
 
-![Example showing acordes built in 3rds up to the 13th](external/images/unit2/7th-acordes-basic-intro.svg)
+![Exemplo mostrando acordes construidos em tercas ate a 13a](external/images/unit2/7th-chords-basic-intro.svg)
 
-In classical and popular music, there are five types of seventh acordes commonly encountered:
+Na musica classica e popular, existem cinco tipos de acordes de setima comumente encontrados:
 
-  * the major seventh acorde 
+  * o acorde de setima maior
 
-  * the major-minor seventh acorde (also known as a dominante seventh acorde) 
+  * o acorde de setima maior-menor (tambem conhecido como acorde de setima da dominante)
 
-  * the minor seventh acorde 
+  * o acorde de setima menor
 
-  * the half-diminished seventh acorde 
+  * o acorde de setima meio-diminuto
 
-  * the fully-diminished seventh acorde (often called diminished seventh acorde) 
+  * o acorde de setima diminuta (frequentemente chamado de acorde de setima diminuta)
 
-![All five types of seventh acordes, with their abbreviated labels](external/images/unit2/7th-acordes-all-five-types.svg)
+![Todos os cinco tipos de acordes de setima, com suas abreviacoes](external/images/unit2/7th-chords-all-five-types.svg)
 
 Figura 8.1.1.
 
-Another way to differentiate between the five types of seventh acordes is by learning how the thirds are stacked in each one. 
+Outra forma de diferenciar os cinco tipos de acordes de setima e aprendendo como as tercas sao empilhadas em cada um.
 
-![All five types of seventh acordes, shown with the types of thirds in each acorde](external/images/unit2/7th-acordes-stacking-of-3rds.svg)
+![Todos os cinco tipos de acordes de setima, mostrando os tipos de tercas em cada acorde](external/images/unit2/7th-chords-stacking-of-3rds.svg)
 
-In later chapters we will discuss other seventh acordes built on augmented tríades and minor tríades.
+Em capitulos posteriores discutiremos outros acordes de setima construidos sobre triades aumentadas e triades menores.

@@ -1,7 +1,7 @@
-## Music Theory for the 21st-Century Classroom
+## Teoria Musical para a Sala de Aula do Seculo XXI
 
 Robert Hutchinson
 
 University of Puget Sound
 
-September 1, 2025
+1 de setembro de 2025

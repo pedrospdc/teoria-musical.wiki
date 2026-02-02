@@ -1,13 +1,13 @@
-##  Seção 26.12 Summary of Doubling Rules for Tríades
+##  Secao 26.12 Resumo das Regras de Dobramento para Triades
 
-To generalize, here are the doubling rules for condução de vozes tríades in root position, first inversion, and second inversion: 
+Para generalizar, aqui estao as regras de dobramento para conducao de vozes com triades em posicao fundamental, primeira inversao e segunda inversao:
 
-  * Root Position Acordes: DOUBLE THE BASS 
+  * Acordes em Posicao Fundamental: DOBRE O BAIXO
 
-  * First-Inversion Acordes: DO NOT DOUBLE THE BASS
+  * Acordes em Primeira Inversao: NAO DOBRE O BAIXO
 
-    * Exception: \\(\left.\text{vii}^{\circ}{}^{6}\right.\\)and \\(\left.\text{ii}^{\circ}{}^{6}\right.\\): DOUBLE THE BASS 
+    * Excecao: $\text{vii}^{\circ}{}^{6}$ e $\text{ii}^{\circ}{}^{6}$: DOBRE O BAIXO
 
-    * Exception: Consecutive first inversion acordes—alternate between DOUBLE THE BASS and DO NOT DOUBLE THE BASS 
+    * Excecao: Acordes consecutivos em primeira inversao — alterne entre DOBRAR O BAIXO e NAO DOBRAR O BAIXO
 
-  * Second-Inversion Acordes: DOUBLE THE BASS
+  * Acordes em Segunda Inversao: DOBRE O BAIXO

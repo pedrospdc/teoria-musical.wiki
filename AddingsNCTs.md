@@ -1,89 +1,89 @@
-##  Seção 28.3 Adding Non-Acorde Tones to a Acorde Progressão
+##  Secao 28.3 Adicionando Notas Estranhas a uma Progressao de Acordes
 
-Here are ideas for how to add non-acorde tones (or “embellishments”) to one of the voice parts of an SATB acorde progressão. 
+Aqui estao ideias de como adicionar notas estranhas (ou "ornamentacoes") a uma das vozes de uma progressao de acordes em SATB.
 
-  1. Repeated nota: add superior or inferior neighbor 
+  1. Nota repetida: adicione uma bordadura superior ou inferior
 
-![](external/images/unit9/vl-nct-adding-nct-repeated-nota.svg)
+![](external/images/unit9/vl-nct-adding-nct-repeated-note.svg)
 
 Figura 28.3.1.
-  2. Step down:
+  2. Grau conjunto descendente:
 
-     1. Add a [suspension](Suspension.html#sus-all-numbers "Figura 10.9.2") by delaying the resolution of the nota 
+     1. Adicione uma suspensao atrasando a resolucao da nota
 
 ![](external/images/unit9/vl-nct-adding-nct-step-down-sus.svg)
 
 Figura 28.3.2.
-     2. Add an escape tone by moving by step in the opposite direction of the original stepwise movement, then leap 
+     2. Adicione uma escapada movendo-se por grau conjunto na direcao oposta ao movimento original, e depois salte
 
 ![](external/images/unit9/vl-nct-adding-nct-step-down-esc.svg)
 
 Figura 28.3.3.
-     3. Add a double neighbor 
+     3. Adicione uma bordadura dupla
 
 ![](external/images/unit9/vl-nct-adding-nct-step-down-dn.svg)
 
 Figura 28.3.4.
-     4. Add a chromatic passing tone 
+     4. Adicione uma nota de passagem cromatica
 
 ![](external/images/unit9/vl-nct-adding-nct-step-down-chro-p.svg)
 
 Figura 28.3.5.
-     5. Add an anticipation 
+     5. Adicione uma antecipacao
 
 ![](external/images/unit9/vl-nct-adding-nct-step-down-ant.svg)
 
 Figura 28.3.6.
 
-  3. Step up:
+  3. Grau conjunto ascendente:
 
-     1. Add a chromatic passing tone 
+     1. Adicione uma nota de passagem cromatica
 
 ![](external/images/unit9/vl-nct-adding-nct-step-up-chro-p.svg)
 
 Figura 28.3.7.
-     2. Add an anticipation 
+     2. Adicione uma antecipacao
 
 ![](external/images/unit9/vl-nct-adding-nct-step-up-ant.svg)
 
 Figura 28.3.8.
-     3. Add an appoggiatura by leaping one step beyond the nota of resolution, placing the appogiatura on the beat, displacing the nota of resolution to occur after the beat 
+     3. Adicione uma apojatura saltando um grau alem da nota de resolucao, colocando a apojatura no tempo forte e deslocando a nota de resolucao para apos o tempo
 
 ![](external/images/unit9/vl-nct-adding-nct-step-up-app.svg)
 
 Figura 28.3.9.
-     4. Add a double neighbor 
+     4. Adicione uma bordadura dupla
 
 ![](external/images/unit9/vl-nct-adding-nct-step-up-dn.svg)
 
 Figura 28.3.10.
-     5. Add retardation by delaying resolution of the nota (rarely used) 
+     5. Adicione uma retardacao atrasando a resolucao da nota (raramente utilizada)
 
 ![](external/images/unit9/vl-nct-adding-nct-step-up-ret.svg)
 
 Figura 28.3.11.
 
-  4. Leap of 3rd:
+  4. Salto de 3a:
 
-     1. Fill in the 3rd with a passing tone 
+     1. Preencha a 3a com uma nota de passagem
 
 ![](external/images/unit9/vl-nct-adding-nct-3rd-down-p.svg)
 
 Figura 28.3.12.
-     2. Add an appoggiatura by leaping one step beyond the nota of resolution, placing the appogiatura on the beat, displacing the nota of resolution to occur after the beat 
+     2. Adicione uma apojatura saltando um grau alem da nota de resolucao, colocando a apojatura no tempo forte e deslocando a nota de resolucao para apos o tempo
 
 ![](external/images/unit9/vl-nct-adding-nct-3rd-up-app.svg)
 
 Figura 28.3.13.
 
-  5. Leaps of 4th or larger: do not embellish (for now) 
+  5. Saltos de 4a ou maiores: nao ornamente (por enquanto)
 
-Here is a basic framework with all possibilities labeled. 
+Aqui esta um esquema basico com todas as possibilidades indicadas.
 
 ![](external/images/unit2/NCT-writing-bare-version.svg)
 
-Here is one possible solution: 
+Aqui esta uma possivel solucao:
 
 ![](external/images/unit2/NCT-writing-embellishing-version.svg)
 
-Notice that, when non-acorde tones are added to different voices on the same beat, consonant intervalos (3rds, 5ths, 6ths, or 8ves) are made. If consonant intervalos can’t be made, the voices are staggered rhythmically (as occurs on beats 3 and 4 in compasso one of the example above).
+Observe que, quando notas estranhas sao adicionadas a vozes diferentes no mesmo tempo, intervalos consonantes (3as, 5as, 6as ou 8as) sao formados. Se intervalos consonantes nao puderem ser formados, as vozes sao defasadas ritmicamente (como ocorre nos tempos 3 e 4 do primeiro compasso do exemplo acima).

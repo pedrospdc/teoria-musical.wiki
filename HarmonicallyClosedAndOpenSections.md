@@ -1,11 +1,11 @@
-##  Seção 12.5 Harmonically Closed and Open Sections
+##  Secao 12.5 Secoes Harmonicamente Fechadas e Abertas
 
-A harmonically closed section ends on the tônica acorde (\\(\left.\text{I}\right.\\)). A harmonically open section typically ends on a non–tônica acorde like \\(\left.\text{V}\right.\\), but could also end on \\(\left.\text{IV}\right.\\). 
+Uma secao harmonicamente fechada termina no acorde de tonica ($\text{I}$). Uma secao harmonicamente aberta tipicamente termina em um acorde que nao e a tonica, como $\text{V}$, mas tambem pode terminar em $\text{IV}$.
 
-In an AABA form, the A sections are usually harmonically closed, ending on \\(\left.\text{I}\right.\\), and the B section (or bridge) is usually harmonically open, ending on \\(\left.\text{V}\right.\\). 
+Na forma AABA, as secoes A geralmente sao harmonicamente fechadas, terminando em $\text{I}$, e a secao B (ou ponte) e geralmente harmonicamente aberta, terminando em $\text{V}$.
 
-In verse-chorus form, sections that leads into the chorus (verse, pre-chorus, and bridge) are usually harmonically open, while choruses can be harmonically closed or open. 
+Na forma verso-refrao, secoes que conduzem ao refrao (verso, pre-refrao e ponte) sao geralmente harmonicamente abertas, enquanto refroes podem ser harmonicamente fechados ou abertos.
 
-If you compose a piece in AABA or verse-chorus form, placing harmonically open and closed sections appropriately is important to the flow of the music. 
+Se voce compuser uma peca na forma AABA ou verso-refrao, posicionar secoes harmonicamente abertas e fechadas de maneira adequada e importante para a fluidez da musica.
 
-For example, the verse and bridge on “We Are the World” are harmonically open (ending on \\(\left.\text{V}\right.\\)) while the chorus is harmonically closed (ending on the tônica acorde, \\(\left.\text{I}\right.\\)).
+Por exemplo, o verso e a ponte de "We Are the World" sao harmonicamente abertos (terminando em $\text{V}$), enquanto o refrao e harmonicamente fechado (terminando no acorde de tonica, $\text{I}$).

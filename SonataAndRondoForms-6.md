@@ -1,11 +1,11 @@
-##  Seção 25.5 Standard Forms in a Multimovement Classical Piece
+##  Secao 25.5 Formas Padrao em uma Peca Classica de Varios Movimentos
 
-Below are the forms commonly encountered in the various movements of Classical symphonies, string quartets, and sonatas. 
+Abaixo estao as formas comumente encontradas nos diversos movimentos de sinfonias, quartetos de cordas e sonatas do periodo Classico.
 
-  1. First movement: Sonata form 
+  1. Primeiro movimento: Forma sonata
 
-  2. Second movement: Ternary form (ABA), sonatina form, or five-part rondo 
+  2. Segundo movimento: Forma ternaria (ABA), forma sonatina ou rondo de cinco partes
 
-  3. Third movement: Minuet and Trio (Compound Ternary) 
+  3. Terceiro movimento: Minueto e Trio (Ternaria Composta)
 
-  4. Fourth movement: Rondo form, sonata form, or sonata rondo form
+  4. Quarto movimento: Forma rondo, forma sonata ou forma sonata-rondo

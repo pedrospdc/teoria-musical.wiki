@@ -1,33 +1,33 @@
-##  Seção 33.4 Intervalo Vector
+##  Secao 33.4 Vetor Intervalar
 
-An intervalo vector (also known as “Intervalo Class Content”) is a list of every possible intervalo occurring in a altura-class set. Calculating an intervalo vector is rather straightforward. First, after determing normal form, compasso from the first nota to all the other notas. Second, compasso from the second nota to all higher notas (not back or down to the first nota). Continue measuring from each successive nota to the notas following and you will have completed the intervalo vector. 
+Um vetor intervalar (tambem conhecido como "Conteudo de Classes Intervalicas") e uma lista de todos os intervalos possiveis que ocorrem em um conjunto de classes de altura. Calcular um vetor intervalar e bastante direto. Primeiro, apos determinar a forma normal, meca da primeira nota a todas as outras notas. Segundo, meca da segunda nota a todas as notas superiores (nao de volta ou para baixo ate a primeira nota). Continue medindo de cada nota sucessiva ate as notas seguintes e voce tera completado o vetor intervalar.
 
-Before demonstrating this, it is important to discuss the term “intervalo class.” An intervalo class (abbreviated “ic”) is the shortest distância between two notas measured in semitones. In the example below, C up to A is a major 6th. However, the shortest distância between C and A (compasso downward) is a minor 3rd. Therefore, the largest intervalo class is 6 (the tritone), because any perfect 5th (for example, from C to G) has an intervalo class of 5 (a perfect 4th) because C _down_ to G is a perfect 4th. 
+Antes de demonstrar isso, e importante discutir o termo "classe intervalar". Uma classe intervalar (abreviada "ci") e a menor distancia entre duas notas medida em semitons. No exemplo abaixo, Do ate La ascendente e uma sexta maior. No entanto, a menor distancia entre Do e La (medindo descendentemente) e uma terca menor. Portanto, a maior classe intervalar e 6 (o tritono), porque qualquer quinta justa (por exemplo, de Do a Sol) tem uma classe intervalar de 5 (uma quarta justa) porque Do _descendente_ ate Sol e uma quarta justa.
 
-![](external/images/unit12/set-theory-intervalo-class-demo.svg)
+![](external/images/unit12/set-theory-interval-class-demo.svg)
 
-With this in mind, let’s complete an intervalo vector of the a half-diminished 7th acorde on G. First, arrange the notas in ascending order, then compasso from the first nota to the second, third, and fourth notas. 
+Com isso em mente, vamos completar um vetor intervalar de um acorde meio-diminuto sobre Sol. Primeiro, disponha as notas em ordem ascendente, depois meca da primeira nota ate a segunda, terceira e quarta notas.
 
 ![](external/images/unit12/set-theory-vector-step1.svg)
 
-Intervalo Class: | 1 | 2 | 3 | 4 | 5 | 6  
----|---|---|---|---|---|---  
-Occurrences | 0 | 1 | 1 | 0 | 0 | 1  
-  
-Second, compasso from the second nota to the third and fourth notas. We add one tally each for intervalo class (ic) 3 and 5. 
+Classe Intervalar: | 1 | 2 | 3 | 4 | 5 | 6
+---|---|---|---|---|---|---
+Ocorrencias | 0 | 1 | 1 | 0 | 0 | 1
+
+Segundo, meca da segunda nota ate a terceira e quarta notas. Adicionamos uma contagem para cada classe intervalar (ci) 3 e 5.
 
 ![](external/images/unit12/set-theory-vector-step2.svg)
 
-Intervalo Class: | 1 | 2 | 3 | 4 | 5 | 6  
----|---|---|---|---|---|---  
-Occurrences | 0 | 1 | 2 | 0 | 1 | 1  
-  
-Finally, compasso from the third nota to the fourth nota, and the intervalo vector will be complete. We add one tally for ic4; the complete intervalo vector is 012011, which tells us a half-diminished acorde has zero half steps, one major 2nd (shown in this voicing as a minor 7th), two minor 3rds, no major 3rds, one perfect 4th (shown in this voicing as perfect 5th), and one tritone. 
+Classe Intervalar: | 1 | 2 | 3 | 4 | 5 | 6
+---|---|---|---|---|---|---
+Ocorrencias | 0 | 1 | 2 | 0 | 1 | 1
+
+Finalmente, meca da terceira nota ate a quarta nota, e o vetor intervalar estara completo. Adicionamos uma contagem para ci4; o vetor intervalar completo e 012011, o que nos diz que um acorde meio-diminuto tem zero semitons, uma segunda maior (mostrada nesta disposicao como uma setima menor), duas tercas menores, nenhuma terca maior, uma quarta justa (mostrada nesta disposicao como quinta justa) e um tritono.
 
 ![](external/images/unit12/set-theory-vector-step3.svg)
 
-Intervalo Class: | 1 | 2 | 3 | 4 | 5 | 6  
----|---|---|---|---|---|---  
-Occurrences | 0 | 1 | 2 | 1 | 1 | 1  
-  
-An intervalo vector always contains 6 digits. When an intervalo class does not occur (the way the minor second did not occur in the G half-diminished seventh acorde), place a zero in the column for that intervalo class.
+Classe Intervalar: | 1 | 2 | 3 | 4 | 5 | 6
+---|---|---|---|---|---|---
+Ocorrencias | 0 | 1 | 2 | 1 | 1 | 1
+
+Um vetor intervalar sempre contem 6 digitos. Quando uma classe intervalar nao ocorre (como a segunda menor nao ocorreu no acorde meio-diminuto de Sol), coloque um zero na coluna daquela classe intervalar.

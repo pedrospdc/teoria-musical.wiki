@@ -1,17 +1,17 @@
-##  Seção 26.10 Special Situations
+##  Secao 26.10 Situacoes Especiais
 
-Avoid parallel fifths when the _roots_ of tríades are a second apart, as in the following examples: 
+Evite quintas paralelas quando as _fundamentais_ das triades estao a uma segunda de distancia, como nos exemplos a seguir:
 
-  1. \\(\left.\text{ii}^{6}\right.\\) to \\(\left.\text{I}^{6}_{4}\right.\\) (see the first compasso in the examples below) 
+  1. $\text{ii}^{6}$ para $\text{I}^{6}_{4}$ (veja o primeiro compasso nos exemplos abaixo)
 
-  2. \\(\left.\text{I}\right.\\) to \\(\left.\text{vii}^{\circ}{}^{6}\right.\\) (see the second compasso the in examples below) 
+  2. $\text{I}$ para $\text{vii}^{\circ}{}^{6}$ (veja o segundo compasso nos exemplos abaixo)
 
 ![](external/images/unit8/voiceleading-2nd-betw-roots-bad.svg)
 
-Figura 26.10.1. Parallel fifths when _roots_ are a 2nd apart
+Figura 26.10.1. Quintas paralelas quando as _fundamentais_ estao a uma 2a de distancia
 
 ![](external/images/unit8/voiceleading-2nd-betw-roots-good.svg)
 
-Figura 26.10.2. Parallel fourths as a corrective when roots are a 2nd apart
+Figura 26.10.2. Quartas paralelas como correcao quando as fundamentais estao a uma 2a de distancia
 
-In any such situation where the roots are a second apart (even if the acordes are inverted), revoice each acorde so the 5th of the acorde is _below_ the root of the acorde in the superior voices
+Em qualquer situacao onde as fundamentais estao a uma segunda de distancia (mesmo que os acordes estejam invertidos), redistribua cada acorde de modo que a 5a do acorde esteja _abaixo_ da fundamental do acorde nas vozes superiores

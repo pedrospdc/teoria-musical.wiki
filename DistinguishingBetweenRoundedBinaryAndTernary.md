@@ -1,18 +1,18 @@
-##  Seção 24.8 Distinguishing between Rounded Binary and Ternary
+##  Secao 24.8 Distinguindo entre Binaria Arredondada e Ternaria
 
-In homework and on the test, you will encounter pieces that are five or six phrases long that could be rounded binary or ternary. While other authors have their own means to differentiate rounded binary from ternary, this text offers the following criteria to consider: 
+Nos exercicios e na prova, voce encontrara pecas de cinco ou seis frases que podem ser binaria arredondada ou ternaria. Embora outros autores tenham seus proprios meios de diferenciar a binaria arredondada da ternaria, este texto oferece os seguintes criterios a considerar:
 
-  1. _Proportion_ : consider the proportion of the contrasting section to the other sections. If the contrasting section is too small to stand alone, the form is more likely to be rounded binary. 
+  1. _Proporcao_: considere a proporcao da secao contrastante em relacao as outras secoes. Se a secao contrastante for pequena demais para se sustentar sozinha, a forma provavelmente e binaria arredondada.
 
-  2. _Nature_ : consider the nature of the contrasting section.
+  2. _Natureza_: considere a natureza da secao contrastante.
 
-     1. If the melody is built from motives from the first section, the form is likely to be a rounded binary. Ternary form will have a contrasting melody in the contrasting section. 
+     1. Se a melodia e construida a partir de motivos da primeira secao, a forma provavelmente e binaria arredondada. A forma ternaria tera uma melodia contrastante na secao contrastante.
 
-     2. If the harmony consists mostly of a dominante pedal, or a V acorde alternating with a I or I\\(\left.\text{}^{6}_{4}\right.\\) acorde, the form is likely to be a rounded binary. 
+     2. Se a harmonia consiste principalmente de um pedal de dominante, ou um acorde de V alternando com um acorde de I ou I$\text{}^{6}_{4}$, a forma provavelmente e binaria arredondada.
 
-  3. _Era_ : consider the era when the piece was written. A piece by a Baroque composer (J.S. Bach, Handel, Scarlatti, Couperin) or Classical composer (Haydn, Mozart, and Beethoven) is more likely to be in rounded binary form, whereas a piece by a Romantic era composer (Schubert, Schumann, Chopin, Mendelssohn, and Brahms, among others) is more likely to be in ternary form. Nota that these are generalities. Baroque and Classical composers wrote compositions in ternary form and Romantic composers wrote pieces in rounded binary form. 
+  3. _Epoca_: considere a epoca em que a peca foi escrita. Uma peca de um compositor Barroco (J.S. Bach, Handel, Scarlatti, Couperin) ou Classico (Haydn, Mozart e Beethoven) tem maior probabilidade de estar na forma binaria arredondada, enquanto uma peca de um compositor do periodo Romantico (Schubert, Schumann, Chopin, Mendelssohn e Brahms, entre outros) tem maior probabilidade de estar na forma ternaria. Note que essas sao generalidades. Compositores Barrocos e Classicos escreveram composicoes em forma ternaria e compositores Romanticos escreveram pecas em forma binaria arredondada.
 
-Consider the following piece by Beethoven: 
+Considere a seguinte peca de Beethoven:
 
 ![](external/images/unit7/bin-tern-criteria-beeth-bagatelle-A.svg)
 
@@ -24,16 +24,16 @@ Consider the following piece by Beethoven:
 
 ![](external/images/unit7/bin-tern-criteria-beeth-bagatelle-E.svg)
 
-Figura 24.8.1. Beethoven, Eleven Bagatelles, Op. 119, No. 9
+Figura 24.8.1. Beethoven, Onze Bagatelas, Op. 119, No. 9
 
-In terms of proportion, compassos 9–12 contain contrasting material to compassos 1–8. Because the contrasting material lasts for half as long as the open section, we consider the proportion as pointing toward rounded binary. 
+Em termos de proporcao, os compassos 9-12 contem material contrastante em relacao aos compassos 1-8. Como o material contrastante dura metade do tempo da secao inicial, consideramos que a proporcao aponta para a binaria arredondada.
 
-In terms of the nature of the contrasting section, the melody is built from the contour of the first four notas of the first compasso, and the harmony alternates between V and I\\(\left.\text{}^{6}_{4}\right.\\). Both the harmony and melody point us in the direction of rounded binary. 
+Em termos da natureza da secao contrastante, a melodia e construida a partir do contorno das quatro primeiras notas do primeiro compasso, e a harmonia alterna entre V e I$\text{}^{6}_{4}$. Tanto a harmonia quanto a melodia nos direcionam para a binaria arredondada.
 
-Finally, consider the era in which Beethoven lived. Is he considered a Classical or Romantic composer? This is a difficult question to answer, as Beethoven is a unique figure who is a bridge between the Classical and Romantic eras. However, it’s generally safe to consider Beethoven as belonging to the Classical era, and therefore as likely to write a rounded binary form. 
+Finalmente, considere a epoca em que Beethoven viveu. Ele e considerado um compositor Classico ou Romantico? Esta e uma pergunta dificil de responder, pois Beethoven e uma figura singular que serve de ponte entre os periodos Classico e Romantico. No entanto, geralmente e seguro considerar Beethoven como pertencente ao periodo Classico e, portanto, com probabilidade de escrever uma forma binaria arredondada.
 
-You will encounter examples on homework and the test where these three criteria are not unanimous and you will have to weigh the evidence to come to a conclusion. 
+Voce encontrara exemplos nos exercicios e na prova em que esses tres criterios nao sao unanimes, e voce precisara avaliar as evidencias para chegar a uma conclusao.
 
-###  Subsection 24.8.1 Written-Out Repeats
+###  Subsecao 24.8.1 Repeticoes Escritas
 
-Occasionally you will encounter an example where the repeats are written out. When you encounter such a piece, put the repeats in your diagram even though there are not in the score.
+Ocasionalmente, voce encontrara um exemplo em que as repeticoes estao escritas por extenso. Ao encontrar tal peca, inclua as repeticoes em seu diagrama mesmo que elas nao estejam na partitura.

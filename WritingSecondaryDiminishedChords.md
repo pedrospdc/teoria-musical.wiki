@@ -1,15 +1,15 @@
-##  Seção 18.4 Writing Secondary Diminished Acordes
+##  Secao 18.4 Escrevendo Acordes Diminutos Secundarios
 
-To write a secondary diminished acorde, use the following procedure. 
+Para escrever um acorde diminuto secundario, utilize o seguinte procedimento.
 
-  1. First determine the nota that is the root of the acorde being tonicized (the acorde to the right of the slash). 
+  1. Primeiro, determine a nota que e a fundamental do acorde sendo tonicizado (o acorde a direita da barra).
 
-![](external/images/unit4/sec-dim-writing-determine-tonicized-escala-degree.svg)
+![](external/images/unit4/sec-dim-writing-determine-tonicized-scale-degree.svg)
 
-  2. Determine \\(\left.\text{vii}^{\circ}{}^{7}\right.\\) in the key of C minor (C is the root of the \\(\left.\text{iv}\right.\\) acorde, which is the Roman numeral _after_ the slash): _B_ is the root of \\(\left.\text{vii}^{\circ}{}^{7}\right.\\) in C minor because it is a _m2 below_ C. 
+  2. Determine o $\text{vii}^{\circ}{}^{7}$ na tonalidade de Do menor (Do e a fundamental do acorde de $\text{iv}$, que e o algarismo romano _apos_ a barra): _Si_ e a fundamental do $\text{vii}^{\circ}{}^{7}$ em Do menor porque esta uma _2m abaixo_ de Do.
 
-  3. Build a fully–diminished seventh acorde on B: _B–D–F–A_ ♭ 
+  3. Construa um acorde de setima totalmente diminuto sobre Si: _Si-Re-Fa-Lab_
 
-  4. Invert the acorde accordingly. \\(\left.\text{}^{4}_{2}\right.\\) inversion means the 7th of the acorde (A♭) is the bass nota. 
+  4. Inverta o acorde conforme necessario. A inversao $\text{}^{4}_{2}$ significa que a setima do acorde (Lab) e a nota do baixo.
 
 ![](external/images/unit4/sec-dim-writing-invert-answer.svg)

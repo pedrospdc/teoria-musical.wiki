@@ -1,41 +1,41 @@
-##  Seção 2.3 Major Key Signatures
+##  Secao 2.3 Armaduras de Clave Maiores
 
-A armadura de clave is placed at the beginning of a piece (or the beginning of a section) and is written with the clave on the beginning of each line of music. The armadura de clave reminds the performer which sharps or flats are in the escala (or key) of the piece and prevents the composer or arranger from writing every sustenido or bemol from the escala every time it occurs. 
+Uma armadura de clave e colocada no inicio de uma peca (ou no inicio de uma secao) e e escrita junto a clave no inicio de cada linha da musica. A armadura de clave lembra ao interprete quais sustenidos ou bemois estao na escala (ou tonalidade) da peca e evita que o compositor ou arranjador tenha que escrever cada sustenido ou bemol da escala toda vez que aparece.
 
 !["Twinkle, Twinkle, Little Star" in D major](external/images/unit1/twinkle-in-d-major.svg)
 
-Figura 2.3.1. "Twinkle, Twinkle, Little Star" in D major
+Figura 2.3.1. "Brilha, Brilha, Estrelinha" em Re maior
 
-There are 15 major armaduras de clave. The key of C major has no sharps or flats in the armadura de clave. The other armaduras de clave can have between 1 to 7 sharps and 1 to 7 flats, giving us the other 14 armaduras de clave. 
+Existem 15 armaduras de clave maiores. A tonalidade de Do maior nao possui sustenidos nem bemois na armadura de clave. As demais armaduras de clave podem ter de 1 a 7 sustenidos e de 1 a 7 bemois, resultando nas outras 14 armaduras de clave.
 
 ![Major Key Signatures using Sharps](external/images/unit1/major-with-sharps.svg)
 
-Figura 2.3.2. Major Key Signatures using Sharps
+Figura 2.3.2. Armaduras de Clave Maiores com Sustenidos
 
 ![Major Key Signatures using Flats](external/images/unit1/major-with-flats.svg)
 
-Figura 2.3.3. Major Key Signatures using Flats
+Figura 2.3.3. Armaduras de Clave Maiores com Bemois
 
-It is important to memorize the order of sharps and flats, since you will be writing armaduras de clave regularly. 
+E importante memorizar a ordem dos sustenidos e bemois, ja que voce estara escrevendo armaduras de clave regularmente.
 
-The order of sharps is \\(\text{F}\\)–\\(\text{C}\\)–\\(\text{G}\\)–\\(\text{D}\\)–\\(\text{A}\\)–\\(\text{E}\\)–\\(\text{B}\\), often remembered by a mnemonic. One common mnemonic for the order of sharps is “Fast Cars Go Dangerously Around Every Bend.” 
+A ordem dos sustenidos e $\text{F}$-$\text{C}$-$\text{G}$-$\text{D}$-$\text{A}$-$\text{E}$-$\text{B}$, frequentemente lembrada por um mnemônico. Um mnemônico comum para a ordem dos sustenidos e "Fa-Do-Sol-Re-La-Mi-Si."
 
-The order of flats is \\(\text{B}\\)–\\(\text{E}\\)–\\(\text{A}\\)–\\(\text{D}\\)–\\(\text{G}\\)–\\(\text{C}\\)–\\(\text{F}\\). It is the reverse of the order of sharps. It is easy to remember since the first four letters make the word BEAD, and GCF is something most students learn as “Greatest Common Factor” when studying math in elementary school. 
+A ordem dos bemois e $\text{B}$-$\text{E}$-$\text{A}$-$\text{D}$-$\text{G}$-$\text{C}$-$\text{F}$. E o inverso da ordem dos sustenidos. E facil de lembrar: "Si-Mi-La-Re-Sol-Do-Fa."
 
-A mnemonic that works forward and backward is “Father Charles Goes Down And Ends Battle,” which reversed is “Battle Ends And Down Goes Charles’ Father.” 
+Um mnemônico que funciona nas duas direcoes e "Fa-Do-Sol-Re-La-Mi-Si," que ao contrario fica "Si-Mi-La-Re-Sol-Do-Fa."
 
-A helpful learning device to remember the order of keys in relation to the order of sharps and flats is the circle of fifths. As you ascend in fifths (clockwise), armaduras de clave get one degree “sharper.” (\\(\text{C}\\) to \\(\text{G}\\) is a fifth because \\(\text{C}\\)=1, \\(\text{D}\\)=2, \\(\text{E}\\)=3, \\(\text{F}\\)=4, and \\(\text{G}\\)=5.) As you descend in fifths (counterclockwise), armaduras de clave get one degree “flatter.” 
+Um recurso util para lembrar a ordem das tonalidades em relacao a ordem de sustenidos e bemois e o ciclo de quintas. A medida que se sobe em quintas (sentido horario), as armaduras de clave ganham um grau a mais de sustenido. ($\text{C}$ ate $\text{G}$ e uma quinta porque $\text{C}$=1, $\text{D}$=2, $\text{E}$=3, $\text{F}$=4 e $\text{G}$=5.) A medida que se desce em quintas (sentido anti-horario), as armaduras de clave ganham um grau a mais de bemol.
 
 ![Circle of Fifths for Major Keys](external/images/unit1/circle-of-fifths-major.svg)
 
-Figura 2.3.4. Circle of Fifths for Major Keys
+Figura 2.3.4. Ciclo de Quintas para Tonalidades Maiores
 
-Nota the overlapping keys at the bottom of the circle. \\(\text{B}\\) major is enharmonically the same as \\(\text{C}^♭\\) major, \\(\text{F}^♯\\) major is enharmonically the same as \\(\text{G}^♭\\) major, and \\(\text{C}^♯\\) major is enharmonically the same as \\(\text{D}^♭\\) major. 
+Observe as tonalidades sobrepostas na parte inferior do ciclo. $\text{B}$ maior e enarmonicamente equivalente a $\text{C}^♭$ maior, $\text{F}^♯$ maior e enarmonicamente equivalente a $\text{G}^♭$ maior, e $\text{C}^♯$ maior e enarmonicamente equivalente a $\text{D}^♭$ maior.
 
-###  Subsection 2.3.1 Identifying Key Signatures
+###  Subsecao 2.3.1 Identificando Armaduras de Clave
 
-While it is preferable to memorize armaduras de clave, use the following method to determine major armaduras de clave based on the sharps or flats in the armadura de clave. 
+Embora seja preferivel memorizar as armaduras de clave, utilize o seguinte metodo para determinar armaduras de clave maiores com base nos sustenidos ou bemois presentes na armadura.
 
-  1. _For armaduras de clave withs sharps_ : Go up a semitom from the last sustenido to find the key. 
+  1. _Para armaduras de clave com sustenidos_: Suba um semitom a partir do ultimo sustenido para encontrar a tonalidade.
 
-  2. _For armaduras de clave with flats_ : The second-to-last bemol is the key.
+  2. _Para armaduras de clave com bemois_: O penultimo bemol e a tonalidade.

@@ -1,16 +1,16 @@
-##  Seção 33.7 Transposition (T\\(\text{}_{n}\\))
+##  Secao 33.7 Transposicao (T$\text{}_{n}$)
 
-Transposition is an operation performed as T\\(\text{}_{n}\\), where _n_ is the number of semitones _up_ a set is transposed. For example, [1, 2, 4, 6] at T\\(\text{}_{4}\\) is [5, 6, 8, 10]. 
+Transposicao e uma operacao realizada como T$\text{}_{n}$, onde _n_ e o numero de semitons _acima_ que um conjunto e transposto. Por exemplo, [1, 2, 4, 6] em T$\text{}_{4}$ resulta em [5, 6, 8, 10].
 
 ![](external/images/unit12/set-theory-Tn-ex-1.svg)
 
-When working in a modulo 12 system, remember that numbers larger than 12 have to be reduced to a number smaller than 12 by subtracting 12 from the larger number. For example, 6, 8, 10, 11 at T\\(\text{}_{9}\\) would result in 15, 17, 19, 20, which, after subtracting 12 from each number, results in 3, 5, 7, 8. 
+Ao trabalhar em um sistema modulo 12, lembre-se de que numeros maiores que 12 devem ser reduzidos a um numero menor que 12 subtraindo 12 do numero maior. Por exemplo, 6, 8, 10, 11 em T$\text{}_{9}$ resultaria em 15, 17, 19, 20, que, apos subtrair 12 de cada numero, resulta em 3, 5, 7, 8.
 
 Tabela 33.7.1.
 
-Altura classes: |  | 6 | 8 | 10 | 11  
----|---|---|---|---|---  
-at T\\(\text{}_{9}\\): | + | 9 | 9 | 9 | 9  
-Result: |  | 15 | 17 | 19 | 20  
-Make numbers modulo 12: | – | 12 | 12 | 12 | 12  
-Result: |  | 3 | 5 | 7 | 8
+Classes de altura: |  | 6 | 8 | 10 | 11
+---|---|---|---|---|---
+em T$\text{}_{9}$: | + | 9 | 9 | 9 | 9
+Resultado: |  | 15 | 17 | 19 | 20
+Tornar numeros modulo 12: | - | 12 | 12 | 12 | 12
+Resultado: |  | 3 | 5 | 7 | 8

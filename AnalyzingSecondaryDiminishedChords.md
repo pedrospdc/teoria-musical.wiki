@@ -1,15 +1,15 @@
-##  Seção 18.3 Analyzing Secondary Diminished Acordes
+##  Secao 18.3 Analisando Acordes Diminutos Secundarios
 
-When you encounter a acorde with a chromaticism and suspect it is a secondary diminished seventh acorde, use the following process. 
+Quando voce encontrar um acorde com cromatismo e suspeitar que e um acorde diminuto secundario, utilize o seguinte processo.
 
-  1. Stack the acorde in thirds to determine the root and quality. If the acorde quality is a diminished tríade or a half–diminished or fully–diminished seventh acorde, go on to step 2. If the acorde quality is not a diminished tríade or a half–diminished or fully–diminished seventh acorde, the acorde is not a secondary diminished acorde. 
+  1. Empilhe o acorde em tercas para determinar a fundamental e a qualidade. Se a qualidade do acorde for triade diminuta, setima meio-diminuta ou setima totalmente diminuta, prossiga para a etapa 2. Se a qualidade do acorde nao for triade diminuta, setima meio-diminuta ou setima totalmente diminuta, o acorde nao e um acorde diminuto secundario.
 
 ![](external/images/unit4/sec-dim-analyzing-stack-in-thirds.svg)
 
-The acorde in question is an G♯ half–diminished seventh acorde in first inversion. 
+O acorde em questao e um acorde de setima meio-diminuto de Sol# na primeira inversao.
 
-  2. Determine the nota that would be a _minor 2nd above_ the root of the acorde you are analyzing. If this nota of resolution would be the root of a diatonic acorde, the acorde you are analyzing is a secondary diminished acorde. 
+  2. Determine a nota que estaria uma _segunda menor acima_ da fundamental do acorde que voce esta analisando. Se essa nota de resolucao for a fundamental de um acorde diatonico, o acorde que voce esta analisando e um acorde diminuto secundario.
 
 ![](external/images/unit4/sec-dim-analyzing-root-up-m2.svg)
 
-This \\(\left.\text{G}^♯{}^ø{}^{7}\middle/\text{B}\right.\\) is analyzed as \\(\left.\text{vii}^ø{}^{6}_{5}\middle/\text{V}\right.\\) in D major.
+Este $\text{G}^♯{}^ø{}^{7}/\text{B}$ e analisado como $\text{vii}^ø{}^{6}_{5}/\text{V}$ em Re maior.

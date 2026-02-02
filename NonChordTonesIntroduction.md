@@ -1,33 +1,33 @@
-##  Seção 10.1 Introduction to Non-Acorde Tones
+##  Secao 10.1 Introducao as Notas Estranhas
 
-Non-acorde tones are notas that do not belong to the acorde. Sometimes referred to as “embellishing tones” and “non-harmonic tones,” non-acorde tones are classified by how they are approached and left (either by same tone, step, or leap). 
+Notas estranhas sao notas que nao pertencem ao acorde. Tambem chamadas de "notas de embelezamento" e "notas nao harmonicas", as notas estranhas sao classificadas pela forma como sao abordadas e deixadas (seja pela mesma nota, por grau conjunto ou por salto).
 
-There are nine types of non-acorde tones. 
+Existem nove tipos de notas estranhas.
 
 Tabela 10.1.1.
 
-_Non-Acorde Tone_ | _Approached by_ | _Left by_  
----|---|---  
-Passing Tone | step | step in same direction  
-Neighbor Tone | step | step in opposite direction  
-Appoggiatura | leap | step  
-Escape Tone | step | leap in opposite direction  
-Double Neighbor | see text | see text  
-Anticipation | step | same nota  
-Pedal Point | same nota | same nota  
-Suspension | same nota | step down  
-Retardation | same nota | step up  
-  
-The following qualifiers can be applied to non-acorde tones: 
+_Nota Estranha_ | _Abordada por_ | _Deixada por_
+---|---|---
+Nota de Passagem | grau conjunto | grau conjunto na mesma direcao
+Bordadura | grau conjunto | grau conjunto na direcao oposta
+Apogiatura | salto | grau conjunto
+Escapada | grau conjunto | salto na direcao oposta
+Bordadura Dupla | ver texto | ver texto
+Antecipacao | grau conjunto | mesma nota
+Pedal | mesma nota | mesma nota
+Suspensao | mesma nota | grau conjunto descendente
+Retardo | mesma nota | grau conjunto ascendente
 
-  * Accented—occurring on the beat 
+Os seguintes qualificadores podem ser aplicados as notas estranhas:
 
-  * Unaccented—occurring on the weak part of the beat (on the offbeat) 
+  * Acentuada -- ocorrendo no tempo forte
 
-  * Chromatic—not belonging to the key 
+  * Nao acentuada -- ocorrendo na parte fraca do tempo (no contratempo)
 
-  * Metrical—equal to the duration of the beat 
+  * Cromatica -- nao pertencendo a tonalidade
 
-  * Sub-metrical—smaller than the beat 
+  * Metrica -- igual a duracao do tempo
 
-  * Super-metrical—larger than the beat
+  * Submetrica -- menor que o tempo
+
+  * Supermetrica -- maior que o tempo

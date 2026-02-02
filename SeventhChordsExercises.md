@@ -1,57 +1,57 @@
-##  Exercises 8.4 Exercícios Práticos
+##  Exercicios 8.4 Exercicios Praticos
 
 ### 1.
 
-Analyze the given acordes with lead-sheet symbols above and Roman numerals below. 
+Analise os acordes dados com cifras acima e algarismos romanos abaixo.
 
-![](external/images/unit2/PRAC-EXER-7th-acordes-ID.svg)
+![](external/images/unit2/PRAC-EXER-7th-chords-ID.svg)
 
-Answer.
+Resposta.
 
-1\. \\(\left.\text{D}^{7}\right.\\), \\(\left.\text{V}^{7}\right.\\)
+1\. $\text{D}^{7}$, $\text{V}^{7}$
 
-2\. \\(\left.\text{G}{\Delta}^{7}\right.\\), \\(\left.\text{IV}^{M7}\right.\\)
+2\. $\text{G}{\Delta}^{7}$, $\text{IV}^{M7}$
 
-3\. \\(\left.\text{D}^♯{}^ø{}^{7}\right.\\), \\(\left.\text{ii}^ø{}^{7}\right.\\)
+3\. $\text{D}^♯{}^ø{}^{7}$, $\text{ii}^ø{}^{7}$
 
-4\. \\(\left.\text{B}\text{m}^{7}\middle/\text{D}\right.\\), \\(\left.\text{iii}^{7}\middle/\text{3rd}\right.\\)
+4\. $\text{B}\text{m}^{7}/\text{D}$, $\text{iii}^{7}/\text{3rd}$
 
-5\. \\(\left.\text{C}^♯{}^{\circ}{}^{7}\middle/\text{E}\right.\\), \\(\left.\text{vii}^{\circ}{}^{7}\middle/\text{3rd}\right.\\)
+5\. $\text{C}^♯{}^{\circ}{}^{7}/\text{E}$, $\text{vii}^{\circ}{}^{7}/\text{3rd}$
 
 ### 2.
 
-Given the Roman numeral, provide the notas of the acorde and the lead-sheet symbol above. 
+Dado o algarismo romano, forneca as notas do acorde e a cifra acima.
 
-![](external/images/unit2/PRAC-EXER-7th-acordes-writing.svg)
+![](external/images/unit2/PRAC-EXER-7th-chords-writing.svg)
 
-Answer.
+Resposta.
 
-1\. Bm7, B-D-F♯-A 
+1\. Bm7, B-D-F♯-A
 
-2\. \\(\left.\text{A}^ø{}^{7}\right.\\), A-C-E♭-G 
+2\. $\text{A}^ø{}^{7}$, A-C-E♭-G
 
-3\. \\(\left.\text{C}^♯{}^ø{}^{7}\right.\\), C♯-E-G-B 
+3\. $\text{C}^♯{}^ø{}^{7}$, C♯-E-G-B
 
-4\. \\(\left.\text{G}^{7}\right.\\), G-B♮-D-F 
+4\. $\text{G}^{7}$, G-B♮-D-F
 
-5\. Emaj\\(\left.\text{}^{7}\right.\\)/G♯, G♯-B-D♯-E 
+5\. Emaj$\text{}^{7}$/G♯, G♯-B-D♯-E
 
 ### 3.
 
-Analyze the harmonies in the excerpts with lead-sheet symbols above and Roman numerals below. 
+Analise as harmonias nos trechos com cifras acima e algarismos romanos abaixo.
 
-  1. “No Scrubs” (1999) 
+  1. "No Scrubs" (1999)
 
-![](external/images/unit2/PRAC-EXER-7th-acordes-no-scrubs.svg)
+![](external/images/unit2/PRAC-EXER-7th-chords-no-scrubs.svg)
 
-  2. Mozart, Piano Sonata K. 545, I 
+  2. Mozart, Sonata para Piano K. 545, I
 
-![](external/images/unit2/PRAC-EXER-7th-acordes-k545.svg)
+![](external/images/unit2/PRAC-EXER-7th-chords-k545.svg)
 
-Answer.
+Resposta.
 
-a. “No Scrubs”: 1. \\(\left.\text{D}^♭{}\text{m}^{7}\right.\\), \\(\left.\text{iv}^{7}\right.\\); 2. \\(\left.\text{A}^♭{}\text{m}\right.\\), \\(\left.\text{i}\right.\\); 3. \\(\left.\text{E}^♭{}^{7}\right.\\), \\(\left.\text{V}^{7}\right.\\); 4. \\(\left.\text{A}^♭{}\text{m}\right.\\), \\(\left.\text{i}\right.\\)
+a. "No Scrubs": 1. $\text{D}^♭{}\text{m}^{7}$, $\text{iv}^{7}$; 2. $\text{A}^♭{}\text{m}$, $\text{i}$; 3. $\text{E}^♭{}^{7}$, $\text{V}^{7}$; 4. $\text{A}^♭{}\text{m}$, $\text{i}$
 
-b. Mozart: 1. \\(\left.\text{C}\right.\\), \\(\left.\text{I}\right.\\); 2. \\(\left.\text{G}^{7}\middle/\text{D}\right.\\), \\(\left.\text{V}^{7}\middle/\text{5th}\right.\\); 3. \\(\left.\text{C}\right.\\), \\(\left.\text{I}\right.\\); 4. \\(\left.\text{F}\middle/\text{C}\right.\\), \\(\left.\text{IV}\middle/\text{5th}\right.\\); 5. \\(\left.\text{C}\right.\\), \\(\left.\text{I}\right.\\); 6. \\(\left.\text{G}^{7}\middle/\text{B}\right.\\), \\(\left.\text{V}^{7}\middle/\text{3rd}\right.\\); 7. \\(\left.\text{C}\right.\\), \\(\left.\text{I}\right.\\); Cadência type: Authentic Cadência (AC) 
+b. Mozart: 1. $\text{C}$, $\text{I}$; 2. $\text{G}^{7}/\text{D}$, $\text{V}^{7}/\text{5th}$; 3. $\text{C}$, $\text{I}$; 4. $\text{F}/\text{C}$, $\text{IV}/\text{5th}$; 5. $\text{C}$, $\text{I}$; 6. $\text{G}^{7}/\text{B}$, $\text{V}^{7}/\text{3rd}$; 7. $\text{C}$, $\text{I}$; Tipo de cadencia: Cadencia Autentica (CA)
 
-Click [here to download the homework.](http://musictheory.pugetsound.edu/hw/MT21C_HW_7.pdf)
+Clique [aqui para baixar o dever de casa.](http://musictheory.pugetsound.edu/hw/MT21C_HW_7.pdf)

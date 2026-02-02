@@ -1,11 +1,11 @@
-##  Seção 5.3 How to Write Perfect, Major, and Minor Intervalos
+##  Secao 5.3 Como Escrever Intervalos Justos, Maiores e Menores
 
-To write an intervalo _above_ a given nota, use the two methods given below. 
+Para escrever um intervalo _acima_ de uma nota dada, utilize os dois metodos apresentados abaixo.
 
-If you are asked to write a minor sixth above the nota \\(\text{A}\\), start with the \\(\text{A}\\) escala maior and armadura de clave. In \\(\text{A}\\) major, there is an \\(\text{F}^♯\\), which is a major sixth above the nota \\(\text{A}\\). Therefore, \\(\text{F}^♮\\) is a minor sixth above \\(\text{A}\\). 
+Se for pedido para escrever uma sexta menor acima da nota $\text{A}$, comece com a escala maior de $\text{A}$ e sua armadura de clave. Em $\text{A}$ maior, ha um $\text{F}^♯$, que e uma sexta maior acima da nota $\text{A}$. Portanto, $\text{F}^♮$ e uma sexta menor acima de $\text{A}$.
 
-![](external/images/unit1/intervalo-writing-above.svg)
+![](external/images/unit1/interval-writing-above.svg)
 
-Alternatively, you can simply count the number of half steps. If you know there are 8 half steps in a minor sixth, you can count from \\(\text{A}\\) up to \\(\text{F}\\). 
+Alternativamente, voce pode simplesmente contar o numero de semitons. Se voce sabe que ha 8 semitons em uma sexta menor, pode contar de $\text{A}$ ate $\text{F}$.
 
-Writing small intervalos up to a major third _below_ a given nota is straightforward using a combination of whole and half steps. However, to write larger intervalos below a given nota, it is sometimes helpful to invert the intervalo first ([Inversion of Intervalos Explained](InversionOfIntervals.html "Seção 5.4: Inversion of Intervalos Explained") is discussed in the next section).
+Escrever intervalos pequenos ate uma terca maior _abaixo_ de uma nota dada e simples, usando uma combinacao de tons e semitons. No entanto, para escrever intervalos maiores abaixo de uma nota dada, as vezes e util inverter o intervalo primeiro ([Inversao de Intervalos](InversionOfIntervals.html "Secao 5.4: Inversao de Intervalos") e discutida na proxima secao).

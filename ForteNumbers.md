@@ -1,7 +1,7 @@
-##  Seção 33.5 Forte Numbers
+##  Secao 33.5 Numeros de Forte
 
-When Allen Forte created a catalog of every possible 3-, 4-, 5-, 6-, 7-, 8-, and 9-nota set in Appendix 1 of The Structure of Atonal Music, he labeled each prime form with two numbers separated by a hyphen. His labels (3–1, 3–2, etc.) are now known as “Forte numbers,” and are seen in the tables in the [Lists of Set Classes](ListsOfSetClasses.html "Seção 33.6: Lists of Set Classes"), which include prime forms and intervalo vectors as well. 
+Quando Allen Forte criou um catalogo de todos os conjuntos possiveis de 3, 4, 5, 6, 7, 8 e 9 notas no Apendice 1 de The Structure of Atonal Music, ele rotulou cada forma prima com dois numeros separados por um hifen. Seus rotulos (3-1, 3-2, etc.) sao agora conhecidos como "numeros de Forte", e sao encontrados nas tabelas das [Listas de Classes de Conjuntos](ListsOfSetClasses.html "Secao 33.6: Listas de Classes de Conjuntos"), que incluem tambem formas primas e vetores intervalares.
 
-###  Subsection 33.5.1 Z-Relations
+###  Subsecao 33.5.1 Relacoes-Z
 
-“Z” in a set label (for example, 4–Z29) stands for “zygotic” (“twinned”), and is used when different prime forms have the same intervalo vector (for example, the intervalo vector for both 4–Z29 and 4–Z15 is 111111).
+"Z" em um rotulo de conjunto (por exemplo, 4-Z29) significa "zigotico" ("geminado"), e e usado quando formas primas diferentes possuem o mesmo vetor intervalar (por exemplo, o vetor intervalar tanto de 4-Z29 quanto de 4-Z15 e 111111).

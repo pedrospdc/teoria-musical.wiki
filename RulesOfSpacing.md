@@ -1,19 +1,19 @@
-##  Seção 26.6 Rules of Spacing
+##  Secao 26.6 Regras de Espacamento
 
-Generally, the superior three voice parts (soprano, alto, and tenor) are kept close together. The general rule of spacing is to keep the distância between soprano and alto as well as the distância between alto to tenor within an oitava of each other. Allowing a distância greater than an oitava between soprano and alto (or between alto and tenor) is considered spacing error. The distância from the bass to the tenor can be greater than an oitava. 
+Geralmente, as tres vozes superiores (soprano, contralto e tenor) sao mantidas proximas entre si. A regra geral de espacamento e manter a distancia entre soprano e contralto, bem como a distancia entre contralto e tenor, dentro de uma oitava. Permitir uma distancia maior que uma oitava entre soprano e contralto (ou entre contralto e tenor) e considerado um erro de espacamento. A distancia do baixo ao tenor pode ser maior que uma oitava.
 
 ![](external/images/unit8/voiceleading-spacing-guidelines.svg)
 
 Figura 26.6.1.
 
-In terms of spacing acordes, one should consider the spacing that occurs in the overtone series. 
+Em termos de espacamento de acordes, deve-se considerar o espacamento que ocorre na serie harmonica.
 
 ![](external/images/unit8/voiceleading-overtone-series.svg)
 
-Figura 26.6.2. Overtone series starting on C2
+Figura 26.6.2. Serie harmonica a partir de Do2
 
-Larger spaces between notas occur inferior in the overtone series. Consider the voicings of the following acordes. Some “ring” or resonate better than others. Notice that all of the notas fall within the voice ranges specified [above](VoiceRanges.html "Seção 26.4: Voice Ranges"). 
+Espacos maiores entre as notas ocorrem na regiao mais grave da serie harmonica. Considere as disposicoes dos acordes a seguir. Alguns "ressoam" melhor do que outros. Observe que todas as notas estao dentro das extensoes vocais especificadas [acima](VoiceRanges.html "Secao 26.4: Extensoes Vocais").
 
-![](external/images/unit8/voiceleading-many-acorde-spacings.svg)
+![](external/images/unit8/voiceleading-many-chord-spacings.svg)
 
 Figura 26.6.3.

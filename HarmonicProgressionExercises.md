@@ -1,160 +1,160 @@
-##  Exercises 9.9 Exercícios Práticos
+##  Exercicios 9.9 Exercicios Praticos
 
-### Day One.
+### Dia Um.
 
-Day One: 
+Dia Um:
 
 #### 1.
 
-Write the circle of fifths progressão in the following keys with root position tríades. Label Roman numerals below and lead-sheet symbols above.
+Escreva a progressao do ciclo de quintas nas tonalidades a seguir com triades em posicao fundamental. Indique os algarismos romanos abaixo e as cifras acima.
 
-  1. In F major: 
+  1. Em Fa maior:
 
 ![](external/images/unit2/PRAC-EXER-harmony-write-circle-F.svg)
 
-  2. In B minor: 
+  2. Em Si menor:
 
 ![](external/images/unit2/PRAC-EXER-harmony-write-circle-b.svg)
 
-Answer.
+Resposta.
 
-In F major: 
+Em Fa maior:
 
-1\. F-A-C 
+1\. Fa-La-Do
 
-2\. IV = B♭-D-F 
+2\. IV = Sib-Re-Fa
 
-3\. viiº = E-G-B♭ 
+3\. viio = Mi-Sol-Sib
 
-4\. iii = A-C-E 
+4\. iii = La-Do-Mi
 
-5\. vi = D-F-A 
+5\. vi = Re-Fa-La
 
-6\. ii = G-B♭-D 
+6\. ii = Sol-Sib-Re
 
-7\. V = C-E-G 
+7\. V = Do-Mi-Sol
 
-8\. F-A-C 
+8\. Fa-La-Do
 
-In B minor: 
+Em Si menor:
 
-1\. B-D-F♯ 
+1\. Si-Re-Fa#
 
-2\. iv = E-G-B 
+2\. iv = Mi-Sol-Si
 
-3\. VII = A-C♯-E 
+3\. VII = La-Do#-Mi
 
-4\. III = D-F♯-A 
+4\. III = Re-Fa#-La
 
-5\. VI = G-B-D 
+5\. VI = Sol-Si-Re
 
-6\. iiº = C♯-E-G 
+6\. iio = Do#-Mi-Sol
 
-7\. V = F♯-A♯-C♯ 
+7\. V = Fa#-La#-Do#
 
-8\. B-D-F♯ 
+8\. Si-Re-Fa#
 
 #### 2.
 
-Review. Write the following intervalos above the given nota. 
+Revisao. Escreva os intervalos a seguir acima da nota dada.
 
-![](external/images/unit2/PRAC-EXER-harmony-write-intervalo-review.svg)
+![](external/images/unit2/PRAC-EXER-harmony-write-interval-review.svg)
 
-Answer.
+Resposta.
 
-1\. A𝄫, 2. A♯, 3. D, 4. C♯, 5. G, 6. G 
+1\. Labb, 2. La#, 3. Re, 4. Do#, 5. Sol, 6. Sol
 
 #### 3.
 
-Review. Given the lead-sheet symbol and key, write the armadura de clave, tríade or seventh acorde, and Roman numeral. 
+Revisao. Dada a cifra e a tonalidade, escreva a armadura de clave, a triade ou acorde de setima e o algarismo romano.
 
 ![](external/images/unit2/PRAC-EXER-harmony-write-RN-review.svg)
 
-Answer.
+Resposta.
 
-1\. 4 flats in armadura de clave, iv, B♭-D♭-F 
+1\. 4 bemois na armadura de clave, iv, Sib-Reb-Fa
 
-2\. 3 sharps in armadura de clave, IV, D-F♯-A 
+2\. 3 sustenidos na armadura de clave, IV, Re-Fa#-La
 
-3\. 3 flats in armadura de clave, iiº/3rd, F-A♭-D 
+3\. 3 bemois na armadura de clave, iio/3a, Fa-Lab-Re
 
-4\. 4 sharps in armadura de clave, vi, C♯-E-G♯ 
+4\. 4 sustenidos na armadura de clave, vi, Do#-Mi-Sol#
 
-5\. 2 flats in signature, viiº7, F♯-A-C-E♭ 
+5\. 2 bemois na armadura, viio7, Fa#-La-Do-Mib
 
-6\. 5 sharps in armadura de clave, V7/5th, C♯-E-F♯-A♯ 
+6\. 5 sustenidos na armadura de clave, V7/5a, Do#-Mi-Fa#-La#
 
-7\. 1 bemol in armadura de clave, i/3rd, F-A-D 
+7\. 1 bemol na armadura de clave, i/3a, Fa-La-Re
 
-8\. 1 bemol in armadura de clave, iii, A-C-E 
+8\. 1 bemol na armadura de clave, iii, La-Do-Mi
 
 #### 4.
 
-Review. Correct the rhythmic notation of the following example. 
+Revisao. Corrija a notacao ritmica do exemplo a seguir.
 
 ![](external/images/unit2/PRAC-EXER-harmony-rhy-correct-review.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit2/PRAC-EXER-harmony-rhy-correct-review-ANSWER.svg)
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Day Two: 
+Dia Dois:
 
 #### 5.
 
-For each cadência, label the acorde(s) involved. 
+Para cada cadencia, indique o(s) acorde(s) envolvido(s).
 
-Half Cadência = |   
----|---  
-Deceptive Cadência = |   
-Plagal Cadência = |   
-Authentic Cadência = |   
-  
-Answer.
+Semicadencia = |
+---|---
+Cadencia de Engano = |
+Cadencia Plagal = |
+Cadencia Autentica = |
 
-HC = V 
+Resposta.
 
-DC = V-vi 
+SC = V
 
-PC = IV-I 
+CE = V-vi
 
-AC = V-I 
+CP = IV-I
+
+CA = V-I
 
 #### 6.
 
-Analyze the following progressions with lead-sheet symbols above and Roman numerals below. 
+Analise as progressoes a seguir com cifras acima e algarismos romanos abaixo.
 
-![](external/images/unit2/PRAC-EXER-harmony-analyzing-four-acorde-progs.svg)
+![](external/images/unit2/PRAC-EXER-harmony-analyzing-four-chord-progs.svg)
 
-Answer.
+Resposta.
 
-In F major: | In E major:  
----|---  
-1\. F, I | 1\. C♯m, vi  
-2\. Dm, vi | 2\. A, IV  
-3\. Gm/B♭, ii/3rd | 3\. E, I  
-4\. C, V | 4\. B, V  
-  
+Em Fa maior: | Em Mi maior:
+---|---
+1\. Fa, I | 1\. Do#m, vi
+2\. Rem, vi | 2\. La, IV
+3\. Solm/Sib, ii/3a | 3\. Mi, I
+4\. Do, V | 4\. Si, V
+
 #### 7.
 
-For the progressão, do the following: 
+Para a progressao, faca o seguinte:
 
-  1. Given the Roman numerals, write the tríades or seventh acordes 
+  1. Dados os algarismos romanos, escreva as triades ou acordes de setima
 
-  2. Analyze the harmonies with lead-sheet symbols above the pauta 
+  2. Analise as harmonias com cifras acima da pauta
 
-  3. Analyze the harmonic function of each harmony using the abbreviations “ton.” for tônica function, “dom.” for dominante function, “pre-dom.” for pre-dominante function, and “ton. prol.” for tônica prolongation function 
+  3. Analise a funcao harmonica de cada harmonia usando as abreviacoes "ton." para funcao de tonica, "dom." para funcao de dominante, "pre-dom." para funcao de pre-dominante e "prol. ton." para funcao de prolongamento da tonica
 
-  4. Specify the cadência that ends the progressão 
+  4. Especifique a cadencia que encerra a progressao
 
 ![](external/images/unit2/PRAC-EXER-harmony-write-analyze-progs.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit2/PRAC-EXER-harmony-D-maj-prog-answer.svg)
 
-Click [here to download the first homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_8.pdf)
+Clique [aqui para baixar a primeira tarefa de casa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_8.pdf)
 
-Click [here to download the second homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_9.pdf)
+Clique [aqui para baixar a segunda tarefa de casa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_9.pdf)

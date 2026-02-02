@@ -1,171 +1,171 @@
-##  Seção 14.6 The 3–2 Son Clave
+##  Seção 14.6 A Clave de Son 3–2
 
-The 3–2 son clave (and the 2–3 son clave) are essential rhythmic elements in Afro-Cuban music. In this section we will see how cross rhythms implied by the 3–2 son clave can be viewed as a possible source of cross rhythms in popular music. Here is a video demonstration of a 3–2 son clave. 
+A clave de son 3–2 (e a clave de son 2–3) são elementos rítmicos essenciais na música afro-cubana. Nesta seção, veremos como as polirritmias implícitas pela clave de son 3–2 podem ser vistas como uma possível origem de polirritmias na música popular. Aqui está uma demonstração em vídeo de uma clave de son 3–2.
 
 ![Video cover image](external/images/ThreeTwoClaveVideo.jpg)
 
-Here is rhythmic notation of a 3–2 son clave. Notice there are three attacks in the first compasso and 2 attacks in the second compasso. 
+Aqui está a notação rítmica de uma clave de son 3–2. Observe que há três ataques no primeiro compasso e 2 ataques no segundo compasso.
 
 ![](external/images/unit3/texture-3-2-clave-basic.svg)
 
-The ritmo underlying the first compasso is 3+3+2. 
+O ritmo subjacente ao primeiro compasso é 3+3+2.
 
-![](external/images/unit3/texture-3-2-clave-3-3-2-ritmo.svg)
+![](external/images/unit3/texture-3-2-clave-3-3-2-rhythm.svg)
 
-The 3–2 son clave has also been called the “Bo Diddley Beat” because of its use by Bo Diddley in the 1950s. Look at the rhythms shown above as you listen to the following examples. 
+A clave de son 3–2 também foi chamada de "Bo Diddley Beat" devido ao seu uso por Bo Diddley nos anos 1950. Observe os ritmos mostrados acima enquanto ouve os exemplos a seguir.
 
-Figura 14.6.1. Willie Dixon, “Pretty Thing”
+Figura 14.6.1. Willie Dixon, "Pretty Thing"
 
-Figura 14.6.2. Bert Berns, Bob Feldman, Jerry Goldstein, and Richard Gottehrer, “I Want Candy”
+Figura 14.6.2. Bert Berns, Bob Feldman, Jerry Goldstein e Richard Gottehrer, "I Want Candy"
 
-Figura 14.6.3. Russ Ballard, “New York Groove”
+Figura 14.6.3. Russ Ballard, "New York Groove"
 
-Figura 14.6.4. George Michael, “Faith”
+Figura 14.6.4. George Michael, "Faith"
 
-Figura 14.6.5. U2, “Desire”
+Figura 14.6.5. U2, "Desire"
 
-###  Subsection 14.6.1 The 3+3+2 Ritmo
+###  Subseção 14.6.1 O Ritmo 3+3+2
 
-In the examples below, only the first compasso of the 3–2 son clave is used. Below, the 3+3+2 ritmo is shown in both eighth notas and sixteenth notas. The sixteenth-nota version is known as _tresillo_. 
+Nos exemplos abaixo, apenas o primeiro compasso da clave de son 3–2 é utilizado. Abaixo, o ritmo 3+3+2 é mostrado tanto em colcheias quanto em semicolcheias. A versão em semicolcheias é conhecida como _tresillo_.
 
 ![](external/images/unit3/texture-3-3-2-in-8ths-and-16ths.svg)
 
-The example below shows the sixteenth-nota subdivisions in the 3+3+2 ritmo. 
+O exemplo abaixo mostra as subdivisões em semicolcheias no ritmo 3+3+2.
 
 ![](external/images/unit3/texture-3-3-2-in-16ths.svg)
 
-Below are different ways of notating the sixteenth–nota version 3+3+2 ritmo. 
+Abaixo estão diferentes maneiras de notar a versão em semicolcheias do ritmo 3+3+2.
 
 ![](external/images/unit3/texture-3-3-2-notations-of.svg)
 
-The first example, by the Rebirth Brass Band, uses a “second line” drumming padrão, which is associated with second line parades in New Orleans. 
+O primeiro exemplo, da Rebirth Brass Band, utiliza um padrão de bateria de "second line", que é associado aos desfiles de second line em Nova Orleans.
 
-Figura 14.6.6. Reggie Calloway, “Casanova” (1987)
+Figura 14.6.6. Reggie Calloway, "Casanova" (1987)
 
-The well-known introduction to “Eye of the Tiger” uses the 3+3+2 ritmo. 
+A conhecida introdução de "Eye of the Tiger" utiliza o ritmo 3+3+2.
 
-Figura 14.6.7. Frankie Sullivan and Jim Peterik, “Eye of the Tiger” (1982)
+Figura 14.6.7. Frankie Sullivan e Jim Peterik, "Eye of the Tiger" (1982)
 
-In the following example from Cyndi Lauper’s “Girls Just Want to Have Fun,” the lead electric guitar riff emphasizes a 3+3+2 ritmo in 16th notas on each downbeat. 
+No exemplo a seguir, de "Girls Just Want to Have Fun" de Cyndi Lauper, o riff da guitarra elétrica principal enfatiza um ritmo 3+3+2 em semicolcheias em cada tempo forte.
 
 ![](external/images/unit3/texture-3-3-2-girls-just.svg)
 
-Figura 14.6.8. Robert Hazard, “Girls Just Want to Have Fun” (1983)
+Figura 14.6.8. Robert Hazard, "Girls Just Want to Have Fun" (1983)
 
-Below is an example showing the 3+3+2 ritmo (in 16th notas) immediately repeated. The ritmo is shown in two possible notations below. 
+Abaixo está um exemplo mostrando o ritmo 3+3+2 (em semicolcheias) imediatamente repetido. O ritmo é mostrado em duas notações possíveis abaixo.
 
 ![](external/images/unit3/texture-3-3-2-plus-3-3-2.svg)
 
-The following three examples all use the (3+3+2)+(3+3+2) ritmo as a rhythmic ostinato or groove. 
+Os três exemplos a seguir utilizam o ritmo (3+3+2)+(3+3+2) como um ostinato rítmico ou groove.
 
-Figura 14.6.9. John Stephens and Toby Gad, “All of Me” (2013)
+Figura 14.6.9. John Stephens e Toby Gad, "All of Me" (2013)
 
-Notice that this progressão is from the [Best-Seller progressão](BestsellerProgression.html "Seção 9.7: The Best-Seller Progressão"). 
+Observe que essa progressão vem da [progressão Best-Seller](BestsellerProgression.html "Seção 9.7: A Progressão Best-Seller").
 
-Figura 14.6.10. Shawn Mendes, Teddy Geiger, and Scott Harris, “Treat You Better” (2016)
+Figura 14.6.10. Shawn Mendes, Teddy Geiger e Scott Harris, "Treat You Better" (2016)
 
-Figura 14.6.11. Ed Sheeran, Steve Mac, Johnny McDaid, Kandi Burruss, Tameka Cottle, and Kevin Briggs, “Shape of You” (2017)
+Figura 14.6.11. Ed Sheeran, Steve Mac, Johnny McDaid, Kandi Burruss, Tameka Cottle e Kevin Briggs, "Shape of You" (2017)
 
-This ritmo also occurs in the following classical piece by Ligeti. 
+Esse ritmo também ocorre na seguinte peça erudita de Ligeti.
 
-Figura 14.6.12. György Ligeti, Trio for Violin, Horn, and Piano, II (1982)
+Figura 14.6.12. Gyorgy Ligeti, Trio para Violino, Trompa e Piano, II (1982)
 
-The following examples have the (3+3+2)+(3+3+2) ritmo in 8th notas. 
+Os exemplos a seguir possuem o ritmo (3+3+2)+(3+3+2) em colcheias.
 
 ![](external/images/unit3/texture-3-3-2-clocks-coldplay.svg)
 
-Figura 14.6.13. Guy Berryman, Jonny Buckland, Will Champion, and Chris Martin, “Clocks” (2003)
+Figura 14.6.13. Guy Berryman, Jonny Buckland, Will Champion e Chris Martin, "Clocks" (2003)
 
-Figura 14.6.14. Grohl, Hawkins, Mendel, Shiflett, “Best of You” (2005)
+Figura 14.6.14. Grohl, Hawkins, Mendel, Shiflett, "Best of You" (2005)
 
-Figura 14.6.15. Nasri Atwey, Adam Messinger, Mark Pellizzer, Ben Spivak, Alex Tanas, “Rude” (2013)
+Figura 14.6.15. Nasri Atwey, Adam Messinger, Mark Pellizzer, Ben Spivak, Alex Tanas, "Rude" (2013)
 
-####  Subsubsection 14.6.1.1 Habanera and Reggaeton
+####  Subsubseção 14.6.1.1 Habanera e Reggaeton
 
-The reggaeton beat is built from a 3+3+2 ritmo. We will see a relationship between the reggaeton beat with the habanera. First, let us examine the famous “Habanera” bass line from the opera Carmen. 
+O beat de reggaeton é construído a partir de um ritmo 3+3+2. Veremos a relação entre o beat de reggaeton e a habanera. Primeiro, vamos examinar a famosa linha de baixo da "Habanera" da ópera Carmen.
 
 ![](external/images/unit3/texture-habanera.svg)
 
-Figura 14.6.16. Georges Bizet, Carmen, Habanera (“L’amour est un oiseau rebelle”) (1870)
+Figura 14.6.16. Georges Bizet, Carmen, Habanera ("L'amour est un oiseau rebelle") (1870)
 
-Compare the habanera padrão above to the reggaeton beat below, notated for bass drum and snare drum. 
+Compare o padrão de habanera acima com o beat de reggaeton abaixo, notado para bumbo e caixa.
 
 ![](external/images/unit3/texture-reggaeton.svg)
 
-Compare the “reggaeton” ritmo to the 3+3+2 of the first compasso of a 3–2 son clave (refer to the second compasso in the example below). 
+Compare o ritmo de "reggaeton" com o 3+3+2 do primeiro compasso de uma clave de son 3–2 (consulte o segundo compasso no exemplo abaixo).
 
 ![](external/images/unit3/texture-3-3-2-in-8ths-and-16ths.svg)
 
-Here are examples of songs with a reggaeton beat. 
+Aqui estão exemplos de canções com um beat de reggaeton.
 
-Figura 14.6.17. Wycliffe Johnson and Cleveland Browne, “Dem Bow” (1990)
+Figura 14.6.17. Wycliffe Johnson e Cleveland Browne, "Dem Bow" (1990)
 
-Figura 14.6.18. Aubrey Graham, Paul Jefferies, Noah Shebib, Ayodeji Balogun, Luke Reid, Errol Reid, Kyla Smith, Corey Johnson, “One Dance” (2016)
+Figura 14.6.18. Aubrey Graham, Paul Jefferies, Noah Shebib, Ayodeji Balogun, Luke Reid, Errol Reid, Kyla Smith, Corey Johnson, "One Dance" (2016)
 
-Figura 14.6.19. Luis Rodríguez, Erika Ender, and Ramón Ayala, “Despacito” (2017)
+Figura 14.6.19. Luis Rodriguez, Erika Ender e Ramon Ayala, "Despacito" (2017)
 
-Notice that the progressão for “Despacito” comes from the [Best-Seller progressão](BestsellerProgression.html "Seção 9.7: The Best-Seller Progressão"). 
+Observe que a progressão de "Despacito" vem da [progressão Best-Seller](BestsellerProgression.html "Seção 9.7: A Progressão Best-Seller").
 
-Figura 14.6.20. Bieber, Michaels, Tranter, Moore, and Tucker, “Sorry”
+Figura 14.6.20. Bieber, Michaels, Tranter, Moore e Tucker, "Sorry"
 
-Figura 14.6.21. Karen Marie Ørsted, Jonnali Parmenius, and Uzoechi Emenike, “Final Song” (2016)
+Figura 14.6.21. Karen Marie Orsted, Jonnali Parmenius e Uzoechi Emenike, "Final Song" (2016)
 
-Figura 14.6.22. Adam Levine, John Ryan, Jacob Kasher Hindlin, Justin Tranter, and Phil Shaouy, “Cold” (2017)
+Figura 14.6.22. Adam Levine, John Ryan, Jacob Kasher Hindlin, Justin Tranter e Phil Shaouy, "Cold" (2017)
 
-In the next two sections, we will examine expansions of the 3+3+2 ritmo 
+Nas próximas duas seções, examinaremos expansões do ritmo 3+3+2.
 
-###  Subsection 14.6.2 3+3+3+3+2+2
+###  Subseção 14.6.2 3+3+3+3+2+2
 
-In this section, we will see each number in the 3+3+2 padrão repeated, generating the 3+3+3+3+2+2 padrão. 
+Nesta seção, veremos cada número no padrão 3+3+2 repetido, gerando o padrão 3+3+3+3+2+2.
 
 ![](external/images/unit3/texture-3-3-3-3-2-2-basic.svg)
 
-Listen for the 3+3+3+3+2+2 ritmo in the following examples. 
+Ouça o ritmo 3+3+3+3+2+2 nos exemplos a seguir.
 
-Figura 14.6.23. U2, “Beautiful Day” (2000)
+Figura 14.6.23. U2, "Beautiful Day" (2000)
 
-Figura 14.6.24. Aluna Frances and George Reid, “You Know You Like It” (2012)
+Figura 14.6.24. Aluna Frances e George Reid, "You Know You Like It" (2012)
 
-Figura 14.6.25. Janee Bennett, Jessica Glynne, Jack Patterson, and Ina Wroldsen, “Hold My Hand” (2015)
+Figura 14.6.25. Janee Bennett, Jessica Glynne, Jack Patterson e Ina Wroldsen, "Hold My Hand" (2015)
 
-###  Subsection 14.6.3 8 Groups of 3 Plus 4 Groups of 2
+###  Subseção 14.6.3 8 Grupos de 3 Mais 4 Grupos de 2
 
-the 3+3+2 padrão can also be expanded to 8 groups of 3 sixteenth notas followed by 4 groups of 2 sixteenth notas, as shown in the example below. 
+O padrão 3+3+2 também pode ser expandido para 8 grupos de 3 semicolcheias seguidos por 4 grupos de 2 semicolcheias, como mostrado no exemplo abaixo.
 
 ![](external/images/unit3/texture-3-times-8-basic.svg)
 
-Listen for this ritmo in the examples below. 
+Ouça esse ritmo nos exemplos abaixo.
 
 ![](external/images/unit3/texture-3-times-8-ghostbusters.svg)
 
-Figura 14.6.26. Ray Parker, Jr., “Ghostbusters” (1984)
+Figura 14.6.26. Ray Parker, Jr., "Ghostbusters" (1984)
 
-Figura 14.6.27. Pink, Max Martin, Johan Schuster, “Raise Your Glass” (2010)
+Figura 14.6.27. Pink, Max Martin, Johan Schuster, "Raise Your Glass" (2010)
 
-Figura 14.6.28. Too Many Zooz, “Warriors” (2016)
+Figura 14.6.28. Too Many Zooz, "Warriors" (2016)
 
-###  Subsubsection 14.6.1 Other Combinations of 3s and 2s
+###  Subsubseção 14.6.1 Outras Combinações de 3s e 2s
 
-You will also find other combinations of 3s and 2s (or 3s and 4s). 
+Você também encontrará outras combinações de 3s e 2s (ou 3s e 4s).
 
-![](external/images/unit3/texture-3-3-2-party-rock-acordes.svg)
+![](external/images/unit3/texture-3-3-2-party-rock-chords.svg)
 
-Figura 14.6.29. Stefan Gordy, Skyler Gordy, David Listenbee, Peter Schroeder, “Party Rock Anthem” (2011)
+Figura 14.6.29. Stefan Gordy, Skyler Gordy, David Listenbee, Peter Schroeder, "Party Rock Anthem" (2011)
 
-Notice that this progressão is from the [i–VII–VI–VII progressão](i-VII-VI-VII.html "Seção 9.8: The i–VII–VI–VII Progressão"). The ritmo in the above example is dissected below. 
+Observe que essa progressão vem da [progressão i–VII–VI–VII](i-VII-VI-VII.html "Seção 9.8: A Progressão i–VII–VI–VII"). O ritmo no exemplo acima é analisado abaixo.
 
 ![](external/images/unit3/texture-3-3-2-3-3-4-3-3-basic.svg)
 
-Listen for the 3+3+4+3+3 ritmo in the following examples. 
+Ouça o ritmo 3+3+4+3+3 nos exemplos a seguir.
 
-Figura 14.6.30. Onika Maraj, Nadir Khayat, Carl Falk, Rami Yacoub, Wayne Hector, and Bilal Hajji, “Starships” (2012)
+Figura 14.6.30. Onika Maraj, Nadir Khayat, Carl Falk, Rami Yacoub, Wayne Hector e Bilal Hajji, "Starships" (2012)
 
-Figura 14.6.31. Max Martin, Savan Kotecha, Ilya Salmanzadeh, Amethyst Kelly, Ariana Grande, “Problem” (2014)
+Figura 14.6.31. Max Martin, Savan Kotecha, Ilya Salmanzadeh, Amethyst Kelly, Ariana Grande, "Problem" (2014)
 
-One also finds the 3+3+4+3+3 padrão in the second compasso of “Tik Tok,” an example from earlier in the chapter. 
+Também encontramos o padrão 3+3+4+3+3 no segundo compasso de "Tik Tok", um exemplo anterior deste capítulo.
 
 ![](external/images/unit3/texture-12and-kesha.svg)
 
-Figura 14.6.32. Kesha Sebert, Lukasz Gottwald, Benny Blanco, “Tik Tok” (2009)
+Figura 14.6.32. Kesha Sebert, Lukasz Gottwald, Benny Blanco, "Tik Tok" (2009)
 
-Notice that this progressão comes from a rotation of the [i–VII–VI–VII progressão](i-VII-VI-VII.html "Seção 9.8: The i–VII–VI–VII Progressão").
+Observe que essa progressão vem de uma rotação da [progressão i–VII–VI–VII](i-VII-VI-VII.html "Seção 9.8: A Progressão i–VII–VI–VII").

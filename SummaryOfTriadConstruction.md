@@ -1,24 +1,24 @@
-##  Seção 6.6 Summary
+##  Secao 6.6 Resumo
 
-Tríade construction is summarized in the following table. 
+A construcao de triades esta resumida na tabela a seguir.
 
-| Inferior Intervalo | Superior Intervalo  
----|---|---  
-Augmented: | M3  
-(4 half steps) | M3  
-(4 half steps)  
-Major: | M3  
-(4 half steps) | m3  
-(3 half steps)  
-Minor: | m3  
-(3 half steps) | M3  
-(4 half steps)  
-Diminished: | m3  
-(3 half steps) | m3  
-(3 half steps)  
-Sus2: | M2  
-(2 half steps) | P4  
-(5 half steps)  
-Sus4: | P4  
-(5 half steps) | M2  
-(2 half steps)
+| Intervalo Inferior | Intervalo Superior
+---|---|---
+Aumentada: | M3
+(4 semitons) | M3
+(4 semitons)
+Maior: | M3
+(4 semitons) | m3
+(3 semitons)
+Menor: | m3
+(3 semitons) | M3
+(4 semitons)
+Diminuta: | m3
+(3 semitons) | m3
+(3 semitons)
+Sus2: | M2
+(2 semitons) | 4J
+(5 semitons)
+Sus4: | 4J
+(5 semitons) | M2
+(2 semitons)

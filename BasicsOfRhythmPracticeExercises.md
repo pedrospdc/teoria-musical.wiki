@@ -1,105 +1,105 @@
-##  Exercises 4.7 Exercícios Práticos
+##  Exercícios 4.7 Exercícios Práticos
 
 ### 1.
 
-After listening to each example, specify the meter (e.g., “compound triple”). 
+Após ouvir cada exemplo, especifique a métrica (ex.: "ternário composto").
 
-(a) Lin-Manuel Miranda, “First Burn” 
+(a) Lin-Manuel Miranda, "First Burn"
 
-(b) Al Green, Willie Mitchell, Al Jackson Jr., “Let’s Stay Together” 
+(b) Al Green, Willie Mitchell, Al Jackson Jr., "Let's Stay Together"
 
-(c) Pat Metheny and Lyle Mays, “Minuano (Six Eight)” 
+(c) Pat Metheny e Lyle Mays, "Minuano (Six Eight)"
 
-(d) Traditional Scottish Gaelic tune, text by Eleanor Farjeon, “Morning Has Broken” 
+(d) Melodia tradicional gaélica escocesa, texto de Eleanor Farjeon, "Morning Has Broken"
 
-(e) Guy Lawrence, Howard Lawrence, James Napier, and Sam Smith, “Disclosure” 
+(e) Guy Lawrence, Howard Lawrence, James Napier e Sam Smith, "Disclosure"
 
-Answer.
+Resposta.
 
-  1. Compound Duple (or Compound Quadruple) 
+  1. Binário Composto (ou Quaternário Composto)
 
-  2. Simple Quadruple (or Simple Duple) 
+  2. Quaternário Simples (ou Binário Simples)
 
-  3. Simple Triple 
+  3. Ternário Simples
 
-  4. Compound Triple 
+  4. Ternário Composto
 
-  5. Compound Duple (or Compound Quadruple 
+  5. Binário Composto (ou Quaternário Composto
 
 ### 2.
 
-For each example, specify the implied fórmula de compasso and the meter (e.g., “simple duple”). 
+Para cada exemplo, especifique a fórmula de compasso implícita e a métrica (ex.: "binário simples").
 
 ![](external/images/unit1/PRAC-EXER-Rhy-Beeth-Op-110-III.svg)
 
-a. Time Signature:  Meter: 
+a. Fórmula de Compasso:  Métrica:
 
 ![](external/images/unit1/PRAC-EXER-Rhy-Corelli-Op-5-No-1.svg)
 
-b. Time Signature:  Meter: 
+b. Fórmula de Compasso:  Métrica:
 
 ![](external/images/unit1/PRAC-EXER-Rhy-Moz-K-283.svg)
 
-c. Time Signature:  Meter: 
+c. Fórmula de Compasso:  Métrica:
 
 ![](external/images/unit1/PRAC-EXER-Gervaise-Pavane.svg)
 
-d. Time Signature:  Meter: 
+d. Fórmula de Compasso:  Métrica:
 
-Answer.
+Resposta.
 
-a. Time Signature: \\(\begin{smallmatrix}12\\\16\end{smallmatrix}\\); Meter: Compound Quadruple 
+a. Fórmula de Compasso: $\begin{smallmatrix}12\\\16\end{smallmatrix}$; Métrica: Quaternário Composto
 
-b. Time Signature: \\(\begin{smallmatrix}3\\\2\end{smallmatrix}\\); Meter: Simple Triple 
+b. Fórmula de Compasso: $\begin{smallmatrix}3\\\2\end{smallmatrix}$; Métrica: Ternário Simples
 
-c. Time Signature: \\(\begin{smallmatrix}3\\\8\end{smallmatrix}\\); Meter: Simple Triple 
+c. Fórmula de Compasso: $\begin{smallmatrix}3\\\8\end{smallmatrix}$; Métrica: Ternário Simples
 
-d. Time Signature: \\(\begin{smallmatrix}4\\\2\end{smallmatrix}\\); Meter: Simple Quadruple 
+d. Fórmula de Compasso: $\begin{smallmatrix}4\\\2\end{smallmatrix}$; Métrica: Quaternário Simples
 
 ### 3.
 
-Use one nota value (with one or two dots as necessary) to show the sum of all the rhythmic values given. 
+Use uma figura de duração (com um ou dois pontos de aumento, conforme necessário) para mostrar a soma de todos os valores rítmicos apresentados.
 
 ![](external/images/unit1/PRAC-EXER-sum-of-rhy-values.svg)
 
-Answer.
+Resposta.
 
-1\. Dotted quarter nota 
+1\. Semínima pontuada
 
-2\. Eighth nota 
+2\. Colcheia
 
-3\. Dotted eighth nota 
+3\. Colcheia pontuada
 
-4\. Half nota 
+4\. Mínima
 
 ### 4.
 
-Specify the meter of each fórmula de compasso. 
+Especifique a métrica de cada fórmula de compasso.
 
-  1. The meter of \\(\begin{smallmatrix}4\\\2\end{smallmatrix}\\) is: 
+  1. A métrica de $\begin{smallmatrix}4\\\2\end{smallmatrix}$ é:
 
-  2. The meter of \\(\begin{smallmatrix}9\\\16\end{smallmatrix}\\) is: 
+  2. A métrica de $\begin{smallmatrix}9\\\16\end{smallmatrix}$ é:
 
-  3. The meter of \\(\begin{smallmatrix}3\\\4\end{smallmatrix}\\) is: 
+  3. A métrica de $\begin{smallmatrix}3\\\4\end{smallmatrix}$ é:
 
-Answer.
+Resposta.
 
-  1. The meter of \\(\begin{smallmatrix}4\\\2\end{smallmatrix}\\) is _simple quadruple_
+  1. A métrica de $\begin{smallmatrix}4\\\2\end{smallmatrix}$ é _quaternário simples_
 
-  2. The meter of \\(\begin{smallmatrix}9\\\16\end{smallmatrix}\\) is _compound triple_
+  2. A métrica de $\begin{smallmatrix}9\\\16\end{smallmatrix}$ é _ternário composto_
 
-  3. The meter of \\(\begin{smallmatrix}3\\\4\end{smallmatrix}\\) is _simple triple_
+  3. A métrica de $\begin{smallmatrix}3\\\4\end{smallmatrix}$ é _ternário simples_
 
 ### 5.
 
-Correct the incorrect rhythmic notation in each example in order to show the beats. The subdivisions grouped into beats are shown in parentheses above the rhythms to be corrected. 
+Corrija a notação rítmica incorreta em cada exemplo para mostrar os tempos. As subdivisões agrupadas em tempos são mostradas entre parênteses acima dos ritmos a serem corrigidos.
 
 ![](external/images/unit1/PRAC-EXER-Rhy-Correction.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit1/PRAC-EXER-Rhy-Correction-ANSWER.svg)
 
-Click [here to download the homework.](http://musictheory.pugetsound.edu/hw/MT21C_HW_3.pdf)
+Clique [aqui para baixar a tarefa.](http://musictheory.pugetsound.edu/hw/MT21C_HW_3.pdf)
 
-PDF versions of the textbook, homework exercises, and exercícios práticos can be found at [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)
+Versões em PDF do livro-texto, exercícios para casa e exercícios práticos podem ser encontradas em [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)

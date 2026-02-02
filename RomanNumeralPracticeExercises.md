@@ -1,41 +1,41 @@
-##  Exercises 7.5 Exercícios Práticos
+##  Exercicios 7.5 Exercicios Praticos
 
 ### 1.
 
-Label the following acordes with lead sheet symbols (above) and Roman numerals (below). 
+Rotule os acordes a seguir com cifras (acima) e algarismos romanos (abaixo).
 
 ![](external/images/unit2/PRAC-EXER-RN-analysis.svg)
 
-Answer.
+Resposta.
 
-1\. \\(\left.\text{F}^♯{}\text{m}\right.\\), \\(\left.\text{ii}\right.\\); 2. \\(\left.\text{D}^♯{}^{\circ}{}\middle/\text{F}^{♯}\right.\\), \\(\left.\text{vii}^{\circ}{}\middle/\text{3rd}\right.\\); 3. \\(\left.\text{A}\right.\\), \\(\left.\text{VII}\right.\\); 4. \\(\left.\text{G}\right.\\), \\(\left.\text{V}\right.\\); 5. \\(\left.\text{B}\text{m}\middle/\text{F}^{♯}\right.\\), \\(\left.\text{ii}\middle/\text{5th}\right.\\)
+1\. $\text{F}^♯{}\text{m}$, $\text{ii}$; 2. $\text{D}^♯{}^{\circ}{}/\text{F}^{♯}$, $\text{vii}^{\circ}{}/\text{3rd}$; 3. $\text{A}$, $\text{VII}$; 4. $\text{G}$, $\text{V}$; 5. $\text{B}\text{m}/\text{F}^{♯}$, $\text{ii}/\text{5th}$
 
 ### 2.
 
-Given the Roman numeral and key, write the armadura de clave, notate the tríade, and label the acorde with a lead-sheet symbol (above). 
+Dado o algarismo romano e a tonalidade, escreva a armadura de clave, anote a triade e rotule o acorde com uma cifra (acima).
 
-![](external/images/unit2/PRAC-EXER-RN-writing-acordes.svg)
+![](external/images/unit2/PRAC-EXER-RN-writing-chords.svg)
 
-Answer.
+Resposta.
 
-1\. \\(\left.\text{C}\right.\\), \\(\text{C}\\)\\(\text{E}^♮\\)\\(\text{G}\\); 2. \\(\left.\text{G}\middle/\text{D}\right.\\), \\(\text{D}\\)\\(\text{G}\\)\\(\text{B}\\); 3. \\(\left.\text{A}^{\circ}{}\right.\\), \\(\text{A}^♮\\)\\(\text{C}\\)\\(\text{E}^♭\\)
+1\. $\text{C}$, $\text{C}$$\text{E}^♮$$\text{G}$; 2. $\text{G}/\text{D}$, $\text{D}$$\text{G}$$\text{B}$; 3. $\text{A}^{\circ}{}$, $\text{A}^♮$$\text{C}$$\text{E}^♭$
 
 ### 3.
 
-Label lead-sheet symbols above and Roman numerals below and analyze the type of cadência that ends the phrase. 
+Rotule as cifras acima e os algarismos romanos abaixo e analise o tipo de cadencia que encerra a frase.
 
-Thomas a’Becket, “Columbia, the Gem of the Ocean” 
+Thomas a'Becket, "Columbia, the Gem of the Ocean"
 
-![](external/images/unit2/PRAC-EXER-cadências-columbia.svg)
+![](external/images/unit2/PRAC-EXER-cadences-columbia.svg)
 
-Bob Marley, “Could You Be Loved” 
+Bob Marley, "Could You Be Loved"
 
-![](external/images/unit2/PRAC-EXER-cadências-could-you-be.svg)
+![](external/images/unit2/PRAC-EXER-cadences-could-you-be.svg)
 
-Answer.
+Resposta.
 
-a. “Columbia, the Gem of the Ocean”: 1. \\(\left.\text{G}\right.\\), \\(\left.\text{I}\right.\\); 2. \\(\left.\text{D}\right.\\), \\(\left.\text{V}\right.\\); 3. \\(\left.\text{G}\right.\\), \\(\left.\text{I}\right.\\); 4. \\(\left.\text{C}\right.\\), \\(\left.\text{IV}\right.\\); 5. \\(\left.\text{G}\right.\\), \\(\left.\text{I}\right.\\); 6. \\(\left.\text{D}\right.\\), \\(\left.\text{V}\right.\\); Cadência type = Half Cadência (HC) 
+a. "Columbia, the Gem of the Ocean": 1. $\text{G}$, $\text{I}$; 2. $\text{D}$, $\text{V}$; 3. $\text{G}$, $\text{I}$; 4. $\text{C}$, $\text{IV}$; 5. $\text{G}$, $\text{I}$; 6. $\text{D}$, $\text{V}$; Tipo de cadencia = Meia Cadencia (MC)
 
-b. “Could You Be Loved”: 1. \\(\left.\text{D}\right.\\), \\(\left.\text{I}\right.\\); 2. \\(\left.\text{B}\text{m}\right.\\), \\(\left.\text{vi}\right.\\); 3. \\(\left.\text{G}\right.\\), \\(\left.\text{IV}\right.\\); 4. \\(\left.\text{D}\right.\\), \\(\left.\text{I}\right.\\); Cadência type = Plagal Cadência (PC) 
+b. "Could You Be Loved": 1. $\text{D}$, $\text{I}$; 2. $\text{B}\text{m}$, $\text{vi}$; 3. $\text{G}$, $\text{IV}$; 4. $\text{D}$, $\text{I}$; Tipo de cadencia = Cadencia Plagal (CP)
 
-Click [here to download the homework.](http://musictheory.pugetsound.edu/hw/MT21C_HW_6.pdf)
+Clique [aqui para baixar o dever de casa.](http://musictheory.pugetsound.edu/hw/MT21C_HW_6.pdf)

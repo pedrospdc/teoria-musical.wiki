@@ -1,67 +1,67 @@
-##  Seção 26.7 Condução de Vozes Root Position Tríades in Four Parts
+##  Secao 26.7 Conducao de Vozes com Triades em Posicao Fundamental a Quatro Vozes
 
-We are writing in four parts but tríades have three notas. We will double the root of every root position acorde. (The root is in the bass when a tríade is in root position, so we are doubling the bass nota in an superior part.) 
+Estamos escrevendo a quatro vozes, mas as triades tem tres notas. Dobraremos a fundamental de todo acorde em posicao fundamental. (A fundamental esta no baixo quando a triade esta em posicao fundamental, portanto estamos dobrando a nota do baixo em uma voz superior.)
 
-###  Principle 26.7.1. Doubling rule for root position tríades.
+###  Principio 26.7.1. Regra de dobramento para triades em posicao fundamental.
 
-Always double the root in root position tríades. 
+Sempre dobre a fundamental nas triades em posicao fundamental.
 
-To move from one acorde to the next, consider the intervalo that occurs melodically in the bass line between the current acorde and subsequent one. 
+Para passar de um acorde ao seguinte, considere o intervalo que ocorre melodicamente na linha do baixo entre o acorde atual e o proximo.
 
-###  Subsection 26.7.1 Bass movement of the intervalo of a 3rd or 6th
+###  Subsecao 26.7.1 Movimento do baixo por intervalo de 3a ou 6a
 
-In the superior three parts (soprano, alto, and tenor): retain the two common tones and move the other voice by step 
+Nas tres vozes superiores (soprano, contralto e tenor): mantenha as duas notas comuns e mova a outra voz por grau conjunto
 
 ![](external/images/unit8/voice-leading-3rd-or-6th-in-bass.svg)
 
 Figura 26.7.2.
 
-###  Subsection 26.7.2 Bass movement of the intervalo of a 4th or 5th
+###  Subsecao 26.7.2 Movimento do baixo por intervalo de 4a ou 5a
 
-In the superior three parts, do one of the following: 
+Nas tres vozes superiores, faca uma das seguintes opcoes:
 
-  1. Retain the common tone and move the other two voices by step 
+  1. Mantenha a nota comum e mova as outras duas vozes por grau conjunto
 
 ![](external/images/unit8/voiceleading-4th-or-5th-in-bass.svg)
 
-  2. Move all of the superior voices in the same direction (each superior voice will move by a 2nd or 3rd to the mais próxima acorde member in the second acorde) 
+  2. Mova todas as vozes superiores na mesma direcao (cada voz superior se movera por 2a ou 3a ate o membro mais proximo do segundo acorde)
 
 ![](external/images/unit8/voiceleading-4th-or-5th-part-2.svg)
 
-###  Subsection 26.7.3 Bass movement of the intervalo of a 2nd
+###  Subsecao 26.7.3 Movimento do baixo por intervalo de 2a
 
-Move the three superior parts in contrary motion to the bass line. 
+Mova as tres vozes superiores em movimento contrario a linha do baixo.
 
 ![](external/images/unit8/voiceleading-2nd-in-bass.svg)
 
 Figura 26.7.3.
 
-There is one exception, which leads us to the following principle: 
+Ha uma excecao, que nos leva ao seguinte principio:
 
-####  Principle 26.7.4. Condução de vozes the deceptive progressão.
+####  Principio 26.7.4. Conducao de vozes na progressao deceptiva.
 
-When the bass moves by the intervalo of a 2nd in the deceptive progressão in the minor mode (V–VI in C minor), _always_ move the 3rd of the V acorde up by step while the other notas (the 5th and the doubled root) move in contrary motion to the bass. 
+Quando o baixo se move por intervalo de 2a na progressao deceptiva no modo menor (V-VI em Do menor), _sempre_ mova a 3a do acorde de V um grau acima enquanto as outras notas (a 5a e a fundamental dobrada) se movem em movimento contrario ao baixo.
 
-In this situation, two voices move in an upward direction and two voices move in a downward direction. This results in a doubled 3rd in the VI acorde. In the major mode, use this voice-leading solution if \\(\hat{7} \\) is in the soprano voice (because it is a tendency tone—see [Item 1](RulesOfMelody.html#TendencyTones "Item 1") in [Seção 26.5](RulesOfMelody.html "Seção 26.5: Rules of Melody")). 
+Nessa situacao, duas vozes se movem em direcao ascendente e duas vozes se movem em direcao descendente. Isso resulta em uma 3a dobrada no acorde de VI. No modo maior, use essa solucao de conducao de vozes se $\hat{7} $ estiver na voz de soprano (porque e uma nota de tendencia — veja o [Item 1](RulesOfMelody.html#TendencyTones "Item 1") na [Secao 26.5](RulesOfMelody.html "Secao 26.5: Regras de Melodia")).
 
-![](external/images/unit8/voice-leading-deceptive-cadência-minor.svg)
+![](external/images/unit8/voice-leading-deceptive-cadence-minor.svg)
 
-Figura 26.7.5. Condução de vozes the deceptive progressão in minor
+Figura 26.7.5. Conducao de vozes na progressao deceptiva em menor
 
-The following two examples demonstrate the two possible ways to deal with the deceptive progressão in the major mode. 
+Os dois exemplos a seguir demonstram as duas maneiras possiveis de lidar com a progressao deceptiva no modo maior.
 
-![](external/images/unit8/voice-leading-deceptive-cadência-A.svg)
+![](external/images/unit8/voice-leading-deceptive-cadence-A.svg)
 
-Figura 26.7.6. \\(\hat{7} \\) in the soprano voice in the deceptive progressão in major
+Figura 26.7.6. $\hat{7} $ na voz de soprano na progressao deceptiva em maior
 
-![](external/images/unit8/voice-leading-deceptive-cadência-B.svg)
+![](external/images/unit8/voice-leading-deceptive-cadence-B.svg)
 
-Figura 26.7.7. \\(\hat{7} \\) in an inner voice in the deceptive progressão in major
+Figura 26.7.7. $\hat{7} $ em uma voz interna na progressao deceptiva em maior
 
-###  Subsection 26.7.4 Repetition of the bass nota
+###  Subsecao 26.7.4 Repeticao da nota do baixo
 
-Repeat the superior three notas or arpeggiate the superior notas to different acorde members while maintaining the voicing of a doubled the root, one 3rd and one 5th. 
+Repita as tres notas superiores ou arpeje as notas superiores para diferentes membros do acorde, mantendo a disposicao de uma fundamental dobrada, uma 3a e uma 5a.
 
 ![](external/images/unit8/voice-leading-repeated-roots-in-bass.svg)
 
-Figura 26.7.8. Repeated notas in the bass line
+Figura 26.7.8. Notas repetidas na linha do baixo

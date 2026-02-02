@@ -1,15 +1,15 @@
-##  Seção 21.3 Analyzing Augmented Sixth Acordes
+##  Secao 21.3 Analisando Acordes de Sexta Aumentada
 
-Since our process for analyzing acordes has been to stack them up in thirds to determine the root and quality, it is worth examing these four augmented sixth acordes as stacks of thirds. 
+Uma vez que nosso processo para analisar acordes tem sido empilha-los em tercas para determinar a fundamental e a qualidade, vale a pena examinar esses quatro acordes de sexta aumentada como empilhamentos de tercas.
 
 ![](external/images/unit4/aug-6-stacked-in-3rds.svg)
 
-Figura 21.3.1. Augmented Sixth Acordes Stacked in Thirds
+Figura 21.3.1. Acordes de Sexta Aumentada Empilhados em Tercas
 
-Notice that all augmented sixth acordes contain a \\(\left.\text{}^{\circ}{}\right.\\)3 when stacked in 3rds. None of the acordes we have studied so far contain diminished thirds. 
+Observe que todos os acordes de sexta aumentada contem uma $\text{}^{\circ}{}$3 quando empilhados em tercas. Nenhum dos acordes que estudamos ate agora contem tercas diminutas.
 
-###  Principle 21.3.2. Augmented Sixth Acordes.
+###  Principio 21.3.2. Acordes de Sexta Aumentada.
 
-When you encounter a acorde with a diminished third, it is an augmented sixth acorde. 
+Quando voce encontrar um acorde com uma terca diminuta, trata-se de um acorde de sexta aumentada.
 
-Once you determine the acorde you are analyzing has a \\(\left.\text{}^{\circ}{}\right.\\)3, _analyze the escala degrees_ to determine which type of augmented sixth acorde it is.
+Depois de determinar que o acorde que voce esta analisando possui uma $\text{}^{\circ}{}$3, _analise os graus da escala_ para determinar de qual tipo de acorde de sexta aumentada se trata.

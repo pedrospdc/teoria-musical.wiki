@@ -1,21 +1,21 @@
-##  Seção 11.3 Fragment
+##  Secao 11.3 Fragmento
 
-While the motive is usually defined as the smallest identifiable melodic idea in a composition, “compound” motives can be broken into fragments (sometimes called “germs”). 
+Embora o motivo seja geralmente definido como a menor ideia melodica identificavel em uma composicao, motivos "compostos" podem ser divididos em fragmentos (as vezes chamados de "germes").
 
-In J.S. Bach’s Invention 1 in C Major I, the opening 7-nota compound motive can be divided into two overlapping four-nota fragments that can each be developed independently. 
+Na Invencao 1 em Do Maior de J.S. Bach, o motivo composto inicial de 7 notas pode ser dividido em dois fragmentos de quatro notas sobrepostos, que podem ser desenvolvidos independentemente.
 
 ![](external/images/unit2/motive-fragment-inv1.svg)
 
-Figura 11.3.1. Fragmentation of motive 1 in C Major Invention
+Figura 11.3.1. Fragmentacao do motivo 1 na Invencao em Do Maior
 
-Here again is the example of development (in augmentation) of fragment “a.” 
+Aqui novamente esta o exemplo de desenvolvimento (em aumentacao) do fragmento "a."
 
 ![](external/images/unit2/motive-augmentation-invention1.svg)
 
-Figura 11.3.2. Development of fragment “a” in Invention 1
+Figura 11.3.2. Desenvolvimento do fragmento "a" na Invencao 1
 
-In the following example Bach develops an inversion of fragment “b” leading into a cadência in G major. 
+No exemplo a seguir, Bach desenvolve uma inversao do fragmento "b" conduzindo a uma cadencia em Sol maior.
 
 ![](external/images/unit2/motive-fragment-inv1-fragb.svg)
 
-Figura 11.3.3. Development of fragment “b” in Invention 1
+Figura 11.3.3. Desenvolvimento do fragmento "b" na Invencao 1

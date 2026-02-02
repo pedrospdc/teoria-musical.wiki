@@ -1,19 +1,19 @@
-##  Seção 19.3 Analyzing and Writing Borrowed Acordes
+##  Secao 19.3 Analisando e Escrevendo Acordes Emprestados
 
-Unlike secondary acordes, you merely nota the root, quality, and inversion of a borrowed acorde in your Roman numeral analysis. 
+Diferentemente dos acordes secundarios, na analise com algarismos romanos de um acorde emprestado voce apenas indica a fundamental, a qualidade e a inversao.
 
-So, for the following acorde: 
+Portanto, para o seguinte acorde:
 
-![](external/images/unit4/mode-mix-analyzing-acordes.svg)
+![](external/images/unit4/mode-mix-analyzing-chords.svg)
 
-Notice that the root is A when you stack the notas in 3rds, and A is \\(\hat{2} \\) in G major. The quality is half–diminished since the 3rds stack as m3–m3–M3, making this a \\(\left.\text{ii}^ø{}^{7}\right.\\) acorde. Since C, the 3rd of the acorde, is in the bass, the correct analysis is \\(\left.\text{ii}^ø{}^{6}_{5}\right.\\). 
+Observe que a fundamental e La quando voce empilha as notas em tercas, e La e $\hat{2} $ em Sol maior. A qualidade e meio-diminuta, pois as tercas se empilham como 3m--3m--3M, formando um acorde $\text{ii}^ø{}^{7}$. Como Do, a terca do acorde, esta no baixo, a analise correta e $\text{ii}^ø{}^{6}_{5}$.
 
-To write a borrowed acorde from a Roman numeral, be sure to _pay close attention to the quality of the Roman numeral_. 
+Para escrever um acorde emprestado a partir de um algarismo romano, certifique-se de _prestar muita atencao a qualidade do algarismo romano_.
 
-A: ♭\\(\left.\text{VI}\right.\\)
+La: $\flat\text{VI}$
 
-♭\\(\left.\text{VI}\right.\\) is built on ♭\\(\hat{6} \\). Determine ♭\\(\hat{6} \\) in A major, which is F♮, then stack 3rds in the configuration M3–m3. The resulting tríade contains F♮–A–C♮. 
+$\flat\text{VI}$ e construido sobre $\flat\hat{6} $. Determine $\flat\hat{6} $ em La maior, que e Fa natural, entao empilhe tercas na configuracao 3M--3m. A triade resultante contem Fa natural--La--Do natural.
 
-![](external/images/unit4/mode-mix-writing-a-acorde.svg)
+![](external/images/unit4/mode-mix-writing-a-chord.svg)
 
-Be careful of flats before Roman numerals. Flats mean to inferior a root a m2 _in the key signature_ , _not_ to literally put a bemol in front of the root of a acorde.
+Tenha cuidado com bemois antes de algarismos romanos. Bemois significam abaixar a fundamental em uma 2m _na armadura de clave_, e _nao_ colocar literalmente um bemol na frente da fundamental do acorde.

@@ -1,37 +1,37 @@
-##  Seção 9.8 The i–VII–VI–VII Progressão
+##  Secao 9.8 A Progressao i-VII-VI-VII
 
-The \\(\left.\text{i}\right.\\)–\\(\left.\text{VII}\right.\\)–\\(\left.\text{VI}\right.\\)–\\(\left.\text{VII}\right.\\) (\\(\left.\text{A}\text{m}\right.\\)–\\(\left.\text{G}\right.\\)–\\(\left.\text{F}\right.\\)–\\(\left.\text{G}\right.\\)) progressão is similar to the descending \\(\hat{1} \\) –♭\\(\hat{7} \\)–♭\\(\hat{6} \\)–\\(\hat{5} \\) bass line of the “Andalusian progressão” (\\(\left.\text{A}\text{m}\right.\\)–\\(\left.\text{G}\right.\\)–\\(\left.\text{F}\right.\\)–\\(\left.\text{E}\right.\\)) in flamenco music, with the exception of the last bass nota or acorde. 
+A progressao $\text{i}$–$\text{VII}$–$\text{VI}$–$\text{VII}$ ($\text{A}\text{m}$–$\text{G}$–$\text{F}$–$\text{G}$) e semelhante a linha de baixo descendente $\hat{1} $ –b$\hat{7} $–b$\hat{6} $–$\hat{5} $ da "progressao andaluza" ($\text{A}\text{m}$–$\text{G}$–$\text{F}$–$\text{E}$) na musica flamenca, com excecao da ultima nota ou acorde do baixo.
 
-Here are examples of the \\(\left.\text{i}\right.\\)–\\(\left.\text{VII}\right.\\)–\\(\left.\text{VI}\right.\\)–\\(\left.\text{VII}\right.\\) progressão. 
+Aqui estao exemplos da progressao $\text{i}$–$\text{VII}$–$\text{VI}$–$\text{VII}$.
 
 ![](external/images/unit2/harmony-i-VII-VI-stairway.svg)
 
-Figura 9.8.1. Jimmy Page and Robert Plant, “Stairway to Heaven” (acordes and bass line only) (1970)
+Figura 9.8.1. Jimmy Page e Robert Plant, "Stairway to Heaven" (apenas acordes e linha do baixo) (1970)
 
 ![](external/images/unit2/harmony-i-VII-VI-rolling-in-the.svg)
 
-Figura 9.8.2. Adele Adkins and Paul Epworth, “Rolling In The Deep” (acordes and bass line only) (2010)
+Figura 9.8.2. Adele Adkins e Paul Epworth, "Rolling In The Deep" (apenas acordes e linha do baixo) (2010)
 
-The \\(\left.\text{i}\right.\\)–\\(\left.\text{VII}\right.\\)–\\(\left.\text{VI}\right.\\)–\\(\left.\text{VII}\right.\\) progressão can also be rotated to become \\(\left.\text{VI}\right.\\)–\\(\left.\text{VII}\right.\\)–\\(\left.\text{i}\right.\\)–\\(\left.\text{VII}\right.\\). 
+A progressao $\text{i}$–$\text{VII}$–$\text{VI}$–$\text{VII}$ tambem pode ser rotacionada para se tornar $\text{VI}$–$\text{VII}$–$\text{i}$–$\text{VII}$.
 
 ![](external/images/unit2/harmony-i-VII-VI-rotation-diagram.svg)
 
-Figura 9.8.3. The \\(\left.\text{i}\right.\\)–\\(\left.\text{VII}\right.\\)–\\(\left.\text{VI}\right.\\)–\\(\left.\text{VII}\right.\\) progressão rotating to \\(\left.\text{VI}\right.\\)–\\(\left.\text{VII}\right.\\)–\\(\left.\text{i}\right.\\)–\\(\left.\text{VII}\right.\\)
+Figura 9.8.3. A progressao $\text{i}$–$\text{VII}$–$\text{VI}$–$\text{VII}$ rotacionando para $\text{VI}$–$\text{VII}$–$\text{i}$–$\text{VII}$
 
-In some cases, the fourth acorde is eliminated. In that case, \\(\left.\text{VI}\right.\\)–\\(\left.\text{VII}\right.\\)–\\(\left.\text{i}\right.\\)–\\(\left.\text{VII}\right.\\) becomes \\(\left.\text{VI}\right.\\)–\\(\left.\text{VII}\right.\\)–\\(\left.\text{i}\right.\\)–\\(\left.\text{i}\right.\\), as in the following examples. 
+Em alguns casos, o quarto acorde e eliminado. Nesse caso, $\text{VI}$–$\text{VII}$–$\text{i}$–$\text{VII}$ torna-se $\text{VI}$–$\text{VII}$–$\text{i}$–$\text{i}$, como nos exemplos a seguir.
 
 ![](external/images/unit2/harmony-i-VII-VI-all-i-do.svg)
 
-Figura 9.8.4. Christopher Bridges, Calvin Broadus, Johnny Mollings, Lenny Mollings, William Roberts II, “All I Do Is Win” (acordes and bass line) (2010)
+Figura 9.8.4. Christopher Bridges, Calvin Broadus, Johnny Mollings, Lenny Mollings, William Roberts II, "All I Do Is Win" (acordes e linha do baixo) (2010)
 
 ![](external/images/unit2/harmony-i-VII-VI-glass.svg)
 
 Figura 9.8.5. Philip Glass, Metamorphosis Two (1989)
 
-The \\(\left.\text{i}\right.\\)–\\(\left.\text{VII}\right.\\)–\\(\left.\text{VI}\right.\\)–\\(\left.\text{VII}\right.\\) progressão can also be thought of as being in a major key: \\(\left.\text{vi}\right.\\)–\\(\left.\text{V}\right.\\)–\\(\left.\text{IV}\right.\\)–\\(\left.\text{V}\right.\\). 
+A progressao $\text{i}$–$\text{VII}$–$\text{VI}$–$\text{VII}$ tambem pode ser pensada como estando em uma tonalidade maior: $\text{vi}$–$\text{V}$–$\text{IV}$–$\text{V}$.
 
 ![](external/images/unit2/harmony-i-VII-VI-min-and-rel-maj.svg)
 
-Figura 9.8.6. The same progressão viewed from minor and relative major
+Figura 9.8.6. A mesma progressao vista a partir do menor e do relativo maior
 
-There are several more common harmonic progressions to explore in future chapters dealing with topics like [secondary acordes](ExamplesWithSecondaryDominants.html "Seção 17.1: Examples with Secondary Dominants"), [mode mixture](ModeMixtureSection.html "Seção 19.1: Mode Mixture"), [the Neapolitan acorde](ExamplesOfTheNeapolitanChord.html "Seção 20.2: Examples of the Neapolitan Acorde"), [augmented sixth acordes](ExamplesWithAugmentedSixthChords.html "Seção 21.5: Examples with Augmented Sixth Acordes"), and [jazz harmony](StandardChordProgressions.html "Seção 31.8: Standard Acorde Progressions").
+Ha varias outras progressoes harmonicas comuns a explorar em capitulos futuros que tratam de topicos como [acordes secundarios](ExamplesWithSecondaryDominants.html "Secao 17.1: Exemplos com Dominantes Secundarias"), [mistura de modos](ModeMixtureSection.html "Secao 19.1: Mistura de Modos"), [o acorde napolitano](ExamplesOfTheNeapolitanChord.html "Secao 20.2: Exemplos do Acorde Napolitano"), [acordes de sexta aumentada](ExamplesWithAugmentedSixthChords.html "Secao 21.5: Exemplos com Acordes de Sexta Aumentada") e [harmonia de jazz](StandardChordProgressions.html "Secao 31.8: Progressoes de Acordes Padrao").

@@ -1,47 +1,47 @@
-##  Seção 30.2 First Species Contraponto
+##  Secao 30.2 Contraponto de Primeira Especie
 
-In first species, we will write nota-against-nota contraponto in whole notas. You will be given a melody, called the _cantus firmus_ (abbreviated “ _c.f._ ”), against which you will write a contraponto. 
+Na primeira especie, escreveremos contraponto nota-contra-nota em semibreves. Voce recebera uma melodia, chamada de _cantus firmus_ (abreviado " _c.f._ "), contra a qual voce escrevera um contraponto.
 
 ![](external/images/unit10/ctrpt-1st-sp-cf-example.svg)
 
 Figura 30.2.1.
 
-Fux enumerates several rules to follow to write in proper sixteenth-century style (the style of Palestrina). Since this is a brief introduction to writing in species contraponto, the rules below are slightly modified and simplified. You would likely follow stricter rules in a semester-long course in contraponto. 
+Fux enumera diversas regras a serem seguidas para escrever no estilo adequado do seculo XVI (o estilo de Palestrina). Como esta e uma breve introducao a escrita em contraponto de especies, as regras abaixo estao ligeiramente modificadas e simplificadas. Voce provavelmente seguiria regras mais rigorosas em um curso semestral de contraponto.
 
-  1. Begin with an oitava or unison. 
+  1. Comece com uma oitava ou unissono.
 
 ![](external/images/unit10/ctrpt-1st-sp-start-w-8.svg)
 
-  2. End on an oitava or unison. 
+  2. Termine em uma oitava ou unissono.
 
-  3. Approach the ending oitava or unison by contrary motion; one of the parts will end with \\(\hat{7} \\)–\\(\hat{8} \\) while the other ends with \\(\hat{2} \\)–\\(\hat{1} \\). 
+  3. Aproxime-se da oitava ou unissono final por movimento contrario; uma das partes terminara com $\hat{7} $–$\hat{8} $ enquanto a outra termina com $\hat{2} $–$\hat{1} $.
 
 ![](external/images/unit10/ctrpt-1st-sp-end-6-8.svg)
 
-     1. If the example is in G mixolydian, D dorian, or A aeolian, use a sustenido to create the leading tone (F♯, C♯, and G♯ respectively). 
+     1. Se o exemplo estiver em Sol mixolidio, Re dorico ou La eolio, use um sustenido para criar a sensivel (Fa#, Do# e Sol# respectivamente).
 
 ![](external/images/unit10/ctrpt-1st-sp-use-sharps.svg)
 
-  4. Create consonant harmonic intervalos in each compasso (unisons, 3rds, 5ths, 6ths, and their compound versions—10ths, 12ths, 13ths, etc.). Dissonances (2nds, 4ths, 7ths) are not allowed in first species contraponto. 
+  4. Crie intervalos harmonicos consonantes em cada compasso (unissonos, tercas, quintas, sextas e suas versoes compostas — decimas, decimas segundas, decimas terceiras, etc.). Dissonancias (segundas, quartas, setimas) nao sao permitidas no contraponto de primeira especie.
 
 ![](external/images/unit10/ctrpt-1st-sp-all-poss-consonances.svg)
 
-     1. “Imperfect” consonances (3rds and 6ths) can be approached in any manner
+     1. Consonancias "imperfeitas" (tercas e sextas) podem ser abordadas de qualquer maneira
 
-        1. Do not use more than three consecutive 3rds or 6ths 
+        1. Nao use mais de tres tercas ou sextas consecutivas
 
-     2. “Perfect” consonances (unisons, 5ths, 8ves, 12ths) may only be approached in _contrary_ motion in order to avoid direct 5ths and direct 8ves (you may wish to review the [Types of Motion](TypesOfMotion.html "Seção 26.2: Types of Motion")). 
+     2. Consonancias "perfeitas" (unissonos, quintas, oitavas, decimas segundas) so podem ser abordadas por movimento _contrario_ para evitar quintas diretas e oitavas diretas (voce pode querer revisar os [Tipos de Movimento](TypesOfMotion.html "Secao 26.2: Tipos de Movimento")).
 
-     3. When the _cantus firmus_ is in the _upper_ part, write consonant intervalos of a unison, 3rd, 5th, or 6th _below_ the _cantus firmus_.
+     3. Quando o _cantus firmus_ estiver na parte _superior_, escreva intervalos consonantes de unissono, terca, quinta ou sexta _abaixo_ do _cantus firmus_.
 
-  5. Only the following leaps are allowed: 3rds, 4ths, 5ths, ascending minor sixths, and 8ves (review the [Rules of Melody](RulesOfMelody.html "Seção 26.5: Rules of Melody") with regard to direction changes after leaps). 
+  5. Apenas os seguintes saltos sao permitidos: tercas, quartas, quintas, sextas menores ascendentes e oitavas (revise as [Regras de Melodia](RulesOfMelody.html "Secao 26.5: Regras de Melodia") com relacao a mudancas de direcao apos saltos).
 
-  6. Avoid melodically outlining a tritone by changing directions at two turning points in a melody. 
+  6. Evite delinear melodicamente um tritono mudando de direcao em dois pontos de inflexao de uma melodia.
 
 ![](external/images/unit10/ctrpt-1st-sp-outlining-tritone.svg)
 
-  7. Avoid repeating notas in order to create a flowing melody 
+  7. Evite repetir notas para criar uma melodia fluente
 
-Following these rules may seem dry and uninspired, but these rules come from observations of nota-by-nota details in Renaissance compositions by composers like Palestrina and can make any composer better and more aware of what they are writing. 
+Seguir essas regras pode parecer arido e sem inspiracao, mas essas regras vem de observacoes de detalhes nota-por-nota em composicoes renascentistas de compositores como Palestrina e podem tornar qualquer compositor melhor e mais consciente do que esta escrevendo.
 
-[Go to First Species Exercícios Práticos](IntroductionToCounterpointExercises.html#first-species-exercises "Exercise 30.9.1").
+[Ir para os Exercicios Praticos de Primeira Especie](IntroductionToCounterpointExercises.html#first-species-exercises "Exercicio 30.9.1").

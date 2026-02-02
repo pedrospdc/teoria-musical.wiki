@@ -1,6 +1,6 @@
-##  Seção 13.7 The Elision
+##  Secao 13.7 A Elisao
 
-An elision is a special device for joining phrases together in an overlapping manner. In an elision, the final compasso of one phrase is simultaneously the first compasso of the next phrase. 
+Uma elisao e um recurso especial para unir frases de maneira sobreposta. Em uma elisao, o ultimo compasso de uma frase e simultaneamente o primeiro compasso da frase seguinte.
 
 ![](external/images/unit3/phrases-elision-mozart.svg)
 

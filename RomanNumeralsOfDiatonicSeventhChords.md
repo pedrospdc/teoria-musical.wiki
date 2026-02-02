@@ -1,17 +1,17 @@
-##  Seção 8.3 Roman Numerals of Diatonic Seventh Acordes
+##  Secao 8.3 Algarismos Romanos dos Acordes de Setima Diatonicos
 
-When notating seventh acordes with Roman numerals, there are a few conventions to follow. An uppercase Roman numeral means a major tríade and a lowercase Roman numeral means a minor tríade. Adding “7” after a Roman numeral means there is a minor seventh between the root and seventh of the acorde. Therefore, \\(\left.\text{V}^{7}\right.\\) means a major tríade with a minor seventh between the root and seventh and \\(\left.\text{vi}^{7}\right.\\) means a minor tríade and a minor seventh between the root and seventh. Add “M7” for a major seventh acorde (e.g., \\(\left.\text{I}\text{M}^{7}\right.\\)). The half-diminished symbol (\\(\left.\text{}^ø{}^{7}\right.\\)) means there is a diminished tríade with a minor seventh from root to seventh. The diminished symbol (\\(\left.\text{}^{\circ}{}^{7}\right.\\)) on a seventh acorde means the tríade is diminished and the distância from the root to seventh is a diminished seventh. 
+Ao anotar acordes de setima com algarismos romanos, ha algumas convencoes a seguir. Um algarismo romano maiusculo indica uma triade maior e um algarismo romano minusculo indica uma triade menor. Adicionar "7" apos um algarismo romano significa que ha uma setima menor entre a fundamental e a setima do acorde. Portanto, $\text{V}^{7}$ significa uma triade maior com uma setima menor entre a fundamental e a setima, e $\text{vi}^{7}$ significa uma triade menor com uma setima menor entre a fundamental e a setima. Adicione "M7" para um acorde de setima maior (ex.: $\text{I}\text{M}^{7}$). O simbolo de meio-diminuto ($\text{}^ø{}^{7}$) significa que ha uma triade diminuta com uma setima menor da fundamental ate a setima. O simbolo de diminuto ($\text{}^{\circ}{}^{7}$) em um acorde de setima significa que a triade e diminuta e a distancia da fundamental ate a setima e uma setima diminuta.
 
-Below are the diatonic seventh acordes used in major and minor and their Roman numerals. 
+Abaixo estao os acordes de setima diatonicos usados nos modos maior e menor e seus algarismos romanos.
 
-![Roman numerals for diatonic seventh acordes in major](external/images/unit2/7th-acordes-RN-in-major.svg)
+![Algarismos romanos para acordes de setima diatonicos no modo maior](external/images/unit2/7th-chords-RN-in-major.svg)
 
-Seu navegador não suporta a <audio> tag.
+Your browser does not support the <audio> tag.
 
-Figura 8.3.1. Roman numerals for diatonic seventh acordes in major
+Figura 8.3.1. Algarismos romanos para acordes de setima diatonicos no modo maior
 
-![Roman numerals for diatonic seventh acordes in minor](external/images/unit2/7th-acordes-RN-in-minor.svg)
+![Algarismos romanos para acordes de setima diatonicos no modo menor](external/images/unit2/7th-chords-RN-in-minor.svg)
 
-Seu navegador não suporta a <audio> tag.
+Your browser does not support the <audio> tag.
 
-Figura 8.3.2. Roman numerals for diatonic seventh acordes in minor
+Figura 8.3.2. Algarismos romanos para acordes de setima diatonicos no modo menor

@@ -1,9 +1,9 @@
-##  Seção 10.10 Retardation
+##  Secao 10.10 Retardo
 
-A retardation is usually an accented non-acorde tone, meaning it occurs on a downbeat. A retardation is approached by the same nota and resolves up by step. 
+O retardo geralmente e uma nota estranha acentuada, ou seja, ocorre em um tempo forte. O retardo e abordado pela mesma nota e resolve por grau conjunto ascendente.
 
 ![](external/images/unit2/NCT-ret-k545ii.svg)
 
-Figura 10.10.1. W.A. Mozart, Piano Sonata in C major, K. 545, II (1788)
+Figura 10.10.1. W.A. Mozart, Sonata para Piano em Do maior, K. 545, II (1788)
 
-Classical composers like Mozart often used retardations and suspensions at cadências in slow movements.
+Compositores classicos como Mozart frequentemente utilizavam retardos e suspensoes em cadencias de movimentos lentos.

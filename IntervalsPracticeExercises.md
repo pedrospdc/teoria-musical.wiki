@@ -1,45 +1,45 @@
-##  Exercises 5.6 Exercícios Práticos
+##  Exercicios 5.6 Exercicios Praticos
 
 ### 1.
 
-Specify only the number, not the quality, for each example. 
+Especifique apenas o numero, nao a qualidade, para cada exemplo.
 
-![](external/images/unit1/PRAC-EXER-Intervalos-number-only.svg)
+![](external/images/unit1/PRAC-EXER-Intervals-number-only.svg)
 
-Answer.
+Resposta.
 
-1\. 6, 2. 4, 3. 2, 4. 8, 5. 7 
+1\. 6, 2. 4, 3. 2, 4. 8, 5. 7
 
 ### 2.
 
-Identify the intervalo quality and size for each example. 
+Identifique a qualidade e o tamanho do intervalo para cada exemplo.
 
-![](external/images/unit1/PRAC-EXER-Intervalo-ID.svg)
+![](external/images/unit1/PRAC-EXER-Interval-ID.svg)
 
-Answer.
+Resposta.
 
-1\. M6, 2. M3, 3. M2, 4. P5, 5. P8, 6. +4 
+1\. M6, 2. M3, 3. M2, 4. 5J, 5. 8J, 6. +4
 
 ### 3.
 
-Write the following intervalos _above_ the given nota. 
+Escreva os seguintes intervalos _acima_ da nota dada.
 
-![](external/images/unit1/PRAC-EXER-Intervalos-above.svg)
+![](external/images/unit1/PRAC-EXER-Intervals-above.svg)
 
-Answer.
+Resposta.
 
-Superior notas: 1. \\(\text{D}^♭\\), 2. \\(\text{G}^♭\\), 3. \\(\text{A}^♯\\), 4. \\(\text{B}\\), 5. \\(\text{A}\\), 6. \\(\text{F}^♭\\)
+Notas superiores: 1. $\text{D}^♭$, 2. $\text{G}^♭$, 3. $\text{A}^♯$, 4. $\text{B}$, 5. $\text{A}$, 6. $\text{F}^♭$
 
 ### 4.
 
-Write the following intervalos _below_ the given nota. 
+Escreva os seguintes intervalos _abaixo_ da nota dada.
 
-![](external/images/unit1/PRAC-EXER-Intervalos-below.svg)
+![](external/images/unit1/PRAC-EXER-Intervals-below.svg)
 
-Answer.
+Resposta.
 
-Inferior notas: 1. \\(\text{G}^♯\\), 2. \\(\text{E}\\), 3. \\(\text{F}\\), 4. \\(\text{G}^♭\\), 5. \\(\text{F}^♯\\), 6. \\(\text{B}\\)
+Notas inferiores: 1. $\text{G}^♯$, 2. $\text{E}$, 3. $\text{F}$, 4. $\text{G}^♭$, 5. $\text{F}^♯$, 6. $\text{B}$
 
-Click [here to download the homework.](http://musictheory.pugetsound.edu/hw/MT21C_HW_4.pdf)
+Clique [aqui para baixar o dever de casa.](http://musictheory.pugetsound.edu/hw/MT21C_HW_4.pdf)
 
-PDF versions of the textbook, homework exercises, and exercícios práticos can be found at [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)
+Versoes em PDF do livro-texto, exercicios de dever de casa e exercicios praticos podem ser encontrados em [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)

@@ -1,35 +1,35 @@
-##  Seção 11.5 Subphrase
+##  Secao 11.5 Subfrase
 
-Subphrases are smaller than phrases but larger than motives. Most of the subphrases we encounter will be two compassos long. Subphrases are called “phrase segments” and “phrase members” in other texts. 
+Subfrases sao menores que frases, mas maiores que motivos. A maioria das subfrases que encontraremos tera dois compassos de duracao. Subfrases sao chamadas de "segmentos de frase" e "membros de frase" em outros textos.
 
-We will label subphrases with letters (_a,_ _b,_ etc.). When a subphrase repeats but has slight alterations, we will put an apostrophe after the letter (e.g., _a’_) and refer to it as “a prime.” If another alteration to subphrase a occurs, we will label it as _a’’_ and refer to it as “a double prime.” If the subphrase is merely transposed (in a sequence), we will label it as _a,_ not _a’_ in our analysis. 
+Rotularemos as subfrases com letras (_a,_ _b,_ etc.). Quando uma subfrase se repete com leves alteracoes, colocaremos um apostrofo apos a letra (por exemplo, _a'_) e nos referiremos a ela como "a linha." Se outra alteracao da subfrase a ocorrer, a rotularemos como _a''_ e nos referiremos a ela como "a duas linhas." Se a subfrase for meramente transposta (em uma sequencia), a rotularemos como _a,_ e nao _a'_ em nossa analise.
 
-We are including analysis of subphrases in this text because many compositions have melodic units that are two compassos long. Analyzing subphrases helps us understand the construction of melodies. 
+Incluimos a analise de subfrases neste texto porque muitas composicoes possuem unidades melodicas de dois compassos. Analisar subfrases nos ajuda a compreender a construcao das melodias.
 
-In the following example, notice that subphrases _a_ and _a’_ have the same first six notas (\\(\text{G}^♯\\)–\\(\text{F}^♯\\)–\\(\text{B}\\)–\\(\text{C}^♯\\)–\\(\text{E}\\)–\\(\text{E}\\)). 
+No exemplo a seguir, observe que as subfrases _a_ e _a'_ tem as mesmas primeiras seis notas ($\text{G}^♯$–$\text{F}^♯$–$\text{B}$–$\text{C}^♯$–$\text{E}$–$\text{E}$).
 
 ![](external/images/unit2/phrase-subphrase-dont-stop-thinking-about.svg)
 
-Figura 11.5.1. Christine McVie, “Don’t Stop” (1977)
+Figura 11.5.1. Christine McVie, "Don't Stop" (1977)
 
-Here is an example of a four-compasso phrase with subphrases _a_ and _b_. 
+Aqui esta um exemplo de frase de quatro compassos com subfrases _a_ e _b_.
 
 ![](external/images/unit2/phrase-subphrase-party-rock.svg)
 
-Figura 11.5.2. Stefan Gordy and Skyler Gordy, “Party Rock Anthem” (2011)
+Figura 11.5.2. Stefan Gordy e Skyler Gordy, "Party Rock Anthem" (2011)
 
-Notice that we are not looking at the motives within these subphrases. This is because we are looking for melodic segments that are repeated. For some compositions it is more informative to look at subphrases and less informative to identify motives if motives are not extracted and developed. 
+Observe que nao estamos analisando os motivos dentro dessas subfrases. Isso porque estamos procurando segmentos melodicos que se repetem. Para algumas composicoes, e mais informativo analisar subfrases e menos informativo identificar motivos, caso os motivos nao sejam extraidos e desenvolvidos.
 
-There will be times when you will notice important melodic ideas happening at three levels of analysis (motive, subphrase, and phrase), as in the following example. 
+Havera momentos em que voce notara ideias melodicas importantes acontecendo em tres niveis de analise (motivo, subfrase e frase), como no exemplo a seguir.
 
 ![](external/images/unit2/phrase-subphrase-dont-stop-believing.svg)
 
-Figura 11.5.3. Steve Perry, Jonathan Cain, Neil Schon, “Don’t Stop Believin’” (1981)
+Figura 11.5.3. Steve Perry, Jonathan Cain, Neil Schon, "Don't Stop Believin'" (1981)
 
-There is ambiguity between motive and subphrase. Reconsider the following example from the section on intervallic change: 
+Ha ambiguidade entre motivo e subfrase. Reconsidere o seguinte exemplo da secao sobre mudanca intervalica:
 
 ![](external/images/unit2/motive-intervallic-change-the-very-thought.svg)
 
-Figura 11.5.4. Ray Noble, “The Very Thought of You” (1934)
+Figura 11.5.4. Ray Noble, "The Very Thought of You" (1934)
 
-When you listen to the music of “The Very Thought of You” you will hear that each motive lasts for two compassos. The difference is that motives are typically short—two to seven notas—whereas subphrases will usually contain six or more notas and occupy two compassos (half of a four-compasso phrase).
+Ao ouvir a musica "The Very Thought of You", voce percebera que cada motivo dura dois compassos. A diferenca e que motivos sao tipicamente curtos -- de duas a sete notas -- enquanto subfrases geralmente contem seis ou mais notas e ocupam dois compassos (metade de uma frase de quatro compassos).

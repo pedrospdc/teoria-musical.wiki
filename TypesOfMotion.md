@@ -1,15 +1,15 @@
-##  Seção 26.2 Types of Motion
+##  Secao 26.2 Tipos de Movimento
 
-Definitions must be set out regarding types of motion between two parts. 
+E necessario definir os tipos de movimento entre duas vozes.
 
-  * _Contrary motion_ occurs when the two voices move in opposite direction to each other by step or leap. 
+  * _Movimento contrario_ ocorre quando as duas vozes se movem em direcoes opostas, por grau conjunto ou salto.
 
-  * _Oblique motion_ occurs when one voice stays the same and the other voice moves up or down by step or leap. 
+  * _Movimento obliquo_ ocorre quando uma voz permanece na mesma nota e a outra voz se move para cima ou para baixo, por grau conjunto ou salto.
 
-  * _Similar motion_ occurs when both voices move in the same (or “similar”) direction—both up (by step or leap) or both down (by step or leap); similar motion is also called “direct” motion 
+  * _Movimento direto_ ocorre quando ambas as vozes se movem na mesma direcao — ambas para cima (por grau conjunto ou salto) ou ambas para baixo (por grau conjunto ou salto); o movimento direto tambem e chamado de movimento "semelhante".
 
-  * _Parallel motion_ is a specific type of similar motion and occurs when both voices move in the same direction by the same intervalo—both up by step, or both down by a third. 
+  * _Movimento paralelo_ e um tipo especifico de movimento direto e ocorre quando ambas as vozes se movem na mesma direcao pelo mesmo intervalo — ambas sobem por grau conjunto, ou ambas descem uma terca.
 
 ![](external/images/unit8/voiceleading-types-of-motion.svg)
 
-Figura 26.2.1. The four types of motion
+Figura 26.2.1. Os quatro tipos de movimento

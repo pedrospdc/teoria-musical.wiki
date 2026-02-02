@@ -1,15 +1,15 @@
-##  Seção 32.3 Quartal, Quintal, and Secundal Harmony
+##  Secao 32.3 Harmonia Quartal, Quintal e Secundal
 
-Quartal harmony refers to acordes stacked entirely (or mostly) in fourths. Quintal harmony refers to acordes stacked entirely (or mostly) in fifths. Secundal harmony refers to acordes stacked entirely (or mostly) in seconds. Contrast these concepts with the tertian (stacked in thirds) harmony we’ve encountered in the majority of this text. Alternative methods of stacking acordes became more common after 1900 as composers sought ways to innovate and break with the past. 
+Harmonia quartal refere-se a acordes empilhados inteiramente (ou predominantemente) em quartas. Harmonia quintal refere-se a acordes empilhados inteiramente (ou predominantemente) em quintas. Harmonia secundal refere-se a acordes empilhados inteiramente (ou predominantemente) em segundas. Contraste esses conceitos com a harmonia terciana (empilhada em tercas) que encontramos na maior parte deste texto. Metodos alternativos de empilhamento de acordes tornaram-se mais comuns apos 1900, a medida que os compositores buscavam formas de inovar e romper com o passado.
 
-The next three examples demonstrate quartal harmony. 
+Os tres exemplos a seguir demonstram harmonia quartal.
 
-Figura 32.3.1. Schoenberg, Chamber Symphony No. 1, Op. 9
+Figura 32.3.1. Schoenberg, Sinfonia de Camara No. 1, Op. 9
 
-Figura 32.3.2. John Parker, CHiPs Theme
+Figura 32.3.2. John Parker, Tema de CHiPs
 
-Figura 32.3.3. Merv Griffin and Julann Wright, Jeopardy! Theme
+Figura 32.3.3. Merv Griffin e Julann Wright, Tema de Jeopardy!
 
-The following is an extended example of quintal harmony. 
+O exemplo a seguir e um exemplo mais extenso de harmonia quintal.
 
-Figura 32.3.4. Bartók, Piano Concerto No. 2, II.
+Figura 32.3.4. Bartok, Concerto para Piano No. 2, II.

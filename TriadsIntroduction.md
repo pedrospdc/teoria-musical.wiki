@@ -1,13 +1,13 @@
-##  Seção 6.1 Introduction to Tríades
+##  Secao 6.1 Introducao as Triades
 
-A tríade consists of three notas stacked in consecutive thirds. A tríade is also called a acorde as well as a harmony. (Harmony also refers to acorde progressions.) 
+Uma triade consiste em tres notas empilhadas em tercas consecutivas. Uma triade tambem e chamada de acorde, assim como de harmonia. (Harmonia tambem se refere a progressoes de acordes.)
 
-The lowest nota of a tríade when it is stacked in thirds is called the root. The middle nota is the third and the highest nota of the tríade is the fifth. (We will discuss inversions of tríades later.) 
+A nota mais grave de uma triade quando empilhada em tercas e chamada de fundamental. A nota do meio e a terca e a nota mais aguda da triade e a quinta. (Discutiremos inversoes de triades mais adiante.)
 
-![](external/images/unit1/basic-tríades.svg)
+![](external/images/unit1/basic-triads.svg)
 
-There are four qualities of tríades—augmented, major, minor, and diminished. 
+Existem quatro qualidades de triades: aumentada, maior, menor e diminuta.
 
-![](external/images/unit1/tríades-the-4-types.svg)
+![](external/images/unit1/triads-the-4-types.svg)
 
-Major and minor tríades are common, diminished tríades are less common, and augmented tríades are rare.
+Triades maiores e menores sao comuns, triades diminutas sao menos comuns, e triades aumentadas sao raras.

@@ -1,11 +1,11 @@
-##  Seção 19.5 The Picardy 3rd
+##  Secao 19.5 A Terca de Picardia
 
-It is rare to borrow from the major mode during a passage in a minor key. The major tônica usually functions as \\(\left.\text{V}\middle/\text{iv}\right.\\) if it’s not the last acorde of a piece, and raised \\(\hat{6} \\) and \\(\hat{7} \\) occur naturally as part of the melodic escala menor. 
+E raro emprestar do modo maior durante uma passagem em tonalidade menor. A tonica maior geralmente funciona como $\text{V}/\text{iv}$ se nao for o ultimo acorde de uma peca, e o $\hat{6} $ e $\hat{7} $ elevados ocorrem naturalmente como parte da escala menor melodica.
 
-In minor, the one place to borrow from the major mode is at the end of a piece in minor, with the use of the major \\(\left.\text{I}\right.\\) acorde instead of minor \\(\left.\text{i}\right.\\). 
+Em menor, o unico lugar para emprestar do modo maior e no final de uma peca em menor, com o uso do acorde maior $\text{I}$ em vez do menor $\text{i}$.
 
 ![](external/images/unit4/mode-mix-picardy-third.svg)
 
-Figura 19.5.1. J.S. Bach, French Suite No. 1 in D Minor, BWV 812, Sarabande
+Figura 19.5.1. J.S. Bach, Suite Francesa No. 1 em Re Menor, BWV 812, Sarabanda
 
-While the Picardy 3rd (the major third above the tônica) was most commonly encountered in the Baroque era, it has been used from then until now, though with less frequency.
+Embora a terca de Picardia (a terca maior acima da tonica) tenha sido mais comumente encontrada na era Barroca, ela tem sido usada desde entao ate os dias atuais, ainda que com menor frequencia.

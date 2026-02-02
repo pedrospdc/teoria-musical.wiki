@@ -1,3 +1,3 @@
-##  Colophon Colophon
+##  Colofao
 
-This book was authored and produced with [PreTeXt](https://pretextbook.org/).
+Este livro foi produzido com [PreTeXt](https://pretextbook.org/).

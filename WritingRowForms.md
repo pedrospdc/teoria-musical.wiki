@@ -1,19 +1,19 @@
-##  Seção 34.3 Writing Row Forms
+##  Secao 34.3 Escrevendo Formas da Serie
 
-To write specified row forms from a given prime form, write all four versions of the row: P, R, I, and RI. Then, simply transpose the specified row form to the correct altura, remembering that P and I forms start on the altura integer (P\\(\text{}_{3}\\) and I\\(\text{}_{3}\\) would begin on E♭, for example) while R and RI forms _end_ on the altura integer (R\\(\text{}_{3}\\) and RI\\(\text{}_{3}\\) would end on E♭). 
+Para escrever formas da serie especificadas a partir de uma forma original dada, escreva todas as quatro versoes da serie: P, R, I e RI. Depois, simplesmente transponha a forma da serie especificada para a altura correta, lembrando que as formas P e I comecam no inteiro de altura (P$\text{}_{3}$ e I$\text{}_{3}$ comecariam em Mib, por exemplo) enquanto as formas R e RI _terminam_ no inteiro de altura (R$\text{}_{3}$ e RI$\text{}_{3}$ terminariam em Mib).
 
-To write I\\(\text{}_{9}\\) and RI\\(\text{}_{5}\\) if given P\\(\text{}_{0}\\): 
+Para escrever I$\text{}_{9}$ e RI$\text{}_{5}$ dado P$\text{}_{0}$:
 
-  1. Write all four row forms (P, R, I, RI). 
+  1. Escreva todas as quatro formas da serie (P, R, I, RI).
 
 ![](external/images/unit12/12-tone-basic-rows-w-row-forms.svg)
 
-  2. Transpose the specified row form to the correct transposition level. 
+  2. Transponha a forma da serie especificada para o nivel de transposicao correto.
 
-     1. In this example, transpose I\\(\text{}_{0}\\) up 9 semitones (a major 6th) to begin on A (altura class 9). 
+     1. Neste exemplo, transponha I$\text{}_{0}$ 9 semitons acima (uma sexta maior) para comecar em La (classe de altura 9).
 
 ![](external/images/unit12/12-tone-I9.svg)
 
-     2. To write RI\\(\text{}_{5}\\), transpose RI\\(\text{}_{0}\\) up 5 semitones (a perfect 4th) so the last nota is F (altura class 5). 
+     2. Para escrever RI$\text{}_{5}$, transponha RI$\text{}_{0}$ 5 semitons acima (uma quarta justa) para que a ultima nota seja Fa (classe de altura 5).
 
 ![](external/images/unit12/12-tone-RI5.svg)

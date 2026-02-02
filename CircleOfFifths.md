@@ -1,75 +1,75 @@
-##  Seção 9.1 The Circle of Fifths Progressão
+##  Secao 9.1 A Progressao do Ciclo de Quintas
 
-The circle of fifths progressão (\\(\left.\text{I}\right.\\)–\\(\left.\text{IV}\right.\\)–\\(\left.\text{vii}^{\circ}{}\right.\\)–\\(\left.\text{iii}\right.\\)–\\(\left.\text{vi}\right.\\)–\\(\left.\text{ii}\right.\\)–\\(\left.\text{V}\right.\\)–\\(\left.\text{I}\right.\\)) was a stalwart of the Baroque era in music. You will find many examples of this progressão in the music of Bach, Handel, and Vivaldi, especially in minor (\\(\left.\text{i}\right.\\)–\\(\left.\text{iv}\right.\\)–\\(\left.\text{VII}\right.\\)–\\(\left.\text{III}\right.\\)–\\(\left.\text{VI}\right.\\)–\\(\left.\text{ii}^{\circ}{}\right.\\)–\\(\left.\text{V}\right.\\)–\\(\left.\text{i}\right.\\)) with the subtonic \\(\left.\text{VII}\right.\\) (see [Definition 7.3.2](DiatonicChordsInMinor.html#subtonic-tríade-vs-leading-tone-tríade "Definition 7.3.2")). 
+A progressao do ciclo de quintas ($\text{I}$–$\text{IV}$–$\text{vii}^{\circ}{}$–$\text{iii}$–$\text{vi}$–$\text{ii}$–$\text{V}$–$\text{I}$) foi um pilar da era Barroca na musica. Voce encontrara muitos exemplos dessa progressao na musica de Bach, Handel e Vivaldi, especialmente em menor ($\text{i}$–$\text{iv}$–$\text{VII}$–$\text{III}$–$\text{VI}$–$\text{ii}^{\circ}{}$–$\text{V}$–$\text{i}$) com a subtonica $\text{VII}$ (veja a [Definicao 7.3.2](DiatonicChordsInMinor.html#subtonic-triad-vs-leading-tone-triad "Definicao 7.3.2")).
 
 ![](external/images/unit2/harmony-circle-brandenburg2.svg)
 
-Figura 9.1.1. J.S. Bach, Brandenburg Concerto No. 2 in F Major, BWV 1047, I.
+Figura 9.1.1. J.S. Bach, Concerto de Brandenburgo No. 2 em Fa Maior, BWV 1047, I.
 
 ![](external/images/unit2/harmony-circle-handel.svg)
 
-Figura 9.1.2. George Frideric Handel, Suite in G minor, Passacaglia
+Figura 9.1.2. George Frideric Handel, Suite em Sol menor, Passacaglia
 
-This circle (the circle of fifths _for harmonic progression_) is different than the circle of fifths for armaduras de clave because this circle of fifths for _harmonic progression_ contains diatonic notas only. The circle of fifths for armaduras de clave ([Figura 2.3.4](MajorKeySignatures.html#circle-of-fifths-major "Figura 2.3.4")) contained all 12 notas of the chromatic escala. 
+Este ciclo (o ciclo de quintas _para progressao harmonica_) e diferente do ciclo de quintas para armaduras de clave, pois este ciclo de quintas para _progressao harmonica_ contem apenas notas diatonicas. O ciclo de quintas para armaduras de clave ([Figura 2.3.4](MajorKeySignatures.html#circle-of-fifths-major "Figura 2.3.4")) continha todas as 12 notas da escala cromatica.
 
-![Circle of 5ths progressão diagram](external/images/unit2/harmony-circle-diagram.svg)
+![Diagrama da progressao do ciclo de quintas](external/images/unit2/harmony-circle-diagram.svg)
 
-Figura 9.1.3. Circle of Fifths for Harmonic Progressão
+Figura 9.1.3. Ciclo de Quintas para Progressao Harmonica
 
-The circle of fifths (for harmonic progressão) is sometimes known as the “circle of _descending_ fifths.” 
+O ciclo de quintas (para progressao harmonica) tambem e conhecido como o "ciclo de quintas _descendentes_."
 
-![Circle of descending fifths occurring diatonically na pauta](external/images/unit2/harmony-circle-on-pauta.svg)
+![Ciclo de quintas descendentes ocorrendo diatonicamente na pauta](external/images/unit2/harmony-circle-on-staff.svg)
 
-Figura 9.1.4. Circle of descending fifths occurring diatonically na pauta
+Figura 9.1.4. Ciclo de quintas descendentes ocorrendo diatonicamente na pauta
 
-The circle of fifths progressão has been used regularly since the Baroque era. 
+A progressao do ciclo de quintas tem sido usada regularmente desde a era Barroca.
 
-![Circle of 5ths progressão diagram in Mozart’s K. 545, I](external/images/unit2/harmony-circle-mozart.svg)
+![Diagrama da progressao do ciclo de quintas na Sonata K. 545 de Mozart](external/images/unit2/harmony-circle-mozart.svg)
 
-Figura 9.1.5. W.A. Mozart, Piano Sonata in C, K. 545, I (1780s)
+Figura 9.1.5. W.A. Mozart, Sonata para Piano em Do, K. 545, I (decada de 1780)
 
-![Circle of 5ths progressão in Die Meistersinger by Wagner](external/images/unit2/harmony-circle-wagner.svg)
+![Progressao do ciclo de quintas em Die Meistersinger de Wagner](external/images/unit2/harmony-circle-wagner.svg)
 
-Figura 9.1.6. Richard Wagner, Die Meistersinger, Act II, Scene 6 (1860s)
+Figura 9.1.6. Richard Wagner, Die Meistersinger, Ato II, Cena 6 (decada de 1860)
 
 ![](external/images/unit2/harmony-circle-fly-me.svg)
 
-Figura 9.1.7. Bart Howard, “Fly Me to the Moon” (acordes only) (1950s)
+Figura 9.1.7. Bart Howard, "Fly Me to the Moon" (apenas acordes) (decada de 1950)
 
 ![](external/images/unit2/harmony-circle-i-will-survive.svg)
 
-Figura 9.1.8. Freddie Perren and Dino Fekaris, “I Will Survive” (acordes only) (1970s)
+Figura 9.1.8. Freddie Perren e Dino Fekaris, "I Will Survive" (apenas acordes) (decada de 1970)
 
 ![](external/images/unit2/harmony-circle-love-song.svg)
 
-Figura 9.1.9. Antonina Armato, Tim James, Adam Schmalholz, “Love You Like A Love Song” (2010s) (bass and acordes only)
+Figura 9.1.9. Antonina Armato, Tim James, Adam Schmalholz, "Love You Like A Love Song" (decada de 2010) (apenas baixo e acordes)
 
-The circle of fifths progressão has a feeling of inevitability about it because it consists of harmonic sequences. To understand harmonic sequence we will first look at melodic sequences, since the bass line is the “melody” in a harmonic sequence. Ask yourself what happens after this melodic idea: 
+A progressao do ciclo de quintas tem uma sensacao de inevitabilidade porque consiste em sequencias harmonicas. Para entender a sequencia harmonica, primeiro examinaremos as sequencias melodicas, ja que a linha do baixo e a "melodia" em uma sequencia harmonica. Pergunte a si mesmo o que acontece apos esta ideia melodica:
 
-![Opening of Beethoven’s Fifth Symphony](external/images/unit2/harmony-melodic-sequence-beethoven.svg)
+![Abertura da Quinta Sinfonia de Beethoven](external/images/unit2/harmony-melodic-sequence-beethoven.svg)
 
-Figura 9.1.10. Beethoven, Symphony No. 5, Op. 67, I.
+Figura 9.1.10. Beethoven, Sinfonia No. 5, Op. 67, I.
 
-###  Definition 9.1.11.
+###  Definicao 9.1.11.
 
-A sequence is a musical idea repeated at a different altura level. 
+Uma sequencia e uma ideia musical repetida em um nivel de altura diferente.
 
-Sequences can be short or long. For example, look at this familiar idea and notice how all four compassos are sequenced down a step in the following four compassos. 
+Sequencias podem ser curtas ou longas. Por exemplo, observe esta ideia familiar e perceba como todos os quatro compassos sao sequenciados um grau abaixo nos quatro compassos seguintes.
 
-![Opening of Mozart’s 40th Symphony](external/images/unit2/harmony-melodic-sequence-mozart.svg)
+![Abertura da Sinfonia No. 40 de Mozart](external/images/unit2/harmony-melodic-sequence-mozart.svg)
 
-Figura 9.1.12. Mozart, Symphony No. 40, I.
+Figura 9.1.12. Mozart, Sinfonia No. 40, I.
 
-Now look again at the bass line in “Love You Like A Love Song” and notice how it can be thought of a two-nota idea treated as a descending sequence. 
+Agora observe novamente a linha do baixo em "Love You Like A Love Song" e perceba como ela pode ser pensada como uma ideia de duas notas tratada como uma sequencia descendente.
 
-![“Love You Like A Love Song” bass line as a sequence](external/images/unit2/harmony-circle-bassline-sequence.svg)
+![Linha do baixo de "Love You Like A Love Song" como sequencia](external/images/unit2/harmony-circle-bassline-sequence.svg)
 
-Figura 9.1.13. “Love You Like A Love Song” bass line sequence in groups of two notas
+Figura 9.1.13. Sequencia da linha do baixo de "Love You Like A Love Song" em grupos de duas notas
 
-Sometimes we will hear a circle of fifths sequence where some of the acordes are not in root position, as in the [Handel](CircleOfFifths.html#handel-passacaglia "Figura 9.1.2") and [Mozart](CircleOfFifths.html#mozart-k545-st "Figura 9.1.5") examples. In these two examples, we are hearing the sequence of the roots, even though they are not clearly presented in the bass. 
+As vezes ouviremos uma sequencia de ciclo de quintas em que alguns dos acordes nao estao em posicao fundamental, como nos exemplos de [Handel](CircleOfFifths.html#handel-passacaglia "Figura 9.1.2") e [Mozart](CircleOfFifths.html#mozart-k545-st "Figura 9.1.5"). Nesses dois exemplos, estamos ouvindo a sequencia das fundamentais, mesmo que elas nao estejam claramente apresentadas no baixo.
 
-![Circle of 5ths progressão with roots as open nota heads](external/images/unit2/harmony-circle-roots-inverted-handel.svg)
+![Progressao do ciclo de quintas com fundamentais como cabecas de notas vazias](external/images/unit2/harmony-circle-roots-inverted-handel.svg)
 
-Figura 9.1.14. Handel Passacaglia with roots as open nota heads
+Figura 9.1.14. Passacaglia de Handel com fundamentais como cabecas de notas vazias
 
-We will return to the idea of harmonic sequence later in this chapter.
+Retornaremos a ideia de sequencia harmonica mais adiante neste capitulo.

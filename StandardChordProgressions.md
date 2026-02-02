@@ -1,40 +1,40 @@
-##  Seção 31.8 Standard Acorde Progressions
+##  Secao 31.8 Progressoes Harmonicas Padrao
 
-In this section we will focus only on the ii–V–I progressão and the iii–vi–ii–V progressão. Both were already mentioned in [Seção 9.3](ShorterProgressionsFromTheCircleOfFifths.html "Seção 9.3: Shorter Progressions from the Circle of Fifths"). 
+Nesta secao focaremos apenas na progressao ii--V--I e na progressao iii--vi--ii--V. Ambas ja foram mencionadas na [Secao 9.3](ShorterProgressionsFromTheCircleOfFifths.html "Secao 9.3: Progressoes Mais Curtas a partir do Ciclo de Quintas").
 
-###  Subsection 31.8.1 II–V–I
+###  Subsecao 31.8.1 II--V--I
 
-The II–V–I is one of most common progressions in jazz, especially in tunes like “Autumn Leaves,” “What Is This Thing Called Love,” “Tune-Up,” “Pent Up House,” “Lady Bird,” and “Firm Roots,” to name just a few. In major the progressão is Dmin9–G9(13)–C\\(\left.\text{}{\Delta}\right.\\)9\. In minor it is Dmin7(♭5)–G7alt–Cm\\(\begin{smallmatrix}6\\\9\end{smallmatrix}\\). 
+O II--V--I e uma das progressoes mais comuns no jazz, especialmente em temas como "Autumn Leaves", "What Is This Thing Called Love", "Tune-Up", "Pent Up House", "Lady Bird" e "Firm Roots", para citar apenas alguns. No modo maior, a progressao e Dmin9--G9(13)--C$\text{}{\Delta}$9\. No modo menor e Dmin7(♭5)--G7alt--Cm$\begin{smallmatrix}6\\\9\end{smallmatrix}$.
 
-![](external/images/unit11/jazz-progressão-maj-ii-v-i.svg)
+![](external/images/unit11/jazz-progression-maj-ii-v-i.svg)
 
-Figura 31.8.1. The II–V–I Progressão in Major
+Figura 31.8.1. A Progressao II--V--I no Modo Maior
 
-![](external/images/unit11/jazz-progressão-min-ii-v-i.svg)
+![](external/images/unit11/jazz-progression-min-ii-v-i.svg)
 
-Figura 31.8.2. The II–V–I Progressão in Minor
+Figura 31.8.2. A Progressao II--V--I no Modo Menor
 
-###  Subsection 31.8.2 III–VI–II–V
+###  Subsecao 31.8.2 III--VI--II--V
 
-The iii–vi–ii–V progressão is called a turnaround because it replaces the static harmony of the I acorde in the last two compassos of a tune with harmonic motion that leads to the I acorde that will occur upon repetition to the top of the form. This also applies to the I–VI–II–V progressão. 
+A progressao iii--vi--ii--V e chamada de turnaround porque substitui a harmonia estatica do acorde I nos dois ultimos compassos de um tema com movimento harmonico que conduz ao acorde I que ocorrera na repeticao ao inicio da forma. Isso tambem se aplica a progressao I--VI--II--V.
 
-One can modify a iii–vi–ii–V turnaround so all four acordes are dominante seventh acordes: III\\(\left.\text{}^{7}\right.\\)–VI\\(\left.\text{}^{7}\right.\\)–II\\(\left.\text{}^{7}\right.\\)–V\\(\left.\text{}^{7}\right.\\) (or V\\(\left.\text{}^{7}\right.\\)/vi–V\\(\left.\text{}^{7}\right.\\)/ii–V\\(\left.\text{}^{7}\right.\\)/V–V\\(\left.\text{}^{7}\right.\\)—E\\(\left.\text{}^{7}\right.\\)–A\\(\left.\text{}^{7}\right.\\)–D\\(\left.\text{}^{7}\right.\\)–G\\(\left.\text{}^{7}\right.\\) in lead sheet symbols). Turnarounds made solely of dominante seventh acordes can them employ tritone substitutions (substituting a dominante seventh acorde a tritone away because they have the same guide tones). For example, E\\(\left.\text{}^{7}\right.\\)–A\\(\left.\text{}^{7}\right.\\)–D\\(\left.\text{}^{7}\right.\\)–G\\(\left.\text{}^{7}\right.\\) becomes E\\(\left.\text{}^{7}\right.\\)– _E_ ♭\\(\left.\text{}^{7}\right.\\)–D\\(\left.\text{}^{7}\right.\\)– _D_ ♭\\(\left.\text{}^{7}\right.\\). 
+Pode-se modificar um turnaround iii--vi--ii--V de modo que todos os quatro acordes sejam acordes de dominante com setima: III$\text{}^{7}$--VI$\text{}^{7}$--II$\text{}^{7}$--V$\text{}^{7}$ (ou V$\text{}^{7}$/vi--V$\text{}^{7}$/ii--V$\text{}^{7}$/V--V$\text{}^{7}$ -- E$\text{}^{7}$--A$\text{}^{7}$--D$\text{}^{7}$--G$\text{}^{7}$ em cifras). Turnarounds compostos exclusivamente de acordes de dominante com setima podem entao empregar substituicoes tritonicas (substituindo um acorde de dominante com setima a um tritono de distancia porque eles tem as mesmas notas-guia). Por exemplo, E$\text{}^{7}$--A$\text{}^{7}$--D$\text{}^{7}$--G$\text{}^{7}$ torna-se E$\text{}^{7}$-- _Mi_ ♭$\text{}^{7}$--D$\text{}^{7}$-- _Re_ ♭$\text{}^{7}$.
 
-![](external/images/unit11/jazz-progressão-iii-vi-ii-v.svg)
+![](external/images/unit11/jazz-progression-iii-vi-ii-v.svg)
 
-Figura 31.8.3. The III–VI–II–V Progressão in Major and shown with Tritone Substitutions
+Figura 31.8.3. A Progressao III--VI--II--V no Modo Maior e com Substituicoes Tritonicas
 
-Because of tritone substitutions, the ♭II\\(\left.\text{}^{7}\right.\\) acorde can be substituted for V\\(\left.\text{}^{7}\right.\\). In C, D♭9(13) is often substituted for \\(\left.\text{G}^{7}\left(\begin{smallmatrix}\text{♯9}\\\\\text{♯5}\end{smallmatrix}\right)\right.\\). 
+Devido as substituicoes tritonicas, o acorde ♭II$\text{}^{7}$ pode substituir o V$\text{}^{7}$. Em Do, D♭9(13) e frequentemente substituido por $\text{G}^{7}\left(\begin{smallmatrix}\text{♯9}\\\\\text{♯5}\end{smallmatrix}\right)$.
 
-![](external/images/unit11/jazz-progressão-ii-v-i-tt-sub.svg)
+![](external/images/unit11/jazz-progression-ii-v-i-tt-sub.svg)
 
-Figura 31.8.4. The ♭II\\(\left.\text{}^{7}\right.\\) substituting for V\\(\left.\text{}^{7}\right.\\) in a Tritone Substitution
+Figura 31.8.4. O ♭II$\text{}^{7}$ Substituindo o V$\text{}^{7}$ em uma Substituicao Tritonica
 
-###  Subsection 31.8.3 The Blues Progressão
+###  Subsecao 31.8.3 A Progressao de Blues
 
-Below are two choruses of a common jazz version of the [blues progressão](TwelveBarBlues.html "Seção 12.4: The 12-Bar Blues"). The first chorus uses the first category of voicings (“spread” voicings) while the second chorus uses the second category (“close” voicings with the 3rd or 7th as the lowest nota). 
+Abaixo estao dois chorus de uma versao jazzistica comum da [progressao de blues](TwelveBarBlues.html "Secao 12.4: O Blues de 12 Compassos"). O primeiro chorus usa a primeira categoria de voicings (voicings "abertos") enquanto o segundo chorus usa a segunda categoria (voicings "cerrados" com a 3a ou 7a como a nota mais grave).
 
-Notice that the voicings for the \\(\left.\text{A}^{7}\left(\begin{smallmatrix}\text{♯9}\\\\\text{♯5}\end{smallmatrix}\right)\right.\\) and \\(\left.\text{E}^♭{}^{9}\left(\text{13}\right)\right.\\) are identical (not counting the roots) because the \\(\left.\text{E}^♭{}^{9}\left(\text{13}\right)\right.\\) is a tritone substitution for the \\(\left.\text{A}^{7}\left(\begin{smallmatrix}\text{♯9}\\\\\text{♯5}\end{smallmatrix}\right)\right.\\). The same is true for the \\(\left.\text{G}^{7}\left(\begin{smallmatrix}\text{♯9}\\\\\text{♯5}\end{smallmatrix}\right)\right.\\) and the \\(\left.\text{D}^♭{}^{9}\left(\text{13}\right)\right.\\). The Roman numerals below the staves are simplified. 
+Observe que os voicings para o $\text{A}^{7}\left(\begin{smallmatrix}\text{♯9}\\\\\text{♯5}\end{smallmatrix}\right)$ e o $\text{E}^♭{}^{9}\left(\text{13}\right)$ sao identicos (sem contar as fundamentais) porque o $\text{E}^♭{}^{9}\left(\text{13}\right)$ e uma substituicao tritonica para o $\text{A}^{7}\left(\begin{smallmatrix}\text{♯9}\\\\\text{♯5}\end{smallmatrix}\right)$. O mesmo e verdade para o $\text{G}^{7}\left(\begin{smallmatrix}\text{♯9}\\\\\text{♯5}\end{smallmatrix}\right)$ e o $\text{D}^♭{}^{9}\left(\text{13}\right)$. Os algarismos romanos abaixo das pautas estao simplificados.
 
 ![](external/images/unit11/jazz-voiceleading-blues-A.svg)
 
@@ -44,4 +44,4 @@ Notice that the voicings for the \\(\left.\text{A}^{7}\left(\begin{smallmatrix}\
 
 ![](external/images/unit11/jazz-voiceleading-blues-D.svg)
 
-Notice that the condução de vozes is very smooth for each part with the exception of the bass line. All voices move by step or by 3rd.
+Observe que a conducao de vozes e muito suave para cada parte, com excecao da linha do baixo. Todas as vozes se movem por grau conjunto ou por terca.

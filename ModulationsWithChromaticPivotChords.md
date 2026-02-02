@@ -1,35 +1,35 @@
-##  Seção 22.6 Modulations with Chromatic Pivot Acordes
+##  Secao 22.6 Modulacoes com Acordes Pivo Cromaticos
 
-You will sometimes encounter examples where the pivot acorde is a chromatic acorde in at least one (and sometimes both) of the keys involved in the modulation. 
+Voce as vezes encontrara exemplos em que o acorde pivo e um acorde cromatico em pelo menos uma (e as vezes ambas) das tonalidades envolvidas na modulacao.
 
-###  Subsection 22.6.1 Secondary Common Acorde
+###  Subsecao 22.6.1 Acorde Comum Secundario
 
-Below is an example where the pivot acorde is a secondary acorde in both keys. 
+Abaixo esta um exemplo em que o acorde pivo e um acorde secundario em ambas as tonalidades.
 
 ![](external/images/unit5/mod-sec-cc-abschied.svg)
 
-Figura 22.6.1. Schubert, Schwanegesang, D. 957, “Abschied” (1828)
+Figura 22.6.1. Schubert, Schwanegesang, D. 957, "Abschied" (1828)
 
-###  Subsection 22.6.2 Borrowed Common Acorde
+###  Subsecao 22.6.2 Acorde Comum por Emprestimo Modal
 
-In modulation by borrowed common acorde (or mode mixture), the pivot acorde will be a borrowed acorde in one of the keys involved in the modulation. 
+Na modulacao por acorde comum emprestado (ou mistura de modos), o acorde pivo sera um acorde emprestado em uma das tonalidades envolvidas na modulacao.
 
-In the following example, a borrowed acorde, \\(\left.\text{i}^{6}\right.\\) in D♭ major, rewritten as a C♯ minor acorde, is reinterpreted as \\(\left.\text{vi}^{6}\right.\\) in the second key, E major. 
+No exemplo a seguir, um acorde emprestado, $\text{i}^{6}$ em Re bemol Maior, reescrito como um acorde de Do sustenido menor, e reinterpretado como $\text{vi}^{6}$ na segunda tonalidade, Mi Maior.
 
 ![](external/images/unit5/mod-borrowed-cc-op-110.svg)
 
-Figura 22.6.2. Beethoven, Piano Sonata No. 31 in A♭ major, Op.110, I, (1821)
+Figura 22.6.2. Beethoven, Sonata para Piano No. 31 em La bemol Maior, Op. 110, I (1821)
 
-###  Subsection 22.6.3 Neapolitan Common Acorde
+###  Subsecao 22.6.3 Acorde Comum Napolitano
 
-A particularly adventurous and imaginative pivot is the Neapolitan, which can bridge the gap between two foreign (or distantly related) keys. 
+Um pivo particularmente aventureiro e imaginativo e o Napolitano, que pode fazer a ponte entre duas tonalidades estranhas (ou afastadas).
 
 ![](external/images/unit5/mod-N6-cc-fruhlingssehnsucht.svg)
 
-Figura 22.6.3. Schubert, Schwanegesang, D. 957, “Frühlingssehnsucht” (1828)
+Figura 22.6.3. Schubert, Schwanegesang, D. 957, "Fruhlingssehnsucht" (1828)
 
-In the example above, Schubert bridges the tonal distância between D minor and A♭ minor with \\(\left.\text{N}^{6}_{5}\right.\\) (nota the dominante-seventh quality of the Neapolitan in this instance), which acts as a \\(\left.\text{V}^{6}_{5}\right.\\) in A♭ minor, a tritone away from D minor. 
+No exemplo acima, Schubert faz a ponte entre a distancia tonal de Re menor e La bemol menor com $\text{N}^{6}_{5}$ (note a qualidade de setima da dominante do Napolitano neste caso), que atua como um $\text{V}^{6}_{5}$ em La bemol menor, um tritono de distancia de Re menor.
 
-###  Subsection 22.6.4 Augmented Sixth Common Acorde
+###  Subsecao 22.6.4 Acorde Comum de Sexta Aumentada
 
-In the next chapter, we will examine how Augmented Sixth acordes are enharmonically reinterpreted in a process known as enharmonic modulation.
+No proximo capitulo, examinaremos como acordes de Sexta Aumentada sao reinterpretados enarmonicamente em um processo conhecido como modulacao enarmonica.

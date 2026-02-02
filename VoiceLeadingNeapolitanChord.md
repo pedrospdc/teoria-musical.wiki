@@ -1,11 +1,11 @@
-##  Seção 29.3 Condução de Vozes the Neapolitan Acorde
+##  Secao 29.3 Conducao de Vozes do Acorde Napolitano
 
-There are two rules for condução de vozes [the \\(\left.\text{N}^{6}\right.\\) acorde](NeapolitanIntroduction.html "Seção 20.1: The Neapolitan Acorde") in four parts: 
+Ha duas regras para a conducao de vozes do [acorde $\text{N}^{6}$](NeapolitanIntroduction.html "Secao 20.1: O Acorde Napolitano") a quatro vozes:
 
-  1. Double the bass (the third) 
+  1. Dobre o baixo (a terca)
 
-  2. Resolve ♭\\(\hat{2} \\) _down_ to the mais próxima nota in the next acorde. 
+  2. Resolva bemol$\hat{2} $ _descendentemente_ para a nota mais proxima no acorde seguinte.
 
-![](external/images/unit9/vl-N6-bemol-two-res-down.svg)
+![](external/images/unit9/vl-N6-flat-two-res-down.svg)
 
-Figura 29.3.1. Resolving ♭\\(\hat{2} \\) down when condução de vozes \\(\left.\text{N}^{6}\right.\\)
+Figura 29.3.1. Resolvendo bemol$\hat{2} $ descendentemente na conducao de vozes de $\text{N}^{6}$

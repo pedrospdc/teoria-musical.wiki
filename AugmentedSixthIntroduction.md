@@ -1,9 +1,9 @@
-##  Seção 21.1 Augmented Sixth Acordes
+##  Secao 21.1 Acordes de Sexta Aumentada
 
-Augmented sixth acordes are a special class of [pre-dominante](HarmonicFunction.html#PreDominantFunction "Item 3") acordes with notas that approach the dominante (\\(\hat{5} \\)) from a half-step below (♯\\(\hat{4} \\)) and from a half-step above (♭\\(\hat{6} \\)) simultaneously. 
+Os acordes de sexta aumentada sao uma classe especial de acordes [pre-dominantes](HarmonicFunction.html#PreDominantFunction "Item 3") com notas que se aproximam da dominante ($\hat{5} $) por meio tom abaixo ($\sharp\hat{4} $) e por meio tom acima ($\flat\hat{6} $) simultaneamente.
 
-![](external/images/unit4/aug-6-escala-deg-approaching-5.svg)
+![](external/images/unit4/aug-6-scale-deg-approaching-5.svg)
 
 Figura 21.1.1.
 
-In minor, ♭\\(\hat{6} \\) doesn’t require a bemol because \\(\hat{6} \\) is lowered in the minor armadura de clave.
+Em menor, $\flat\hat{6} $ nao requer um bemol porque o $\hat{6} $ ja e abaixado pela armadura de clave do modo menor.

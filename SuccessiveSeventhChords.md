@@ -1,23 +1,23 @@
-##  Seção 27.2 Condução de Vozes Successive Seventh Acordes
+##  Secao 27.2 Conducao de Vozes com Acordes de Setima Sucessivos
 
-Sometimes you will encounter a situation where there are successive seventh acordes. This is especially the case in circle of fifth progressions. When condução de vozes a circle of fifths progressão with root position seventh acordes in four parts (SATB), alternate between incomplete seventh acordes (without the fifth of the acorde) and complete seventh acordes, as can be seen in the example below from Vivaldi’s Concerto for Two Violins and Cello in D minor, RV 565. 
+As vezes voce encontrara uma situacao com acordes de setima sucessivos. Isso e especialmente comum em progressoes de ciclo de quintas. Ao conduzir as vozes em uma progressao de ciclo de quintas com acordes de setima em posicao fundamental a quatro vozes (SATB), alterne entre acordes de setima incompletos (sem a quinta do acorde) e acordes de setima completos, como pode ser visto no exemplo abaixo do Concerto para Dois Violinos e Violoncelo em Re menor de Vivaldi, RV 565.
 
 ![](external/images/unit8/voiceleading-7ths-vivaldi-A.svg)
 
 ![](external/images/unit8/voiceleading-7ths-vivaldi-B.svg)
 
-Figura 27.2.1. Vivaldi, Concerto for Two Violins and Cello in D minor, RV 565, V.
+Figura 27.2.1. Vivaldi, Concerto para Dois Violinos e Violoncelo em Re menor, RV 565, V.
 
-###  Principle 27.2.2. Condução de Vozes Successive Root Position 7th acordes.
+###  Principio 27.2.2. Conducao de vozes com acordes de setima sucessivos em posicao fundamental.
 
-Alternate between complete and incomplete voicings. 
+Alterne entre disposicoes completas e incompletas.
 
-If, on the other hand, you are asked to voice lead a circle of fifths progressão involving inverted seventh acordes, always resolve the seventh of each acorde down by step and move the other voices smoothly. You will see the following padrão: two voices will remain on common tones (shown with ties) while the other two voices resolve downward by step. 
+Se, por outro lado, for solicitado a conduzir as vozes em uma progressao de ciclo de quintas envolvendo acordes de setima invertidos, sempre resolva a setima de cada acorde descendo por grau conjunto e mova as outras vozes suavemente. Voce vera o seguinte padrao: duas vozes permanecerao em notas comuns (mostradas com ligaduras) enquanto as outras duas vozes resolvem descendo por grau conjunto.
 
 ![](external/images/unit8/voiceleading-7ths-circle-65-42.svg)
 
-Figura 27.2.3. Circle of fifths progressão with inverted 7th acordes (alternating \\(\left.\text{}^{6}_{5}\right.\\) and \\(\left.\text{}^{4}_{2}\right.\\))
+Figura 27.2.3. Progressao de ciclo de quintas com acordes de setima invertidos (alternando $\text{}^{6}_{5}$ e $\text{}^{4}_{2}$)
 
 ![](external/images/unit8/voiceleading-7ths-circle-43-7.svg)
 
-Figura 27.2.4. Circle of fifths progressão with alternating \\(\left.\text{}^{7}\right.\\) and \\(\left.\text{}^{4}_{3}\right.\\) acordes
+Figura 27.2.4. Progressao de ciclo de quintas alternando acordes $\text{}^{7}$ e $\text{}^{4}_{3}$

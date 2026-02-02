@@ -1,39 +1,39 @@
-##  Seção 9.7 The Best-Seller Progressão
+##  Secao 9.7 A Progressao Best-Seller
 
 ![](external/images/unit2/harmony-bestseller-basic-version.svg)
 
-Figura 9.7.1. The \\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\)–\\(\left.\text{vi}\right.\\)–\\(\left.\text{IV}\right.\\) “Best-Seller” Progressão
+Figura 9.7.1. A Progressao "Best-Seller" $\text{I}$–$\text{V}$–$\text{vi}$–$\text{IV}$
 
-The \\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\)–\\(\left.\text{vi}\right.\\)–\\(\left.\text{IV}\right.\\) progressão occurs in many popular songs, has a [Wikipedia page](https://en.wikipedia.org/wiki/List_of_songs_containing_the_I%E2%80%93V%E2%80%93vi%E2%80%93IV_progression), and has been [mentioned in a New Yorker article](http://www.newyorker.com/books/page-turner/the-bestseller-code-tells-us-what-we-already-know) about bestselling novels (see the third paragraph from the end of the article). The music group Axis of Awesome made [a compilation of several songs](https://youtu.be/oOlDewpCfZQ) with the \\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\)–\\(\left.\text{vi}\right.\\)–\\(\left.\text{IV}\right.\\) progressão that makes for an entertaining summary (warning: there is some language after the 5-minute mark). 
+A progressao $\text{I}$–$\text{V}$–$\text{vi}$–$\text{IV}$ ocorre em muitas cancoes populares, tem uma [pagina na Wikipedia](https://en.wikipedia.org/wiki/List_of_songs_containing_the_I%E2%80%93V%E2%80%93vi%E2%80%93IV_progression) e foi [mencionada em um artigo do New Yorker](http://www.newyorker.com/books/page-turner/the-bestseller-code-tells-us-what-we-already-know) sobre romances best-sellers (veja o terceiro paragrafo antes do final do artigo). O grupo musical Axis of Awesome fez [uma compilacao de varias cancoes](https://youtu.be/oOlDewpCfZQ) com a progressao $\text{I}$–$\text{V}$–$\text{vi}$–$\text{IV}$ que oferece um resumo divertido (aviso: ha algum linguajar apos a marca de 5 minutos).
 
-Here is a written-out example that includes the \\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\)–\\(\left.\text{vi}\right.\\)–\\(\left.\text{IV}\right.\\) progressão. 
+Aqui esta um exemplo escrito que inclui a progressao $\text{I}$–$\text{V}$–$\text{vi}$–$\text{IV}$.
 
 ![](external/images/unit2/harmony-bestseller-someone-like-you.svg)
 
-Figura 9.7.2. Adele Adkins and Dan Wilson, “Someone Like You” (2011)
+Figura 9.7.2. Adele Adkins e Dan Wilson, "Someone Like You" (2011)
 
-The \\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\)–\\(\left.\text{vi}\right.\\)–\\(\left.\text{IV}\right.\\) progressão can be rotated to become \\(\left.\text{vi}\right.\\)–\\(\left.\text{IV}\right.\\)–\\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\) and \\(\left.\text{IV}\right.\\)–\\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\)–\\(\left.\text{vi}\right.\\). 
+A progressao $\text{I}$–$\text{V}$–$\text{vi}$–$\text{IV}$ pode ser rotacionada para se tornar $\text{vi}$–$\text{IV}$–$\text{I}$–$\text{V}$ e $\text{IV}$–$\text{I}$–$\text{V}$–$\text{vi}$.
 
 ![](external/images/unit2/harmony-bestseller-rotation-diagram.svg)
 
-Figura 9.7.3. Example of \\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\)–\\(\left.\text{vi}\right.\\)–\\(\left.\text{IV}\right.\\) rotation to \\(\left.\text{vi}\right.\\)–\\(\left.\text{IV}\right.\\)–\\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\)
+Figura 9.7.3. Exemplo de rotacao de $\text{I}$–$\text{V}$–$\text{vi}$–$\text{IV}$ para $\text{vi}$–$\text{IV}$–$\text{I}$–$\text{V}$
 
-Here is an example with the \\(\left.\text{vi}\right.\\)–\\(\left.\text{IV}\right.\\)–\\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\) progressão. 
+Aqui esta um exemplo com a progressao $\text{vi}$–$\text{IV}$–$\text{I}$–$\text{V}$.
 
 ![](external/images/unit2/harmony-bestseller-hello.svg)
 
-Figura 9.7.4. Adele Adkins and Greg Kursten, “Hello” (2015)
+Figura 9.7.4. Adele Adkins e Greg Kursten, "Hello" (2015)
 
-The \\(\left.\text{vi}\right.\\)–\\(\left.\text{IV}\right.\\)–\\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\) progressão can also be thought of as being in minor: \\(\left.\text{i}\right.\\)–\\(\left.\text{VI}\right.\\)–\\(\left.\text{III}\right.\\)–\\(\left.\text{VII}\right.\\)
+A progressao $\text{vi}$–$\text{IV}$–$\text{I}$–$\text{V}$ tambem pode ser pensada como estando em menor: $\text{i}$–$\text{VI}$–$\text{III}$–$\text{VII}$
 
 ![](external/images/unit2/harmony-bestseller-in-minor.svg)
 
-Figura 9.7.5. “Best-Seller” Progressão with Roman Numerals in Major and Relative Minor
+Figura 9.7.5. Progressao "Best-Seller" com Algarismos Romanos em Maior e Relativa Menor
 
-Whether you hear this progressão in major or minor depends on whether you hear the first acorde as the tônica or if you hear the third and fourth acorde as tônica and dominante. 
+Se voce ouve essa progressao em maior ou menor depende de se voce percebe o primeiro acorde como a tonica ou se voce percebe o terceiro e quarto acordes como tonica e dominante.
 
-Here is an example with the \\(\left.\text{IV}\right.\\)–\\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\)–\\(\left.\text{vi}\right.\\) progressão. 
+Aqui esta um exemplo com a progressao $\text{IV}$–$\text{I}$–$\text{V}$–$\text{vi}$.
 
 ![](external/images/unit2/harmony-bestseller-umbrella.svg)
 
-Figura 9.7.6. Christopher Stewart, Terius Nash, Kuk Harrell, Shawn Carter, “Umbrella” (2007)
+Figura 9.7.6. Christopher Stewart, Terius Nash, Kuk Harrell, Shawn Carter, "Umbrella" (2007)

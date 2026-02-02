@@ -1,10 +1,10 @@
-##  Seção 24.4 Rounded Binary
+##  Secao 24.4 Binaria Arredondada
 
-In a rounded binary form, the material at the beginning of the first section returns, often shortened, after a contrasting phrase at the beginning of the second section. A generic phrase diagram of rounded binary form is shown below. 
+Na forma binaria arredondada, o material do inicio da primeira secao retorna, frequentemente abreviado, apos uma frase contrastante no inicio da segunda secao. Um diagrama generico de frases da forma binaria arredondada e mostrado abaixo.
 
 ![](external/images/unit7/bin-tern-rounded-bin-diagram.svg)
 
-Below is an example of a rounded binary form. 
+Abaixo esta um exemplo de forma binaria arredondada.
 
 ![](external/images/unit7/bin-tern-rounded-bin-k284-A.svg)
 
@@ -14,13 +14,13 @@ Below is an example of a rounded binary form.
 
 ![](external/images/unit7/bin-tern-rounded-bin-k284-D.svg)
 
-Figura 24.4.1. Mozart, Piano Sonata in D major, K. 284, III.
+Figura 24.4.1. Mozart, Sonata para Piano em Re maior, K. 284, III.
 
 ![](external/images/unit7/bin-tern-rounded-bin-k284-DIAGRAM.svg)
 
-Because both the first section (the A section) and second section (the B section) repeat in the example above, this form would be called “two-reprise continuous rounded binary form.” 
+Como tanto a primeira secao (a secao A) quanto a segunda secao (a secao B) se repetem no exemplo acima, essa forma seria chamada de "forma binaria arredondada continua de duas reprises".
 
-Another example of a rounded binary form is below. 
+Outro exemplo de forma binaria arredondada esta abaixo.
 
 ![](external/images/unit7/bin-tern-rounded-bin-schubertD41-A.svg)
 
@@ -28,14 +28,14 @@ Another example of a rounded binary form is below.
 
 ![](external/images/unit7/bin-tern-rounded-bin-schubertD41-C.svg)
 
-Figura 24.4.2. Schubert, 20 Minuets, D. 41, No. 18 in F major
+Figura 24.4.2. Schubert, 20 Minuetos, D. 41, No. 18 em Fa maior
 
-This form of the example above would be called “two-reprise continuous rounded binary form” because: 
+A forma do exemplo acima seria chamada de "forma binaria arredondada continua de duas reprises" porque:
 
-  * “Two-reprise” means both the first and second sections repeat 
+  * "Duas reprises" significa que tanto a primeira quanto a segunda secao se repetem
 
-  * “Continuous” means the first section does not end on the tônica acorde 
+  * "Continua" significa que a primeira secao nao termina no acorde de tonica
 
-  * In a rounded binary form the opening melody returns after contrasting material 
+  * Na forma binaria arredondada, a melodia inicial retorna apos o material contrastante
 
-Rounded binary form is often encountered in compositions during the Classical era (1750–1825) in music by Haydn, Mozart, and Beethoven, especially as the form of a theme from a theme and variations, and as the minuet and/or trio section in a Minuet and Trio.
+A forma binaria arredondada e frequentemente encontrada em composicoes do periodo Classico (1750-1825) na musica de Haydn, Mozart e Beethoven, especialmente como a forma de um tema de um tema com variacoes, e como a secao de minueto e/ou trio em um Minueto e Trio.

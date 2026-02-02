@@ -1,19 +1,19 @@
-##  Seção 31.11 Harmonizing the Bebop Escala
+##  Secao 31.11 Harmonizando a Escala Bebop
 
-In The Jazz Theory Book, author Mark Levine provides a method for harmonizing the bebop escala maior (\\(\hat{1} \\)–\\(\hat{2} \\)–\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–\\(\hat{♯5} \\)–\\(\hat{6} \\)–\\(\hat{7} \\)–\\(\hat{8} \\)) with four voices. 
+No livro The Jazz Theory Book, o autor Mark Levine apresenta um metodo para harmonizar a escala bebop maior ($\hat{1} $--$\hat{2} $--$\hat{3} $--$\hat{4} $--$\hat{5} $--$\hat{♯5} $--$\hat{6} $--$\hat{7} $--$\hat{8} $) a quatro vozes.
 
-Try singing through each part—soprano, alto, tenor, then bass. 
+Tente cantar cada parte -- soprano, contralto, tenor e depois baixo.
 
 ![](external/images/unit11/jazz-harmonize-bebop-major.svg)
 
-Figura 31.11.1. Four-Part Harmonization of the Bebop Escala in Major
+Figura 31.11.1. Harmonizacao a Quatro Vozes da Escala Bebop no Modo Maior
 
 ![](external/images/unit11/jazz-harmonize-bebop-minor.svg)
 
-Figura 31.11.2. Four-Part Harmonization of the Bebop Escala in Minor
+Figura 31.11.2. Harmonizacao a Quatro Vozes da Escala Bebop no Modo Menor
 
-Notice that all of the non-tônica acordes are \\(\left.\text{vii}^{\circ}{}^{7}\right.\\) acordes in various inversions. 
+Observe que todos os acordes nao-tonicos sao acordes $\text{vii}^{\circ}{}^{7}$ em diversas inversoes.
 
-One hears a similar approach to harmonizing a escala (though without the fully-diminished seventh acordes as passing acordes) in the following example. 
+Ouve-se uma abordagem semelhante para harmonizar uma escala (embora sem os acordes de setima diminuta como acordes de passagem) no exemplo a seguir.
 
-Figura 31.11.3. Count Basie and His Orchestra, “London Bridge is Falling Down”
+Figura 31.11.3. Count Basie and His Orchestra, "London Bridge is Falling Down"

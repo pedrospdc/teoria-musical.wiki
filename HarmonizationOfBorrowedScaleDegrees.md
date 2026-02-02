@@ -1,15 +1,15 @@
-##  Seção 19.2 Harmonization of Borrowed Escala Degrees
+##  Secao 19.2 Harmonizacao dos Graus Emprestados da Escala
 
-Let us examine the ways ♭\\(\hat{6} \\) can be harmonized as root, 3rd, 5th, and 7th of a borrowed acorde. 
+Vamos examinar as formas como $\flat\hat{6} $ pode ser harmonizado como fundamental, 3a, 5a e 7a de um acorde emprestado.
 
-![](external/images/unit4/mode-mix-harmonizaton-of-bemol-6.svg)
+![](external/images/unit4/mode-mix-harmonizaton-of-flat-6.svg)
 
-Figura 19.2.1. Harmonization of ♭\\(\hat{6} \\)
+Figura 19.2.1. Harmonizacao de $\flat\hat{6} $
 
-Here are the ways ♭\\(\hat{3} \\) and ♭\\(\hat{7} \\) can each be harmonized as root, 3rd, and 5th of a borrowed acorde (notice some of these acordes are duplicates from the previous example). 
+Aqui estao as formas como $\flat\hat{3} $ e $\flat\hat{7} $ podem ser harmonizados como fundamental, 3a e 5a de um acorde emprestado (observe que alguns desses acordes sao duplicatas do exemplo anterior).
 
-![](external/images/unit4/mode-mix-harmonizaton-of-bemol-3-and-bemol-7.svg)
+![](external/images/unit4/mode-mix-harmonizaton-of-flat-3-and-flat-7.svg)
 
-Figura 19.2.2. Harmonization of ♭\\(\hat{3} \\) and ♭\\(\hat{7} \\)
+Figura 19.2.2. Harmonizacao de $\flat\hat{3} $ e $\flat\hat{7} $
 
-It is not necessary to memorize the acordes in this section so much as to realize that the quality of diatonic acordes will be altered when a escala degree from the minor mode is included in the acorde.
+Nao e necessario memorizar os acordes desta secao, mas sim compreender que a qualidade dos acordes diatonicos sera alterada quando um grau da escala do modo menor for incluido no acorde.

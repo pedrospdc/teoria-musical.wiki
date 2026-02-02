@@ -1,26 +1,26 @@
-##  Seção 5.2 How to Identify Perfect, Major, and Minor Intervalos
+##  Secao 5.2 Como Identificar Intervalos Justos, Maiores e Menores
 
-Here are two methods for identifying intervalos. 
+Aqui estao dois metodos para identificar intervalos.
 
-The first method involves thinking of the inferior nota of an intervalo as the tônica (the first nota of the escala). Remember that all the notas above the tônica in a escala maior are perfect or major. Determine if the superior nota is in the escala maior. If it is not, determine if the intervalo is a semitom smaller than a major intervalo, in which case it is a minor intervalo. 
+O primeiro metodo consiste em pensar na nota inferior de um intervalo como a tonica (a primeira nota da escala). Lembre-se de que todas as notas acima da tonica em uma escala maior sao justas ou maiores. Determine se a nota superior esta na escala maior. Se nao estiver, verifique se o intervalo e um semitom menor que um intervalo maior; nesse caso, e um intervalo menor.
 
-![](external/images/unit1/how-to-ID-intervalo.svg)
+![](external/images/unit1/how-to-ID-interval.svg)
 
-If the inferior nota of an intervalo has a sustenido or bemol on it, cover up the acidente, determine the intervalo, then factor the acidente back in. 
+Se a nota inferior de um intervalo tiver um sustenido ou bemol, cubra o acidente, determine o intervalo e depois reincorpore o acidente.
 
-![](external/images/unit1/intervalo-ID-covering-inferior-nota.svg)
+![](external/images/unit1/interval-ID-covering-lower-note.svg)
 
-The second method is to memorize how many half steps there are in each intervalo. To determine the size of an intervalo, count the number of half steps between the two notas then refer to your memory. 
+O segundo metodo e memorizar quantos semitons ha em cada intervalo. Para determinar o tamanho de um intervalo, conte o numero de semitons entre as duas notas e consulte sua memoria.
 
-Number of half steps | Name of intervalo | Number of half steps | Name of intervalo  
----|---|---|---  
-1 | m2 | 7 | P5  
-2 | M2 | 8 | m6  
-3 | m3 | 9 | M6  
-4 | M3 | 10 | m7  
-5 | P4 | 11 | M7  
-6 | Tritone* | 12 | P8  
-  
-* A “tritone” is a generic name for an augmented fourth (\\(\left.\text{}{+}\right.\\)4) or diminished fifth (\\(\left.\text{}^{\circ}{}\right.\\)5). These two intervalos are enharmonic. [Augmented and Diminished Intervalos](AugmentedAndDiminishedIntervals.html "Seção 5.5: Augmented and Diminished Intervalos") are discussed later in this chapter. 
+Numero de semitons | Nome do intervalo | Numero de semitons | Nome do intervalo
+---|---|---|---
+1 | m2 | 7 | 5J
+2 | M2 | 8 | m6
+3 | m3 | 9 | M6
+4 | M3 | 10 | m7
+5 | 4J | 11 | M7
+6 | Tritono* | 12 | 8J
 
-![](external/images/unit1/intervalo-ID-by-counting-half-steps.svg)
+* Um "tritono" e um nome generico para uma quarta aumentada ($\text{}{+}$4) ou quinta diminuta ($\text{}^{\circ}{}$5). Esses dois intervalos sao enarmonicos. [Intervalos Aumentados e Diminutos](AugmentedAndDiminishedIntervals.html "Secao 5.5: Intervalos Aumentados e Diminutos") sao discutidos mais adiante neste capitulo.
+
+![](external/images/unit1/interval-ID-by-counting-half-steps.svg)

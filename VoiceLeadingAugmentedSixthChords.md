@@ -1,29 +1,29 @@
-##  Seção 29.4 Condução de Vozes Augmented Sixth Acordes
+##  Secao 29.4 Conducao de Vozes em Acordes de Sexta Aumentada
 
-It may be helpful to [review the three types of augmented sixth acordes](TypesOfAugmentedSixthChords.html "Seção 21.2: Types of Augmented Sixth Acordes") before discussing how one voice leads them. 
+Pode ser util [revisar os tres tipos de acordes de sexta aumentada](TypesOfAugmentedSixthChords.html "Secao 21.2: Tipos de Acordes de Sexta Aumentada") antes de discutir como se conduzem as vozes deles.
 
-The salient acidente in all three augmented sixth acordes is ♯\\(\hat{4} \\), which almost always resolves upward to \\(\hat{5} \\). 
+A alteracao mais marcante nos tres acordes de sexta aumentada e sustenido$\hat{4} $, que quase sempre resolve ascendentemente para $\hat{5} $.
 
 ![](external/images/unit9/vl-aug6-to-V.svg)
 
-Figura 29.4.1. ♯\\(\hat{4} \\) to \\(\hat{5} \\) in resolution to V
+Figura 29.4.1. Sustenido$\hat{4} $ para $\hat{5} $ na resolucao para V
 
-The ♯\\(\hat{4} \\) escala degree also resolves to \\(\hat{5} \\) when an augmented sixth acorde resolves to the Cadential \\(\left.\text{}^{6}_{4}\right.\\) acorde. 
+O grau sustenido$\hat{4} $ tambem resolve para $\hat{5} $ quando um acorde de sexta aumentada resolve para o acorde de $\text{}^{6}_{4}$ Cadencial.
 
 ![](external/images/unit9/vl-aug6-to-cad-64.svg)
 
-Figura 29.4.2. ♯\\(\hat{4} \\) to \\(\hat{5} \\) in resolution to Cadential \\(\left.\text{}^{6}_{4}\right.\\)
+Figura 29.4.2. Sustenido$\hat{4} $ para $\hat{5} $ na resolucao para o $\text{}^{6}_{4}$ Cadencial
 
-With the enharmonic German augmented sixth acorde (abbreviated \\(\left.\text{EnGer}^{+6}\right.\\), containing ♭\\(\hat{6} \\), \\(\hat{1} \\), ♯\\(\hat{2} \\), and ♯\\(\hat{4} \\)), ♯\\(\hat{2} \\) and ♯\\(\hat{4} \\) resolve upward to members of a major \\(\left.\text{I}^{6}_{4}\right.\\) acorde. 
+Com o acorde de sexta aumentada alema enarmonico (abreviado $\text{EnGer}^{+6}$, contendo bemol$\hat{6} $, $\hat{1} $, sustenido$\hat{2} $ e sustenido$\hat{4} $), sustenido$\hat{2} $ e sustenido$\hat{4} $ resolvem ascendentemente para membros de um acorde maior de $\text{I}^{6}_{4}$.
 
 ![](external/images/unit9/vl-en-ger-aug6-to-cad-64.svg)
 
-Figura 29.4.3. ♯\\(\hat{2} \\) and ♯\\(\hat{4} \\) resolving upward when in an \\(\left.\text{EnGer}^{+6}\right.\\)
+Figura 29.4.3. Sustenido$\hat{2} $ e sustenido$\hat{4} $ resolvendo ascendentemente em um $\text{EnGer}^{+6}$
 
-The exception to ♯\\(\hat{4} \\) to \\(\hat{5} \\) occurs when an augmented sixth acorde resolves to \\(\left.\text{V}^{7}\right.\\), in which case ♯\\(\hat{4} \\) resolves to ♮\\(\hat{4} \\), which is the 7th of the \\(\left.\text{V}^{7}\right.\\) acorde. 
+A excecao a regra de sustenido$\hat{4} $ para $\hat{5} $ ocorre quando um acorde de sexta aumentada resolve para $\text{V}^{7}$; nesse caso, sustenido$\hat{4} $ resolve para bequadro$\hat{4} $, que e a setima do acorde de $\text{V}^{7}$.
 
 ![](external/images/unit9/vl-Fr6-to-V7.svg)
 
-Figura 29.4.4. ♯\\(\hat{4} \\) to ♮\\(\hat{4} \\) in resolution to \\(\left.\text{V}^{7}\right.\\)
+Figura 29.4.4. Sustenido$\hat{4} $ para bequadro$\hat{4} $ na resolucao para $\text{V}^{7}$
 
-If you voice lead an augmented sixth acorde to something other than \\(\left.\text{V}\right.\\), \\(\left.\text{V}^{7}\right.\\), or \\(\left.\text{i}^{6}_{4}\right.\\), move all of the voices smoothly while avoiding objectionable parallels and employing proper doublings.
+Se voce conduzir as vozes de um acorde de sexta aumentada para algo diferente de $\text{V}$, $\text{V}^{7}$ ou $\text{i}^{6}_{4}$, mova todas as vozes suavemente, evitando paralelismos indesejaveis e empregando dobramentos adequados.

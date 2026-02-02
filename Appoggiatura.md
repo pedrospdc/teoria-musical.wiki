@@ -1,21 +1,21 @@
-##  Seção 10.4 Appoggiatura
+##  Secao 10.4 Apogiatura
 
-The appoggiatura is approached by leap and left by step. It is usually accented (on the beat), which makes it a particularly expressive non-acorde tone. 
+A apogiatura e abordada por salto e deixada por grau conjunto. Geralmente e acentuada (no tempo forte), o que a torna uma nota estranha particularmente expressiva.
 
 ![](external/images/unit2/NCT-app-celine-dion.svg)
 
-Figura 10.4.1. James Horner and Will Jennings, “My Heart Will Go On” (1997)
+Figura 10.4.1. James Horner e Will Jennings, "My Heart Will Go On" (1997)
 
-The example above also has an anticipation, which is discussed in a later section in this chapter. 
+O exemplo acima tambem possui uma antecipacao, que sera discutida em uma secao posterior deste capitulo.
 
 ![](external/images/unit2/NCT-app-born-to-run.svg)
 
-Figura 10.4.2. Bruce Springsteen, “Born to Run” (1975)
+Figura 10.4.2. Bruce Springsteen, "Born to Run" (1975)
 
-Notice that both the appoggiaturas in the following example resolve up. Both the leap to and step away from any appoggiatura can be from any direction. 
+Observe que ambas as apogiaturas no exemplo a seguir resolvem para cima. Tanto o salto de aproximacao quanto o grau conjunto de saida de qualquer apogiatura podem ser em qualquer direcao.
 
 ![](external/images/unit2/NCT-app-550-ii.svg)
 
-Figura 10.4.3. W.A. Mozart, Symphony No. 40, K. 550, II
+Figura 10.4.3. W.A. Mozart, Sinfonia No. 40, K. 550, II
 
-In the next section we discuss the escape tone.
+Na proxima secao, discutiremos a escapada.

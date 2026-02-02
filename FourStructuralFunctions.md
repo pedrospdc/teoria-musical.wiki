@@ -1,18 +1,18 @@
-##  Seção 25.2 The Four Structural Functions in Music
+##  Secao 25.2 As Quatro Funcoes Estruturais na Musica
 
-In the “Structural Functions” chapter of A Practical Approach to the Study of Form in Music, Peter Temko and Peter Spencer enumerate four structural functions. 
+No capitulo "Funcoes Estruturais" de A Practical Approach to the Study of Form in Music, Peter Temko e Peter Spencer enumeram quatro funcoes estruturais.
 
-  1. Expository function 
+  1. Funcao expositiva
 
-  2. Transitional function 
+  2. Funcao transicional
 
-  3. Developmental function 
+  3. Funcao de desenvolvimento
 
-  4. Terminative function 
+  4. Funcao conclusiva
 
-###  Subsection 25.2.1 Expository Function
+###  Subsecao 25.2.1 Funcao Expositiva
 
-Music expressing expository function maintains a stable tonal center and clear melodies, usually with well-defined phrases. The vast majority of the music we encountered in binary and ternary form in the last chapter was expository in nature. Additionally, the primary and secondary themes in a sonata form are usually have expository function. Below is the secondary theme from the first movement of Mozart’s Piano Sonata, K. 333. 
+A musica que expressa funcao expositiva mantem um centro tonal estavel e melodias claras, geralmente com frases bem definidas. A grande maioria da musica que encontramos nas formas binaria e ternaria no capitulo anterior era de natureza expositiva. Alem disso, os temas principal e secundario em uma forma sonata geralmente possuem funcao expositiva. Abaixo esta o tema secundario do primeiro movimento da Sonata para Piano de Mozart, K. 333.
 
 ![](external/images/unit7/sonata-K333-I-ST-A.svg)
 
@@ -22,13 +22,13 @@ Music expressing expository function maintains a stable tonal center and clear m
 
 ![](external/images/unit7/sonata-K333-I-ST-D.svg)
 
-Figura 25.2.1. Mozart, Piano Sonata, K. 333, I, Secondary Theme
+Figura 25.2.1. Mozart, Sonata para Piano, K. 333, I, Tema Secundario
 
-Notice the perfect authentic cadência that closes off this four-phrase parallel double period within the larger sonata form. Cadences are important demarcations within a form. 
+Observe a cadencia autentica perfeita que encerra este periodo duplo paralelo de quatro frases dentro da forma sonata maior. Cadencias sao demarcacoes importantes dentro de uma forma.
 
-###  Subsection 25.2.2 Transitional Function
+###  Subsecao 25.2.2 Funcao Transicional
 
-Music of transitional function moves from one tonal center to another and often features a contrasting accompanimental texture more rhythmically active than preceding expository material. Tonicizations may also occur within a transition. Transitions are sometimes called bridges. Mozart and Haydn often ended their sonata form transitions with a half cadência followed by a rest to signal that the secondary theme was about to commence. Again, notice the importance of cadências to demarcate the form. 
+A musica de funcao transicional move-se de um centro tonal para outro e frequentemente apresenta uma textura de acompanhamento contrastante, ritmicamente mais ativa do que o material expositivo anterior. Tonicizacoes tambem podem ocorrer dentro de uma transicao. Transicoes sao por vezes chamadas de pontes. Mozart e Haydn frequentemente encerravam suas transicoes na forma sonata com uma cadencia suspensiva seguida de uma pausa para sinalizar que o tema secundario estava prestes a comecar. Novamente, observe a importancia das cadencias para demarcar a forma.
 
 ![](external/images/unit7/sonata-trans-haydn-XVI35-I-A.svg)
 
@@ -46,7 +46,7 @@ Music of transitional function moves from one tonal center to another and often 
 
 ![](external/images/unit7/sonata-trans-haydn-XVI35-I-H.svg)
 
-Figura 25.2.2. Joseph Haydn, Piano Sonata in C major, Hob. XVI:35, I.
+Figura 25.2.2. Joseph Haydn, Sonata para Piano em Do maior, Hob. XVI:35, I.
 
 ![](external/images/unit7/sonata-trans-moz-284-I-A.svg)
 
@@ -60,23 +60,23 @@ Figura 25.2.2. Joseph Haydn, Piano Sonata in C major, Hob. XVI:35, I.
 
 ![](external/images/unit7/sonata-trans-moz-284-I-F.svg)
 
-Figura 25.2.3. Mozart, Piano Sonata, K. 284, I.
+Figura 25.2.3. Mozart, Sonata para Piano, K. 284, I.
 
-###  Subsection 25.2.3 Developmental Function
+###  Subsecao 25.2.3 Funcao de Desenvolvimento
 
-Music with developmental function often contains sequences and fragmentation of earlier melodies. In addition, developmental music modulates through multiple keys. Phrase lengths may be irregular and [elisions](Elision.html "Seção 13.7: The Elision") may be used by the composer to keep the listener off balance. 
+A musica com funcao de desenvolvimento frequentemente contem sequencias e fragmentacao de melodias anteriores. Alem disso, a musica de desenvolvimento modula por multiplas tonalidades. Os comprimentos das frases podem ser irregulares e [elisoes](Elision.html "Section 13.7: The Elision") podem ser usadas pelo compositor para manter o ouvinte em suspense.
 
-It can sometimes be difficult to distinguish between transitional and developmental music. A development section is typically longer than a transition and therefore will contain more sections of a varying nature and as well as a greater number of modulations. 
+Pode ser por vezes dificil distinguir entre musica transicional e de desenvolvimento. Uma secao de desenvolvimento e tipicamente mais longa do que uma transicao e, portanto, contera mais secoes de natureza variada, bem como um numero maior de modulacoes.
 
-Examples from a development section can be found in [Seção 11.1](MotiveSection.html "Seção 11.1: Motive") of this text. Nota the fragmentation and sequencing of melodic ideas as well as the different keys expressed in the examples throughout that section. 
+Exemplos de uma secao de desenvolvimento podem ser encontrados na [Secao 11.1](MotiveSection.html "Section 11.1: Motive") deste texto. Observe a fragmentacao e o sequenciamento de ideias melodicas, bem como as diferentes tonalidades expressas nos exemplos ao longo daquela secao.
 
-###  Subsection 25.2.4 Terminative Function
+###  Subsecao 25.2.4 Funcao Conclusiva
 
-Terminative function is typically expressed through a rather emphatic alternation of tônica and dominante harmonies, usually to affirm a tonal center. The closing theme of a sonata has terminative function. 
+A funcao conclusiva e tipicamente expressa por uma alternancia bastante enfatica de harmonias de tonica e dominante, geralmente para afirmar um centro tonal. O tema conclusivo de uma sonata possui funcao conclusiva.
 
 ![](external/images/unit7/sonata-term-moz-551-I.svg)
 
-Figura 25.2.4. Mozart, Symphony No. 41, K. 551, I., Closing Theme
+Figura 25.2.4. Mozart, Sinfonia No. 41, K. 551, I., Tema Conclusivo
 
 ![](external/images/unit7/sonata-term-beeth-moon-III-A.svg)
 
@@ -84,6 +84,6 @@ Figura 25.2.4. Mozart, Symphony No. 41, K. 551, I., Closing Theme
 
 ![](external/images/unit7/sonata-term-beeth-moon-III-C.svg)
 
-Figura 25.2.5. Beethoven, Moonlight Sonata, Op. 27, No. 2, III, Closing Theme (1802)
+Figura 25.2.5. Beethoven, Sonata ao Luar, Op. 27, No. 2, III, Tema Conclusivo (1802)
 
-Go to the [Exercícios Práticos](SonataAndRondoPracticeExercises.html "Exercises 25.6: Exercícios Práticos") at the end of this chapter to practice identifying these four structural functions aurally.
+Va aos [Exercicios Praticos](SonataAndRondoPracticeExercises.html "Exercises 25.6: Practice Exercises") no final deste capitulo para praticar a identificacao auditiva dessas quatro funcoes estruturais.

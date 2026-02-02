@@ -1,10 +1,10 @@
-##  Seção 13.5 The Double Period
+##  Secao 13.5 O Periodo Duplo
 
-### The Double Period.
+### O Periodo Duplo.
 
-A double period consists of at least 4 phrases and is comprised of an antecedent group and a consequent group. The first two phrases in a double period are the antecedent group and the final two phrases are the consequent group, which ends with a cadência that “answers” the less conclusive cadência (or “question”) that ended the antecedent group. 
+Um periodo duplo consiste em pelo menos 4 frases e e composto por um grupo antecedente e um grupo consequente. As duas primeiras frases de um periodo duplo formam o grupo antecedente e as duas frases finais formam o grupo consequente, que termina com uma cadencia que "responde" a cadencia menos conclusiva (ou "pergunta") que encerrou o grupo antecedente.
 
-The melodic scheme of _abab’_ (four phrases) is commonly encountered in a double period. A double period with this melodic scheme would be described as a “ _parallel_ double period” because both the antecedent group and consequent group begin with the same melody. 
+O esquema melodico _abab'_ (quatro frases) e comumente encontrado em um periodo duplo. Um periodo duplo com esse esquema melodico seria descrito como um " _periodo duplo paralelo_ " porque tanto o grupo antecedente quanto o grupo consequente comecam com a mesma melodia.
 
 ![](external/images/unit3/phrases-double-period-op-10-no-1-II-A.svg)
 
@@ -14,36 +14,36 @@ The melodic scheme of _abab’_ (four phrases) is commonly encountered in a doub
 
 ![](external/images/unit3/phrases-double-period-op-10-no-1-II-D.svg)
 
-Figura 13.5.1. Beethoven, Piano Sonata Op. 10, No. 1, II
+Figura 13.5.1. Beethoven, Sonata para Piano Op. 10, No. 1, II
 
 ![](external/images/unit3/phrases-double-period-op-10-diagram.svg)
 
-Figura 13.5.2. Formal diagram of a double period (Beethoven, Op. 10, No. 1, II)
+Figura 13.5.2. Diagrama formal de um periodo duplo (Beethoven, Op. 10, No. 1, II)
 
-A double period will typically have one of the following cadential schemes: 
+Um periodo duplo normalmente tera um dos seguintes esquemas cadenciais:
 
 ![](external/images/unit3/phrases-double-period-cadential-schemes-diagram.svg)
 
-Figura 13.5.3. Possible cadential schemes in a double period
+Figura 13.5.3. Possiveis esquemas cadenciais em um periodo duplo
 
-Notice that the first two phrases of an antecedent group can consist of an IAC followed by a HC (“Scheme 3” in the above example). This may seem confusing if you are focused on analyzing phrases solely in groups of two instead considering how many phrases are in a section before analyzing the cadential scheme and the form. 
+Observe que as duas primeiras frases de um grupo antecedente podem consistir em uma CAI seguida por uma SC ("Esquema 3" no exemplo acima). Isso pode parecer confuso se voce estiver focado em analisar frases apenas em grupos de duas, em vez de considerar quantas frases ha em uma secao antes de analisar o esquema cadencial e a forma.
 
-###  Subsection 13.5.1 Repeated Period
+###  Subsecao 13.5.1 Periodo Repetido
 
-You may encounter a section consisting of four phrases that is not a double period but instead is a repeated period. 
+Voce pode encontrar uma secao consistindo em quatro frases que nao e um periodo duplo, mas sim um periodo repetido.
 
 ![](external/images/unit3/phrases-repeated-period-waldstein.svg)
 
-Figura 13.5.4. Beethoven, Piano Sonata Op. 53, I
+Figura 13.5.4. Beethoven, Sonata para Piano Op. 53, I
 
-Examine the difference between these two formal diagrams, noting the cadência after the _second_ phrase in each: 
+Examine a diferenca entre estes dois diagramas formais, observando a cadencia apos a _segunda_ frase em cada um:
 
 ![](external/images/unit3/phrases-repeated-period-waldstein-diagram.svg)
 
-Figura 13.5.5. Formal diagram of a repeated period (Beethoven, Op. 53, I)
+Figura 13.5.5. Diagrama formal de um periodo repetido (Beethoven, Op. 53, I)
 
 ![](external/images/unit3/phrases-double-period-op-10-diagram.svg)
 
-Figura 13.5.6. Formal diagram of a double period (Beethoven, Op. 10, No. 1, II)
+Figura 13.5.6. Diagrama formal de um periodo duplo (Beethoven, Op. 10, No. 1, II)
 
-In the next section we will examine phrase combinations that are not periods.
+Na proxima secao, examinaremos combinacoes de frases que nao sao periodos.

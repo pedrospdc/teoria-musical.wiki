@@ -1,7 +1,7 @@
-##  Colophon Colophon
+##  Colofao
 
 **Website**
 
-©2017 Robert Hutchinson
+(c)2017 Robert Hutchinson
 
-Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.2 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the appendix entitled “GNU Free Documentation License.”
+E concedida permissao para copiar, distribuir e/ou modificar este documento sob os termos da Licenca de Documentacao Livre GNU, Versao 1.2 ou qualquer versao posterior publicada pela Free Software Foundation; sem Secoes Invariantes, sem Textos de Capa Frontal e sem Textos de Quarta Capa. Uma copia da licenca esta incluida no apendice intitulado "GNU Free Documentation License."

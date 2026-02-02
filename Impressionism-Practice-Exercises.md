@@ -1,61 +1,61 @@
-##  Exercises 32.5 Exercícios Práticos
+##  Exercicios 32.5 Exercicios Praticos
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Day One 
+Dia Um
 
 #### 1.
 
-_Use of modes_. Given the melody and acorde symbols for “London Bridge” in Phrygian mode, analyze the acordes as lead-sheet symbols (“LSS”) and as Roman numerals (“RN”). 
+_Uso de modos_. Dada a melodia e as cifras de "London Bridge" no modo Frigio, analise os acordes como cifras de lead-sheet ("LSS") e como algarismos romanos ("RN").
 
 ![](external/images/unit12/PRAC-EXER-london-br-phryg.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit12/PRAC-EXER-london-br-phryg-ANSWER.svg)
 
 #### 2.
 
-_Use of parallelism_. Harmonize the opening of “London Bridge” so each nota of the melody nota is the 9th of a dominante ninth acorde. 
+_Uso de paralelismo_. Harmonize a abertura de "London Bridge" de modo que cada nota da melodia seja a nona de um acorde de nona de dominante.
 
 ![](external/images/unit12/PRAC-EXER-london-br-planing.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit12/PRAC-EXER-london-br-planing-ANSWER.svg)
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Day Two 
+Dia Dois
 
 #### 3.
 
-_Quartal, Quintal, and Secundal Harmony_. After analyzing the given acorde as a lead-sheet symbol, revoice it in four ways: 
+_Harmonia Quartal, Quintal e Secundal_. Apos analisar o acorde dado como cifra de lead-sheet, reescreva-o de quatro formas:
 
-  1. as a six-nota tertian acorde stacked only in thirds 
+  1. como um acorde terciano de seis notas empilhado somente em tercas
 
-  2. as a six-nota quartal acorde stacked only in perfect 4ths 
+  2. como um acorde quartal de seis notas empilhado somente em quartas justas
 
-  3. as a six-nota quintal acorde stacked only in perfect 5ths 
+  3. como um acorde quintal de seis notas empilhado somente em quintas justas
 
-  4. as a six-nota secundal acorde stacked only in 2nds 
+  4. como um acorde secundal de seis notas empilhado somente em segundas
 
 ![](external/images/unit12/PRAC-EXER-ext-tonal-revoicing.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit12/PRAC-EXER-ext-tonal-revoicing-ANSWER.svg)
 
 #### 4.
 
-_Polychords_. Harmonize “London Bridge” using the specified polychords. Remember that the acordes can be in any inversion, but should should be playable (i.e., without too big of a stretch for the hands of the pianist). 
+_Policordes_. Harmonize "London Bridge" usando os policordes especificados. Lembre-se de que os acordes podem estar em qualquer inversao, mas devem ser executaveis (ou seja, sem uma extensao excessiva para as maos do pianista).
 
 ![](external/images/unit12/PRAC-EXER-polychord-writing.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit12/PRAC-EXER-polychord-writing-ANSWER.svg)
 
-Click [here to download the first homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_59.pdf)
+Clique [aqui para baixar a primeira tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_59.pdf)
 
-Click [here to download the second homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_60.pdf)
+Clique [aqui para baixar a segunda tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_60.pdf)

@@ -1,53 +1,53 @@
-##  Seção 31.10 How to Determine Acorde-Escala Relationships
+##  Secao 31.10 Como Determinar Relacoes Acorde-Escala
 
-To discover a acorde-escala relationship for almost any acorde, write all of the notas of the acorde (including superior extensions and altered notas), then fill in the thirds with the most logical choices, _avoiding augmented seconds and consecutive half steps_. 
+Para descobrir uma relacao acorde-escala para praticamente qualquer acorde, escreva todas as notas do acorde (incluindo extensoes superiores e notas alteradas), depois preencha as tercas com as escolhas mais logicas, _evitando segundas aumentadas e semitons consecutivos_.
 
-In the example below, we determine the escala that best fits \\(\left.\text{G}{\Delta}^{7}\left(\text{♯11}\right)\right.\\) by doing the following: 
+No exemplo abaixo, determinamos a escala que melhor se encaixa em $\text{G}{\Delta}^{7}\left(\text{♯11}\right)$ fazendo o seguinte:
 
-  1. Identify the notas in the acorde 
+  1. Identificar as notas do acorde
 
-  2. Write all acorde tones as a escala within the span of an oitava 
+  2. Escrever todas as notas do acorde como uma escala dentro do ambito de uma oitava
 
-  3. Fill in any gaps, avoiding augmented 2nds and consecutive half steps 
+  3. Preencher quaisquer lacunas, evitando 2as aumentadas e semitons consecutivos
 
-  4. Analyze the resulting escala 
+  4. Analisar a escala resultante
 
-![](external/images/unit11/jazz-acorde-escala-how-to.svg)
+![](external/images/unit11/jazz-chord-scale-how-to.svg)
 
-Figura 31.10.1. How to Determine a Escala for a Acorde
+Figura 31.10.1. Como Determinar uma Escala para um Acorde
 
-The G Lydian escala is the most correct escala to play over \\(\left.\text{G}{\Delta}^{7}\left(\text{♯11}\right)\right.\\). 
+A escala de Sol Lidio e a escala mais correta para tocar sobre $\text{G}{\Delta}^{7}\left(\text{♯11}\right)$.
 
-###  Principle 31.10.2. Determining Acorde-Escala Relationships.
+###  Principio 31.10.2. Determinando Relacoes Acorde-Escala.
 
-When constructing the escala, avoid augmented seconds and consecutive half steps 
+Ao construir a escala, evite segundas aumentadas e semitons consecutivos
 
-###  Subsection 31.10.1 List of Acorde-Escala Relationships
+###  Subsecao 31.10.1 Lista de Relacoes Acorde-Escala
 
-Below is a list of common acorde-escala relationships. When there are two escalas listed for a single acorde, it is because the acorde has a minor third that can be filled with semitom then tom inteiro _or_ tom inteiro then semitom. This knowledge of acorde-escala relationships ultimately becomes second nature to an improvising jazz musician. 
+Abaixo esta uma lista de relacoes acorde-escala comuns. Quando ha duas escalas listadas para um unico acorde, e porque o acorde tem uma terca menor que pode ser preenchida com semitom depois tom _ou_ tom depois semitom. Esse conhecimento de relacoes acorde-escala acaba se tornando algo natural para um musico de jazz que improvisa.
 
-Tabela 31.10.3. List of Acorde-Escala Relationships
+Tabela 31.10.3. Lista de Relacoes Acorde-Escala
 
-CHORD | CORRESPONDING SCALE(S)  
----|---  
-\\(\left.\text{C}{\Delta}^{7}\right.\\) | C escala maior or C Lydian escala  
-\\(\left.\text{C}{\Delta}^{7}\left(\text{♯11}\right)\right.\\) | C Lydian escala  
-\\(\left.\text{C}{\Delta}^{7}\left(\text{♯5}\right)\right.\\) | C Lydian-Augmented escala  
-\\(\left.\text{C}\text{m}^{7}\right.\\) | C dorian escala or C bequadro minor  
-\\(\left.\text{C}^ø{}^{7}\right.\\) | C locrian escala or C locrian ♯2  
-\\(\left.\text{C}^ø{}^{9}\right.\\) | C locrian ♯2  
-\\(\left.\text{C}^{\circ}{}^{7}\right.\\) | C Octatonic Whole-Half  
-Cm\\(\left.\text{}{\Delta}^{7}\right.\\) | C melodic minor ascending  
-Cm\\(\begin{smallmatrix}6\\\9\end{smallmatrix}\\) | C Dorian or C melodic minor ascending  
-\\(\left.\text{C}^{7}\right.\\) | C Mixolydian  
-\\(\left.\text{C}^{7}\left(\text{♯11}\right)\right.\\) | C Lydian-Dominante  
-\\(\left.\text{C}^{7}\left(\text{♯5}\right)\right.\\) | C Whole Tone escala  
-\\(\left.\text{C}^{7}\left(\text{♭5}\right)\right.\\) | C Whole Tone escala  
-\\(\left.\text{C}^{7}\left(\text{♭9}\right)\right.\\) | C Octatonic (Half-Whole)  
-\\(\left.\text{C}^{7}\left(\text{♯9}\right)\right.\\) | C Octatonic (Half-Whole)  
-\\(\left.\text{C}^{13}\left(\begin{smallmatrix}\text{♯11}\\\\\text{♯9}\end{smallmatrix}\right)\right.\\) | C Octatonic (Half-Whole)  
-\\(\left.\text{C}^{7}\right.\\)alt | C Diminished-Whole Tone  
-  
-This list is not exhaustive. Follow the process above (“How to Determine Acorde-Escala Relationships”) for acordes not on this list. 
+ACORDE | ESCALA(S) CORRESPONDENTE(S)
+---|---
+$\text{C}{\Delta}^{7}$ | Escala de Do maior ou escala de Do Lidio
+$\text{C}{\Delta}^{7}\left(\text{♯11}\right)$ | Escala de Do Lidio
+$\text{C}{\Delta}^{7}\left(\text{♯5}\right)$ | Escala de Do Lidio-Aumentado
+$\text{C}\text{m}^{7}$ | Escala de Do Dorico ou Do menor natural
+$\text{C}^ø{}^{7}$ | Escala de Do Locrio ou Do Locrio ♯2
+$\text{C}^ø{}^{9}$ | Do Locrio ♯2
+$\text{C}^{\circ}{}^{7}$ | Do Octatonica Tom-Semitom
+Cm$\text{}{\Delta}^{7}$ | Do menor melodica ascendente
+Cm$\begin{smallmatrix}6\\\9\end{smallmatrix}$ | Do Dorico ou Do menor melodica ascendente
+$\text{C}^{7}$ | Do Mixolidio
+$\text{C}^{7}\left(\text{♯11}\right)$ | Do Lidio-Dominante
+$\text{C}^{7}\left(\text{♯5}\right)$ | Escala de Do Tons Inteiros
+$\text{C}^{7}\left(\text{♭5}\right)$ | Escala de Do Tons Inteiros
+$\text{C}^{7}\left(\text{♭9}\right)$ | Do Octatonica (Semitom-Tom)
+$\text{C}^{7}\left(\text{♯9}\right)$ | Do Octatonica (Semitom-Tom)
+$\text{C}^{13}\left(\begin{smallmatrix}\text{♯11}\\\\\text{♯9}\end{smallmatrix}\right)$ | Do Octatonica (Semitom-Tom)
+$\text{C}^{7}$alt | Do Diminuta-Tons Inteiros
 
-Additionally, it is often important to look at the relationship of a acorde to the overall key of a tune to determine the appropriate escala. For example, the \\(\left.\text{F}\text{min}^{7}\right.\\) at the beginning of “All The Things You Are” by Jerome Kern is the \\(\left.\text{vi}^{7}\right.\\) acorde in A♭ major, in which case it would be inappropriate to play F Dorian because the D♮ would conflict with the D♭ in the armadura de clave. One would play F bequadro minor (or Aeolian) instead.
+Esta lista nao e exaustiva. Siga o processo acima ("Como Determinar Relacoes Acorde-Escala") para acordes que nao estejam nesta lista.
+
+Alem disso, frequentemente e importante observar a relacao de um acorde com a tonalidade geral de um tema para determinar a escala apropriada. Por exemplo, o $\text{F}\text{min}^{7}$ no inicio de "All The Things You Are" de Jerome Kern e o acorde $\text{vi}^{7}$ em Lab maior, caso em que seria inadequado tocar Fa Dorico porque o Re♮ conflitaria com o Reb da armadura de clave. Deve-se tocar Fa menor natural (ou Eolio) em vez disso.

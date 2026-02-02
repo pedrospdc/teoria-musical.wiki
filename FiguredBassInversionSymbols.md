@@ -1,31 +1,31 @@
-##  Seção 16.2 Figured Bass Inversion Symbols
+##  Secao 16.2 Simbolos de Inversao no Baixo Cifrado
 
-Following are the figured bass inversion symbols most commonly used for tríades and seventh acordes. (Remember that figured bass numbers represent intervalos above the bass nota within the armadura de clave.) 
+A seguir estao os simbolos de inversao do baixo cifrado mais comumente usados para triades e acordes de setima. (Lembre-se de que os numeros do baixo cifrado representam intervalos acima da nota do baixo dentro da armadura de clave.)
 
-![](external/images/unit4/figured-bass-for-tríades.svg)
+![](external/images/unit4/figured-bass-for-triads.svg)
 
-Figura 16.2.1. Figured Bass Inversion Symbols for Tríades
+Figura 16.2.1. Simbolos de Inversao do Baixo Cifrado para Triades
 
-![](external/images/unit4/figured-bass-for-seventh-acordes.svg)
+![](external/images/unit4/figured-bass-for-seventh-chords.svg)
 
-Figura 16.2.2. Figured Bass Inversion Symbols for Seventh Acordes
+Figura 16.2.2. Simbolos de Inversao do Baixo Cifrado para Acordes de Setima
 
-Unlike original figured bass notation in the Baroque era, in music theory courses, figured bass inversion symbols are placed after Roman numerals. 
+Diferentemente da notacao original do baixo cifrado no periodo Barroco, nos cursos de teoria musical, os simbolos de inversao do baixo cifrado sao colocados apos os algarismos romanos.
 
-Compare figured bass symbols to the modified slash notation we have been using in previous chapters. 
+Compare os simbolos de baixo cifrado com a notacao de barra modificada que utilizamos nos capitulos anteriores.
 
 ![](external/images/unit4/figured-bass-vs-modified-slash.svg)
 
-Figura 16.2.3. Roman Numerals with Figured Bass versus Roman Numerals with Modifed Slash Notation
+Figura 16.2.3. Algarismos Romanos com Baixo Cifrado versus Algarismos Romanos com Notacao de Barra Modificada
 
-Because the figures \\(\left.\text{}^{6}_{5}\right.\\), \\(\left.\text{}^{4}_{3}\right.\\), and \\(\left.\text{}^{4}_{2}\right.\\) are only used for seventh acordes, the “7” is omitted when labeling inverted seventh acordes. 
+Como os numeros $\text{}^{6}_{5}$, $\text{}^{4}_{3}$ e $\text{}^{4}_{2}$ sao usados apenas para acordes de setima, o "7" e omitido ao rotular acordes de setima invertidos.
 
 ![](external/images/unit4/figured-bass-dont-use-7-with-inversion.svg)
 
-Figura 16.2.4. “7” is not included when 7th acordes are inverted
+Figura 16.2.4. O "7" nao e incluido quando os acordes de setima estao invertidos
 
-Notice that it is essential with seventh acordes to include symbols like “M” (for a major seventh acorde) and \\(\left.\text{}^{\circ}{}\right.\\) and \\(\left.\text{}^ø{}\right.\\) _before_ the figured bass numbers and _after_ the Roman numeral. 
+Observe que e essencial, nos acordes de setima, incluir simbolos como "M" (para acorde de setima maior) e $\text{}^{\circ}{}$ e $\text{}^ø{}$ _antes_ dos numeros do baixo cifrado e _apos_ o algarismo romano.
 
-![](external/images/unit4/figured-bass-7ths-in-pauta.svg)
+![](external/images/unit4/figured-bass-7ths-in-staff.svg)
 
 Figura 16.2.5.

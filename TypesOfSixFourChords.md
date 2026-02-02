@@ -1,23 +1,23 @@
-##  Seção 26.11 Types of Six-Four Acordes
+##  Secao 26.11 Tipos de Acordes de Quarta e Sexta
 
-When you are harmonizing melodies and writing music, there are three situations where it is appropriate to use a \\(\left.\text{}^{6}_{4}\right.\\) acorde. 
+Ao harmonizar melodias e compor musica, ha tres situacoes em que e apropriado usar um acorde $\text{}^{6}_{4}$.
 
-  1. Pedal \\(\left.\text{}^{6}_{4}\right.\\)
+  1. $\text{}^{6}_{4}$ de pedal
 
-  2. Passing \\(\left.\text{}^{6}_{4}\right.\\)
+  2. $\text{}^{6}_{4}$ de passagem
 
-  3. Cadential \\(\left.\text{}^{6}_{4}\right.\\)
+  3. $\text{}^{6}_{4}$ cadencial
 
-The pedal \\(\left.\text{}^{6}_{4}\right.\\) typically occurs in the padrões I–IV\\(\left.\text{}^{6}_{4}\right.\\)–I or V–I\\(\left.\text{}^{6}_{4}\right.\\)–V. 
+O $\text{}^{6}_{4}$ de pedal ocorre tipicamente nos padroes I-IV$\text{}^{6}_{4}$-I ou V-I$\text{}^{6}_{4}$-V.
 
 ![](external/images/unit8/voiceleading-pedal-six-four-examples.svg)
 
-Figura 26.11.1. Examples with the Pedal Six-Four
+Figura 26.11.1. Exemplos com o Acorde de Quarta e Sexta de Pedal
 
-The passing \\(\left.\text{}^{6}_{4}\right.\\) typically occurs in the padrões I–V\\(\left.\text{}^{6}_{4}\right.\\)–I\\(\left.\text{}^{6}\right.\\) (or its [retrograde](MelodicAlteration.html#RetrogradeSection "Subsection 11.2.7: Retrograde")) and IV–I\\(\left.\text{}^{6}_{4}\right.\\)–IV\\(\left.\text{}^{6}\right.\\) (or its retrograde). 
+O $\text{}^{6}_{4}$ de passagem ocorre tipicamente nos padroes I-V$\text{}^{6}_{4}$-I$\text{}^{6}$ (ou seu [retrogrado](MelodicAlteration.html#RetrogradeSection "Subsecao 11.2.7: Retrogrado")) e IV-I$\text{}^{6}_{4}$-IV$\text{}^{6}$ (ou seu retrogrado).
 
 ![](external/images/unit8/voiceleading-passing-six-four-examples.svg)
 
-Figura 26.11.2. Examples with the Passing Six-Four
+Figura 26.11.2. Exemplos com o Acorde de Quarta e Sexta de Passagem
 
-In an earlier section we discussed the [Cadential \\(\left.\text{}^{6}_{4}\right.\\) acorde](TheCadentialSixFourChord.html "Seção 16.3: The Cadential Six-Four Acorde"). Please refer to that section to review the cadential \\(\left.\text{}^{6}_{4}\right.\\) acorde.
+Em uma secao anterior, discutimos o [acorde $\text{}^{6}_{4}$ cadencial](TheCadentialSixFourChord.html "Secao 16.3: O Acorde de Quarta e Sexta Cadencial"). Consulte aquela secao para revisar o acorde $\text{}^{6}_{4}$ cadencial.

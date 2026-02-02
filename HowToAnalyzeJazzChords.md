@@ -1,41 +1,41 @@
-##  Seção 31.6 How to Analyze Jazz Acordes
+##  Secao 31.6 Como Analisar Acordes de Jazz
 
-To analyze a jazz acorde, on scratch paper write out all the _major_ acorde members up to the 13th. These include the major 3rd, perfect 5th, major 7th, major 9th, perfect 11th, and major 13th. 
+Para analisar um acorde de jazz, escreva em um rascunho todos os membros _maiores_ do acorde ate a 13a. Estes incluem a 3a maior, 5a justa, 7a maior, 9a maior, 11a justa e 13a maior.
 
-![](external/images/unit11/jazz-acorde-analyzing-all-major-and-perfect.svg)
+![](external/images/unit11/jazz-chord-analyzing-all-major-and-perfect.svg)
 
-In order to analyze the following acorde, determine the following: 
+Para analisar o acorde a seguir, determine o seguinte:
 
-  1. The quality of the 7th acorde 
+  1. A qualidade do acorde de setima
 
-  2. The superior structure (9, 11, and 13) 
+  2. A estrutura superior (9, 11 e 13)
 
-  3. Any alterations to any of the acorde members 
+  3. Quaisquer alteracoes em qualquer um dos membros do acorde
 
-  4. If any of the notas are enharmonically respelled 
+  4. Se alguma das notas esta enarmonicamente reescrita
 
-![](external/images/unit11/jazz-acorde-analyzing-sample-problem.svg)
+![](external/images/unit11/jazz-chord-analyzing-sample-problem.svg)
 
-Work through each step (see the example below). Compare this acorde to the scratch paper version with all the major notas up to the 13th. We have an E♭ dominante 7th acorde. The G♭ can’t be the minor third because we already have a G♮. If we consider the G♭ enharmonically as an F♯, we see we have a ♯9, which we noted earlier is often spelled as ♭10 so as to agree chromatically with the ♭7. The A is the 11th, but it is an A♮, so it is a ♯11. It is not ♭5 because we would not have both a perfect 5th and altered 5th in the same acorde. There is no C in the acorde, so there isn’t a 13th. 
+Trabalhe cada etapa (veja o exemplo abaixo). Compare este acorde com a versao do rascunho com todas as notas maiores ate a 13a. Temos um acorde de Mib dominante com setima. O Solb nao pode ser a terca menor porque ja temos um Sol♮. Se considerarmos o Solb enarmonicamente como Fa♯, vemos que temos uma ♯9, que como observamos anteriormente e frequentemente grafada como ♭10 para concordar cromaticamente com a ♭7. O La e a 11a, mas e um La♮, portanto e uma ♯11. Nao e ♭5 porque nao teriamos uma 5a justa e uma 5a alterada no mesmo acorde. Nao ha Do no acorde, portanto nao ha 13a.
 
-![](external/images/unit11/jazz-acorde-analyzing-sample-problem-SOLVED.svg)
+![](external/images/unit11/jazz-chord-analyzing-sample-problem-SOLVED.svg)
 
-The final label is E♭7\\(\left.\text{}\left(\begin{smallmatrix}\text{♯11}\\\\\text{♯9}\end{smallmatrix}\right)\right.\\). 
+A cifra final e E♭7$\text{}\left(\begin{smallmatrix}\text{♯11}\\\\\text{♯9}\end{smallmatrix}\right)$.
 
-Let’s try another acorde. 
+Vamos tentar outro acorde.
 
-![](external/images/unit11/jazz-acorde-analyzing-sample-problem-2.svg)
+![](external/images/unit11/jazz-chord-analyzing-sample-problem-2.svg)
 
-Again, work through each step. First, write all the major notas up to the 13th. 
+Novamente, trabalhe cada etapa. Primeiro, escreva todas as notas maiores ate a 13a.
 
-![](external/images/unit11/jazz-acorde-analyzing-sample-problem-2-all-major.svg)
+![](external/images/unit11/jazz-chord-analyzing-sample-problem-2-all-major.svg)
 
-Compare the “all major and perfect” 13th acorde above to the acorde to be solved. 
+Compare o acorde de 13a com "todas as notas maiores e justas" acima com o acorde a ser resolvido.
 
-![](external/images/unit11/jazz-acorde-analyzing-sample-problem-2-SOLVED.svg)
+![](external/images/unit11/jazz-chord-analyzing-sample-problem-2-SOLVED.svg)
 
-We notice we don’t have an A, and we remember that we might have a sus acorde where the 4 (or sus4) substitutes for the 3rd. We see we have a B♭, which confirms this. We also do not see a C, but we remember that it is common to omit the 5th in a acorde (see “incomplete acordes” in [Definition 7.4.12](cadências.html#IncompleteChords "Definition 7.4.12")). Therefore we have F–B♭–E♭, making an F7sus acorde. When we examine for superior structure notas (the 9, 11, and 13), we find a G♭ (the ♭9 of the acorde) and a D (the 13). Remember, the B♭ is the sus (the 4th), not the 11th, because we have no 3rd (see “11 versus Sus” in [Seção 31.2](ChordSymbolSpecifics.html "Seção 31.2: Acorde Symbol Specifics")). 
+Notamos que nao temos um La, e lembramos que podemos ter um acorde sus onde a 4a (ou sus4) substitui a 3a. Vemos que temos um Sib, o que confirma isso. Tambem nao vemos um Do, mas lembramos que e comum omitir a 5a em um acorde (veja "acordes incompletos" na [Definicao 7.4.12](cadences.html#IncompleteChords "Definicao 7.4.12")). Portanto temos Fa--Sib--Mib, formando um acorde F7sus. Ao examinar as notas de estrutura superior (a 9, 11 e 13), encontramos um Solb (a ♭9 do acorde) e um Re (a 13). Lembre-se, o Sib e o sus (a 4a), nao a 11a, porque nao temos 3a (veja "11 versus Sus" na [Secao 31.2](ChordSymbolSpecifics.html "Secao 31.2: Especificidades das Cifras")).
 
-The final label is F13sus(♭9). 
+A cifra final e F13sus(♭9).
 
-“F13” means we have root, 3rd, 5th, ♭7th, 9th, 11th, and 13th. “Sus” is a modifier that means we have the 4th, which eliminates the 3rd as well as the 11th because “sus” and 11 refer the same nota (B♭). “♭9” means the 9th is lowered chromatically.
+"F13" significa que temos fundamental, 3a, 5a, ♭7a, 9a, 11a e 13a. "Sus" e um modificador que significa que temos a 4a, o que elimina a 3a assim como a 11a, porque "sus" e 11 referem-se a mesma nota (Sib). "♭9" significa que a 9a e abaixada cromaticamente.

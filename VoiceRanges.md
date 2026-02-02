@@ -1,7 +1,7 @@
-##  Seção 26.4 Voice Ranges
+##  Secao 26.4 Extensoes Vocais
 
-For the purpose of music theory class, we will set out restrictions for voice ranges that are likely more limited than those found among vocalists in the class. These voice ranges are based on those most commonly found in J.S. Bach’s 371 Chorales. 
+Para fins da aula de teoria musical, estabeleceremos restricoes de extensao vocal que provavelmente sao mais limitadas do que as encontradas entre os vocalistas da turma. Essas extensoes vocais sao baseadas naquelas mais comumente encontradas nos 371 Corais de J.S. Bach.
 
 ![](external/images/unit8/voiceleading-voice-ranges.svg)
 
-Figura 26.4.1. Voice ranges for soprano, alto, tenor, and bass voices
+Figura 26.4.1. Extensoes vocais para as vozes de soprano, contralto, tenor e baixo

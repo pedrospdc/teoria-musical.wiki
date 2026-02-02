@@ -1,23 +1,23 @@
-##  Seção 7.1 Roman Numeral Acorde Symbols
+##  Secao 7.1 Simbolos de Acordes com Algarismos Romanos
 
-Music is full of padrões that are similar from one piece to the next. As we saw with minor escalas, we were able to use escala degree numbers to show the different padrões for harmonic, melodic, and bequadro minor, despite the fact that there are 15 minor armaduras de clave. Using numbers instead of nota names helps us see these padrões. Thinking of music in terms of numbers is also helpful with transposition, which means moving melodies and/or acorde progressions from one key to another. Thinking of music in terms of numbers also helps us to analyze it and to spot similar padrões between many different pieces in different keys. 
+A musica esta cheia de padroes que se repetem de uma peca para outra. Como vimos com as escalas menores, pudemos usar numeros de graus da escala para mostrar os diferentes padroes das escalas menor harmonica, melodica e natural, apesar de existirem 15 armaduras de clave menores. Usar numeros em vez de nomes de notas nos ajuda a enxergar esses padroes. Pensar a musica em termos de numeros tambem e util para a transposicao, que significa mover melodias e/ou progressoes harmonicas de uma tonalidade para outra. Pensar a musica em termos de numeros tambem nos ajuda a analisa-la e a identificar padroes semelhantes entre muitas pecas diferentes em tonalidades diferentes.
 
-We will use Roman numerals to represent acordes within a specified key. The Roman numeral “\\(\left.\text{I}\right.\\)” represents a tríade built on \\(\hat{1} \\), or the 1st nota of the escala. Uppercase Roman numerals represent major tríades and lowercase Roman numerals (e.g., “\\(\left.\text{i}\right.\\)”) represent minor tríades. Uppercase Roman numerals with a “\\(\left.\text{}{+}\right.\\)” are augmented (e.g., “\\(\left.\text{III}{+}\right.\\)”), and lowercase Roman numerals with a “\\(\left.\text{}^{\circ}{}\right.\\)” are diminished (e.g., “\\(\left.\text{vii}^{\circ}{}\right.\\)”). (There is also the [Nashville Number System](https://en.wikipedia.org/wiki/Nashville_number_system), which uses Arabic numbers for acordes instead of Roman numerals.) 
+Usaremos algarismos romanos para representar acordes dentro de uma tonalidade especifica. O algarismo romano "$\text{I}$" representa uma triade construida sobre $\hat{1} $, ou a 1a nota da escala. Algarismos romanos maiusculos representam triades maiores e algarismos romanos minusculos (ex.: "$\text{i}$") representam triades menores. Algarismos romanos maiusculos com um "$\text{}{+}$" sao aumentados (ex.: "$\text{III}{+}$"), e algarismos romanos minusculos com um "$\text{}^{\circ}{}$" sao diminutos (ex.: "$\text{vii}^{\circ}{}$"). (Existe tambem o [Sistema Numerico de Nashville](https://en.wikipedia.org/wiki/Nashville_number_system), que usa numeros arabicos para acordes em vez de algarismos romanos.)
 
-_Key_ | _Lead-Sheet_ | _Root_ | _Scale Degree of Root_ | _Roman Numeral_ | _Notes in Chord_  
----|---|---|---|---|---  
-\\(\text{G}\\) | \\(\left.\text{B}\text{m}\right.\\) | \\(\text{B}\\) | \\(\hat{3} \\) | \\(\left.\text{iii}\right.\\) |  \\(\text{B}\\)–\\(\text{D}\\)–\\(\text{F}^♯\\)  
-\\(\text{f}\\) | \\(\left.\text{G}^{\circ}{}\right.\\) | \\(\text{G}\\) | \\(\hat{2} \\) | \\(\left.\text{ii}^{\circ}{}\right.\\) |  \\(\text{G}\\)–\\(\text{B}^♭\\)–\\(\text{D}^♭\\)  
-\\(\text{c}\\) | \\(\left.\text{E}^♭{}\right.\\) | \\(\text{E}^♭\\) | \\(\hat{3} \\) | \\(\left.\text{III}\right.\\) |  \\(\text{E}^♭\\)–\\(\text{G}\\)–\\(\text{B}^♭\\)  
-  
-For inversion of Roman numerals, we will use a modified “slash acorde” notation until we study [Figured Bass](FiguredBass.html "Capítulo 16: Figured Bass"). For now, we will write “\\(\left.\text{I}\right.\\)/3rd” if the 3rd of the \\(\left.\text{I}\right.\\) acorde is the bass nota, for example. 
+_Tonalidade_ | _Cifra_ | _Fundamental_ | _Grau da Fundamental_ | _Algarismo Romano_ | _Notas do Acorde_
+---|---|---|---|---|---
+$\text{G}$ | $\text{B}\text{m}$ | $\text{B}$ | $\hat{3} $ | $\text{iii}$ |  $\text{B}$–$\text{D}$–$\text{F}^♯$
+$\text{f}$ | $\text{G}^{\circ}{}$ | $\text{G}$ | $\hat{2} $ | $\text{ii}^{\circ}{}$ |  $\text{G}$–$\text{B}^♭$–$\text{D}^♭$
+$\text{c}$ | $\text{E}^♭{}$ | $\text{E}^♭$ | $\hat{3} $ | $\text{III}$ |  $\text{E}^♭$–$\text{G}$–$\text{B}^♭$
 
-![C: I/3rd means E is the bass nota for C-E-G](external/images/unit2/RN-inversions-for-now.svg)
+Para a inversao de algarismos romanos, usaremos uma notacao modificada de "acorde com barra" ate estudarmos o [Baixo Cifrado](FiguredBass.html "Capitulo 16: Baixo Cifrado"). Por enquanto, escreveremos "$\text{I}$/3a" se a 3a do acorde $\text{I}$ for a nota do baixo, por exemplo.
 
-The following table offers more examples. 
+![C: I/3a significa que Mi e a nota do baixo para Do-Mi-Sol](external/images/unit2/RN-inversions-for-now.svg)
 
-_Key_ | _Roman Num._ | _Root_ | _Scale Deg. of Root_ | _Notes in Chord_ | _Bass Note_  
----|---|---|---|---|---  
-\\(\text{g}\\) | \\(\left.\text{V}\middle/\text{3rd}\right.\\) | \\(\text{D}\\) | \\(\hat{5} \\) |  \\(\text{D}\\)–\\(\text{F}^♯\\)–\\(\text{A}\\) | \\(\text{F}^♯\\)  
-\\(\text{a}\\) | \\(\left.\text{iv}\middle/\text{5th}\right.\\) | \\(\text{D}\\) | \\(\hat{4} \\) |  \\(\text{D}\\)–\\(\text{F}\\)–\\(\text{A}\\) | \\(\text{A}\\)  
-\\(\text{D}\\) | \\(\left.\text{vii}^{\circ}{}\middle/\text{3rd}\right.\\) | \\(\text{C}^♯\\) | \\(\hat{7} \\) |  \\(\text{C}^♯\\)–\\(\text{E}\\)–\\(\text{G}\\) | \\(\text{E}\\)
+A tabela a seguir oferece mais exemplos.
+
+_Tonalidade_ | _Alg. Rom._ | _Fundamental_ | _Grau da Fund._ | _Notas do Acorde_ | _Nota do Baixo_
+---|---|---|---|---|---
+$\text{g}$ | $\text{V}/\text{3rd}$ | $\text{D}$ | $\hat{5} $ |  $\text{D}$–$\text{F}^♯$–$\text{A}$ | $\text{F}^♯$
+$\text{a}$ | $\text{iv}/\text{5th}$ | $\text{D}$ | $\hat{4} $ |  $\text{D}$–$\text{F}$–$\text{A}$ | $\text{A}$
+$\text{D}$ | $\text{vii}^{\circ}{}/\text{3rd}$ | $\text{C}^♯$ | $\hat{7} $ |  $\text{C}^♯$–$\text{E}$–$\text{G}$ | $\text{E}$

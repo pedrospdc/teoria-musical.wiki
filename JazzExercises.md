@@ -1,139 +1,139 @@
-##  Exercises 31.12 Exercícios Práticos
+##  Exercicios 31.12 Exercicios Praticos
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Jazz Theory: Day One 
+Teoria do Jazz: Primeiro Dia
 
 #### 1.
 
-Given the following lead-sheet symbols, write the acordes. Remember it is sometimes appropriate to enharmonically respell notas like C♭, B♯, F♭, E♯ and altered notas like ♯5 and ♯9. 
+Dadas as seguintes cifras, escreva os acordes. Lembre-se de que as vezes e apropriado reescrever enarmonicamente notas como Dob, Si♯, Fab, Mi♯ e notas alteradas como ♯5 e ♯9.
 
-![](external/images/unit11/PRAC-EXER-jazz-acorde-writing-A.svg)
+![](external/images/unit11/PRAC-EXER-jazz-chord-writing-A.svg)
 
-![](external/images/unit11/PRAC-EXER-jazz-acorde-writing-B.svg)
+![](external/images/unit11/PRAC-EXER-jazz-chord-writing-B.svg)
 
-Answer.
+Resposta.
 
-![](external/images/unit11/PRAC-EXER-jazz-acorde-writing-A-ANSWER.svg)
+![](external/images/unit11/PRAC-EXER-jazz-chord-writing-A-ANSWER.svg)
 
-![](external/images/unit11/PRAC-EXER-jazz-acorde-writing-B-ANSWER.svg)
+![](external/images/unit11/PRAC-EXER-jazz-chord-writing-B-ANSWER.svg)
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Jazz Theory: Day Two 
+Teoria do Jazz: Segundo Dia
 
 #### 2.
 
-Label the following acordes using jazz acordes symbols. 
+Cifre os acordes a seguir usando cifras de jazz.
 
 ![](external/images/unit11/PRAC-EXER-jazz-analyze-A.svg)
 
 ![](external/images/unit11/PRAC-EXER-jazz-analyze-B.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit11/PRAC-EXER-jazz-analyze-A-ANSWER.svg)
 
 ![](external/images/unit11/PRAC-EXER-jazz-analyze-B-ANSWER.svg)
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Jazz Theory: Day Three 
+Teoria do Jazz: Terceiro Dia
 
 #### 3.
 
-Voice lead the following progressions, maintaining five voices throughout. Remember to spell notas enharmonically when necessary. In the first example, use “close” voicing, keeping all the superior notas as close together as possible. In the second example, use Root–3rd–7th or Root–7th–3rd always for the lowest three voices, then realize the rest of the lead sheet symbol with the superior two parts (“spread” voicing). Use Root–3rd–6th for 6th acordes and Root–4th–7th for sus acordes. You may need to omit the 5th to maintain five parts throughout. 
+Conduza as vozes nas progressoes a seguir, mantendo cinco vozes ao longo de toda a progressao. Lembre-se de grafar as notas enarmonicamente quando necessario. No primeiro exemplo, use voicing "cerrado", mantendo todas as notas superiores o mais proximas possivel. No segundo exemplo, use sempre Fundamental--3a--7a ou Fundamental--7a--3a para as tres vozes mais graves, depois realize o restante da cifra com as duas partes superiores (voicing "aberto"). Use Fundamental--3a--6a para acordes de sexta e Fundamental--4a--7a para acordes sus. Pode ser necessario omitir a 5a para manter cinco partes ao longo de toda a progressao.
 
 ![](external/images/unit11/PRAC-EXER-jazz-voiceleading-close.svg)
 
 ![](external/images/unit11/PRAC-EXER-jazz-voiceleading-spread.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit11/PRAC-EXER-jazz-voiceleading-close-ANSWER.svg)
 
 ![](external/images/unit11/PRAC-EXER-jazz-voiceleading-spread-ANSWER.svg)
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Jazz Theory: Day Four 
+Teoria do Jazz: Quarto Dia
 
 #### 4.
 
-Please name the following escalas. 
+Identifique as escalas a seguir.
 
-![](external/images/unit11/PRAC-EXER-jazz-escala-ID-A.svg)
+![](external/images/unit11/PRAC-EXER-jazz-scale-ID-A.svg)
 
-![](external/images/unit11/PRAC-EXER-jazz-escala-ID-B.svg)
+![](external/images/unit11/PRAC-EXER-jazz-scale-ID-B.svg)
 
-![](external/images/unit11/PRAC-EXER-jazz-escala-ID-C.svg)
+![](external/images/unit11/PRAC-EXER-jazz-scale-ID-C.svg)
 
-Answer.
+Resposta.
 
-1\. G♯ Diminished-Whole Tone 
+1\. Sol♯ Diminuta-Tons Inteiros
 
-2\. F♯ Octatonic (Half-Whole) 
+2\. Fa♯ Octatonica (Semitom-Tom)
 
-3\. F Locrian ♯2 
+3\. Fa Locrio ♯2
 
-4\. C Whole-Tone 
+4\. Do Tons Inteiros
 
-5\. A♭ Lydian-Dominante 
+5\. Lab Lidio-Dominante
 
-6\. C Locrian 
+6\. Do Locrio
 
 #### 5.
 
-Please write the following escalas. 
+Escreva as seguintes escalas.
 
-![](external/images/unit11/PRAC-EXER-jazz-escala-writing-A.svg)
+![](external/images/unit11/PRAC-EXER-jazz-scale-writing-A.svg)
 
-![](external/images/unit11/PRAC-EXER-jazz-escala-writing-B.svg)
+![](external/images/unit11/PRAC-EXER-jazz-scale-writing-B.svg)
 
-Answer.
+Resposta.
 
-![](external/images/unit11/PRAC-EXER-jazz-escala-writing-A-ANSWER.svg)
+![](external/images/unit11/PRAC-EXER-jazz-scale-writing-A-ANSWER.svg)
 
-![](external/images/unit11/PRAC-EXER-jazz-escala-writing-B-ANSWER.svg)
+![](external/images/unit11/PRAC-EXER-jazz-scale-writing-B-ANSWER.svg)
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Jazz Theory: Day Five 
+Teoria do Jazz: Quinto Dia
 
 #### 6.
 
-List the appropriate escala for the each acorde by writing the acorde tones then filling in the gaps. Avoid writing consecutive half steps and augmented seconds when constructing the escala. 
+Liste a escala apropriada para cada acorde, escrevendo as notas do acorde e depois preenchendo as lacunas. Evite escrever semitons consecutivos e segundas aumentadas ao construir a escala.
 
-![](external/images/unit11/PRAC-EXER-jazz-acorde-sc-1.svg)
+![](external/images/unit11/PRAC-EXER-jazz-chord-sc-1.svg)
 
-![](external/images/unit11/PRAC-EXER-jazz-acorde-sc-2.svg)
+![](external/images/unit11/PRAC-EXER-jazz-chord-sc-2.svg)
 
-![](external/images/unit11/PRAC-EXER-jazz-acorde-sc-3.svg)
+![](external/images/unit11/PRAC-EXER-jazz-chord-sc-3.svg)
 
-![](external/images/unit11/PRAC-EXER-jazz-acorde-sc-4.svg)
+![](external/images/unit11/PRAC-EXER-jazz-chord-sc-4.svg)
 
-Answer.
+Resposta.
 
-![](external/images/unit11/PRAC-EXER-jazz-acorde-sc-1-ANSWER.svg)
+![](external/images/unit11/PRAC-EXER-jazz-chord-sc-1-ANSWER.svg)
 
-![](external/images/unit11/PRAC-EXER-jazz-acorde-sc-2-ANSWER.svg)
+![](external/images/unit11/PRAC-EXER-jazz-chord-sc-2-ANSWER.svg)
 
-![](external/images/unit11/PRAC-EXER-jazz-acorde-sc-3-ANSWER.svg)
+![](external/images/unit11/PRAC-EXER-jazz-chord-sc-3-ANSWER.svg)
 
-![](external/images/unit11/PRAC-EXER-jazz-acorde-sc-4-ANSWER.svg)
+![](external/images/unit11/PRAC-EXER-jazz-chord-sc-4-ANSWER.svg)
 
-Click [here to download the first homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_53.pdf)
+Clique [aqui para baixar a primeira tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_53.pdf)
 
-Click [here to download the second homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_54.pdf)
+Clique [aqui para baixar a segunda tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_54.pdf)
 
-Click [here to download the third homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_55.pdf)
+Clique [aqui para baixar a terceira tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_55.pdf)
 
-Click [here to download the fourth homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_56.pdf)
+Clique [aqui para baixar a quarta tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_56.pdf)
 
-Click [here to download the fifth homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_57.pdf)
+Clique [aqui para baixar a quinta tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_57.pdf)
 
-Click [here to download the sixth homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_58.pdf)
+Clique [aqui para baixar a sexta tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_58.pdf)
 
-Click [here to download the Unit 11 Practice Test.](http://musictheory.pugetsound.edu/hw/MT21C_Unit_11_Practice_Test.pdf)
+Clique [aqui para baixar o Teste Pratico da Unidade 11.](http://musictheory.pugetsound.edu/hw/MT21C_Unit_11_Practice_Test.pdf)
 
-PDF versions of the textbook, homework exercises, and exercícios práticos can be found at [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)
+Versoes em PDF do livro-texto, exercicios de tarefa e exercicios praticos podem ser encontradas em [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)

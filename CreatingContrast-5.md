@@ -1,41 +1,41 @@
-##  Seção 15.3 “Rude” by MAGIC!
+##  Seção 15.3 "Rude" de MAGIC!
 
-Now we will examine contrast in recent popular music. Here is the musical example of the texture from the reggae section of this song, as seen in the previous chapter. 
+Agora examinaremos o contraste na música popular recente. Aqui está o exemplo musical da textura da seção de reggae desta canção, como visto no capítulo anterior.
 
 ![](external/images/unit3/texture-reggae-rude.svg)
 
-In Verse 1 there is no bass drum, snare drum, or electric bass. All we hear are the voice part and the two guitar parts from the top two staves in the example above. There are fewer voices occurring on the vertical plane, creating a light texture. 
+No Verso 1, não há bumbo, caixa ou baixo elétrico. Tudo o que ouvimos são a parte vocal e as duas partes de guitarra das duas pautas superiores no exemplo acima. Há menos vozes ocorrendo no plano vertical, criando uma textura leve.
 
-Figura 15.3.1. Verse 1 of “Rude”
+Figura 15.3.1. Verso 1 de "Rude"
 
-The bass guitar and drum groove enter in Verse 2, thickening the texture and adding the backbeat of the snare drum. 
+O baixo elétrico e o groove da bateria entram no Verso 2, engrossando a textura e adicionando o contratempo da caixa.
 
-Figura 15.3.2. Verse 2 of “Rude”
+Figura 15.3.2. Verso 2 de "Rude"
 
-In the pre-chorus, the guitars and bass have legato half notas and quarter notas while the drummer plays cross-stick eighth notas (if one is counting in a slow \\(\begin{smallmatrix}4\\\4\end{smallmatrix}\\)). Without the snare drum backbeat, the texture lightens. 
+No pré-refrão, as guitarras e o baixo possuem mínimas e semínimas legato, enquanto o baterista toca colcheias em cross-stick (se contarmos em um $\begin{smallmatrix}4\\\4\end{smallmatrix}$ lento). Sem o contratempo da caixa, a textura se torna mais leve.
 
-Figura 15.3.3. Pre-Chorus of “Rude”
+Figura 15.3.3. Pré-Refrão de "Rude"
 
-The chorus has approximately the same accompaniment as Verse 2 but the voice parts are in a higher register, repeating a 2-compasso subphrase containing the “hook.” 
+O refrão possui aproximadamente o mesmo acompanhamento do Verso 2, mas as partes vocais estão em um registro mais agudo, repetindo uma subfrase de 2 compassos que contém o "gancho" (hook).
 
-Figura 15.3.4. Chorus of “Rude”
+Figura 15.3.4. Refrão de "Rude"
 
-The post-chorus emphasizes a (3+3+2)+(3+3+2) ritmo on all instruments (guitars, bass, and the bass drum, snare drum, and hi-hat of the drum set). 
+O pós-refrão enfatiza um ritmo (3+3+2)+(3+3+2) em todos os instrumentos (guitarras, baixo, e bumbo, caixa e chimbal da bateria).
 
 ![](external/images/unit3/contrast-3-3-2-in-8ths.svg)
 
-Figura 15.3.5. Post-Chorus of “Rude”
+Figura 15.3.5. Pós-Refrão de "Rude"
 
-Below is a formal diagram of the first five sections of “Rude.” 
+Abaixo está um diagrama formal das cinco primeiras seções de "Rude".
 
 ![](external/images/unit3/contrast-rude-diagram.svg)
 
-Figura 15.3.6. First 5 Sections of “Rude”
+Figura 15.3.6. Primeiras 5 Seções de "Rude"
 
-This five-section unit repeats again with Verse 3, Verse 4, the Pre-Chorus, Chorus, and Post-Chorus. 
+Essa unidade de cinco seções se repete novamente com o Verso 3, Verso 4, Pré-Refrão, Refrão e Pós-Refrão.
 
-When you listen to the entire piece, you hear how the musicians designate the form using the elements of articulation, ritmo, texture, and dynamics. One element that changes very little during entire song is the acorde progressão, which we examined in the chapter on harmonic progressão, and is a rotation of the 50s progressão. 
+Quando você ouve a peça inteira, percebe como os músicos delineiam a forma utilizando os elementos de articulação, ritmo, textura e dinâmica. Um elemento que muda muito pouco durante toda a canção é a progressão de acordes, que examinamos no capítulo sobre progressão harmônica, e é uma rotação da progressão dos anos 50.
 
 ![](external/images/unit2/harmony-I-vi-IV-V-rotated-rude.svg)
 
-While you are likely aware of successful songs in the which very few musical elements change, it is worth considering how you can articulate the form of your compositions and arrangements using the elements of music.
+Embora você provavelmente conheça canções de sucesso nas quais poucos elementos musicais mudam, vale a pena considerar como você pode articular a forma de suas composições e arranjos utilizando os elementos da música.

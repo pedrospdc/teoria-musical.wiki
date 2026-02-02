@@ -1,3 +1,0 @@
-## Capítulo 15: Criando Contraste Entre Seções
-
-Neste capítulo, exploraremos como um compositor ou arranjador pode criar contraste entre diferentes seções em uma peça musical.

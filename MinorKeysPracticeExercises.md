@@ -1,63 +1,63 @@
-##  Exercises 3.4 Exercícios Práticos
+##  Exercicios 3.4 Exercicios Praticos
 
 ### 1.
 
-Specify the minor key for each armadura de clave given. 
+Especifique a tonalidade menor para cada armadura de clave apresentada.
 
 ![](external/images/unit1/PRAC-EXER-ID-min-key-sig.svg)
 
-Answer.
+Resposta.
 
-1\. \\(\text{e}^♭\\); 2. \\(\text{b}\\); 3. \\(\text{c}^♯\\); 4. \\(\text{g}\\); 5. \\(\text{f}\\); 6. \\(\text{e}\\); 7. \\(\text{b}^♭\\); 
+1\. $\text{e}^♭$; 2. $\text{b}$; 3. $\text{c}^♯$; 4. $\text{g}$; 5. $\text{f}$; 6. $\text{e}$; 7. $\text{b}^♭$;
 
-8\. \\(\text{f}^♯\\); 9. \\(\text{a}^♭\\); 10. \\(\text{a}^♯\\); 11. \\(\text{d}\\); 12. \\(\text{g}^♯\\); 13. \\(\text{c}\\); 14. \\(\text{d}^♯\\)
+8\. $\text{f}^♯$; 9. $\text{a}^♭$; 10. $\text{a}^♯$; 11. $\text{d}$; 12. $\text{g}^♯$; 13. $\text{c}$; 14. $\text{d}^♯$
 
 ### 2.
 
-Write the minor armadura de clave and specified escala menor in each example. 
+Escreva a armadura de clave menor e a escala menor especificada em cada exemplo.
 
-![](external/images/unit1/PRAC-EXER-writing-minor-escalas.svg)
+![](external/images/unit1/PRAC-EXER-writing-minor-scales.svg)
 
 ### 3.
 
-Write the minor armadura de clave for the given key in each example. 
+Escreva a armadura de clave menor para a tonalidade indicada em cada exemplo.
 
 ![](external/images/unit1/PRAC-EXER-writing-minor-key-sig.svg)
 
 ### 4.
 
-Specify the key from the escala degree name.
+Especifique a tonalidade a partir do nome do grau da escala.
 
-  1. minor: \\(\text{A}^♭\\) is the mediant 
+  1. menor: $\text{A}^♭$ e a mediante
 
-  2. minor: \\(\text{D}^♭\\) is the subtonic 
+  2. menor: $\text{D}^♭$ e a subtonica
 
-  3. major: \\(\text{B}\\) is the dominante 
+  3. maior: $\text{B}$ e a dominante
 
-  4. major: \\(\text{C}\\) is the submediant 
+  4. maior: $\text{C}$ e a submediante
 
-  5. minor: \\(\text{D}^♯\\) is the subdominante 
+  5. menor: $\text{D}^♯$ e a subdominante
 
-  6. major: \\(\text{B}^♭\\) is the leading tone 
+  6. maior: $\text{B}^♭$ e a sensivel
 
-  7. minor: \\(\text{E}^♯\\) is the supertonic 
+  7. menor: $\text{E}^♯$ e a supertonica
 
-Answer.
+Resposta.
 
-  1. \\(\text{f}\\)
+  1. $\text{f}$
 
-  2. \\(\text{e}^♭\\)
+  2. $\text{e}^♭$
 
-  3. \\(\text{E}\\)
+  3. $\text{E}$
 
-  4. \\(\text{E}^♭\\)
+  4. $\text{E}^♭$
 
-  5. \\(\text{a}^♯\\)
+  5. $\text{a}^♯$
 
-  6. \\(\text{C}^♭\\)
+  6. $\text{C}^♭$
 
-  7. \\(\text{d}^♯\\)
+  7. $\text{d}^♯$
 
-Click [here to download the homework.](http://musictheory.pugetsound.edu/hw/MT21C_HW_2.pdf)
+Clique [aqui para baixar o dever de casa.](http://musictheory.pugetsound.edu/hw/MT21C_HW_2.pdf)
 
-PDF versions of the textbook, homework exercises, and exercícios práticos can be found at [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)
+Versoes em PDF do livro-texto, exercicios de dever de casa e exercicios praticos podem ser encontrados em [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)

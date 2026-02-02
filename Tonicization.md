@@ -1,31 +1,31 @@
-##  Seção 17.2 Tonicization
+##  Secao 17.2 Tonicizacao
 
-In this chapter and the next, we will study tonicization, which means treating a acorde _other_ than the \\(\left.\text{I}\right.\\) acorde like a tônica by approaching it with its dominante. In diatonic harmony, the \\(\left.\text{V}\right.\\) acorde (the dominante) resolves to the \\(\left.\text{I}\right.\\) acorde (the tônica). A _secondary_ dominante is a major tríade or dominante seventh acorde that resolves to (or _tonicizes_) a acorde other than the \\(\left.\text{I}\right.\\) acorde. 
+Neste capitulo e no proximo, estudaremos a tonicizacao, que significa tratar um acorde _diferente_ do acorde de $\text{I}$ como tonica, abordando-o com sua dominante. Na harmonia diatonica, o acorde de $\text{V}$ (a dominante) resolve no acorde de $\text{I}$ (a tonica). Uma dominante _secundaria_ e uma triade maior ou acorde de setima da dominante que resolve em (ou _toniciza_) um acorde diferente do $\text{I}$.
 
 ![](external/images/unit4/sec-dom-6-5-sequence.svg)
 
-Seu navegador não suporta a <audio> tag.
+Seu navegador nao suporta a tag <audio>.
 
 Figura 17.2.1.
 
-Sing the bass line of the example above and notice that a secondary acorde, through its chromaticism, intensifies the drive to the next acorde. 
+Cante a linha do baixo do exemplo acima e observe que um acorde secundario, por meio de seu cromatismo, intensifica o impulso em direcao ao acorde seguinte.
 
-###  Principle 17.2.2. Secondary Dominants.
+###  Principio 17.2.2. Dominantes Secundarias.
 
-The Roman numeral after the slash is the acorde being tonicized by the \\(\left.\text{V}\right.\\) acorde before the slash. 
+O algarismo romano apos a barra e o acorde sendo tonicizado pelo acorde de $\text{V}$ antes da barra.
 
-You may find that you want to analyze the \\(\left.\text{D}^{7}\middle/\text{F}^{♯}\right.\\) in the example above as a \\(\left.\text{II}^{6}_{5}\right.\\) instead of a \\(\left.\text{V}^{6}_{5}\middle/\text{V}\right.\\) (which we pronounce as “\\(\left.\text{V}^{6}_{5}\right.\\) _of_ \\(\left.\text{V}\right.\\)”), and the \\(\left.\text{E}^{7}\middle/\text{G}^{♯}\right.\\) as a \\(\left.\text{III}^{6}_{5}\right.\\) instead of \\(\left.\text{V}^{6}_{5}\middle/\text{vi}\right.\\) (“\\(\left.\text{V}^{6}_{5}\right.\\) _of_ \\(\left.\text{vi}\right.\\)”). Notice, however, that a \\(\left.\text{ii}\right.\\) acorde is typically minor in a major key and diminished in a minor key (\\(\left.\text{ii}^{\circ}{}\right.\\)), making uppercase \\(\left.\text{II}\right.\\) a chromatic harmony for which the proper label is \\(\left.\text{V}\middle/\text{V}\right.\\). 
+Voce pode querer analisar o $\text{D}^{7}/\text{F}^{♯}$ no exemplo acima como um $\text{II}^{6}_{5}$ em vez de um $\text{V}^{6}_{5}/\text{V}$ (que pronunciamos como "$\text{V}^{6}_{5}$ _de_ $\text{V}$"), e o $\text{E}^{7}/\text{G}^{♯}$ como um $\text{III}^{6}_{5}$ em vez de $\text{V}^{6}_{5}/\text{vi}$ ("$\text{V}^{6}_{5}$ _de_ $\text{vi}$"). Observe, porem, que um acorde de $\text{ii}$ e tipicamente menor em uma tonalidade maior e diminuto em uma tonalidade menor ($\text{ii}^{\circ}{}$), tornando o $\text{II}$ maiusculo uma harmonia cromatica cuja designacao correta e $\text{V}/\text{V}$.
 
 ![](external/images/unit4/sec-dom-II7-vs-V7-of-V.svg)
 
 Figura 17.2.3.
 
-While labeling \\(\left.\text{D}^{7}\right.\\) as \\(\left.\text{II}^{7}\right.\\) in C major makes the root clear, it does not communicate the function of the \\(\left.\text{D}^{7}\right.\\), which is to progress to a G major acorde (the \\(\left.\text{V}\right.\\) acorde, or the dominante in C major). 
+Embora rotular $\text{D}^{7}$ como $\text{II}^{7}$ em Do maior torne a fundamental clara, isso nao comunica a funcao do $\text{D}^{7}$, que e progredir para um acorde de Sol maior (o acorde de $\text{V}$, ou a dominante em Do maior).
 
-Also, notice that \\(\left.\text{vii}^{\circ}{}\right.\\) is not tonicized with its secondary dominante in the example above. Listen to the following example to understand why diminished acordes such as \\(\left.\text{vii}^{\circ}{}\right.\\) and \\(\left.\text{ii}^{\circ}{}\right.\\) in minor are not tonicized. 
+Observe tambem que o $\text{vii}^{\circ}{}$ nao e tonicizado com sua dominante secundaria no exemplo acima. Ouca o exemplo a seguir para entender por que acordes diminutos como $\text{vii}^{\circ}{}$ e $\text{ii}^{\circ}{}$ no modo menor nao sao tonicizados.
 
-![](external/images/unit4/sec-dom-tonicizing-diminished-acordes.svg)
+![](external/images/unit4/sec-dom-tonicizing-diminished-chords.svg)
 
-Seu navegador não suporta a <audio> tag.
+Seu navegador nao suporta a tag <audio>.
 
 Figura 17.2.4.

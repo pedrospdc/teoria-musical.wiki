@@ -1,73 +1,73 @@
-##  Exercises 23.4 Exercícios Práticos
+##  Exercicios 23.4 Exercicios Praticos
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Day One 
+Dia Um
 
 #### 1.
 
-Notate the specified acorde, resolve it, then notate and resolve the enharmonic respelling(s). 
+Escreva o acorde especificado, resolva-o, depois escreva e resolva a(s) reestruturacao(oes) enarmonica(s).
 
 ![](external/images/unit6/PRAC-EXER-enh-mod-respell-g-Ger.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit6/PRAC-EXER-enh-mod-respell-g-Ger-KEY.svg)
 
 #### 2.
 
-For the following Roman numeral progressions, label the acordes with lead-sheet symbols, specify the new key, and notate all of the acordes in the appropriate inversion na pauta below. The enharmonic pivot acorde can be spelled correctly in only one of the two keys. 
+Para as seguintes progressoes em algarismos romanos, identifique os acordes com cifras, especifique a nova tonalidade e escreva todos os acordes na inversao apropriada na pauta abaixo. O acorde pivo enarmonico so pode ser grafado corretamente em uma das duas tonalidades.
 
 ![](external/images/unit6/PRAC-EXER-enh-mod-analyze-RN-1.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit6/PRAC-EXER-enh-mod-analyze-RN-1-KEY.svg)
 
 #### 3.
 
-Analyze with lead-sheet symbols and Roman numerals and label the enharmonic pivot acordes in the examples below. 
+Analise com cifras e algarismos romanos e identifique os acordes pivo enarmonicos nos exemplos abaixo.
 
 ![](external/images/unit6/PRAC-EXER-enh-mod-analyze-simple-enh-mod-1.svg)
 
-Seu navegador não suporta a <audio> tag.
+Seu navegador nao suporta a tag <audio>.
 
 Figura 23.4.1.
 
-Answer.
+Resposta.
 
 ![](external/images/unit6/PRAC-EXER-enh-mod-analyze-simple-enh-mod-1-KEY.svg)
 
-### Exercise Group.
+### Grupo de Exercicios.
 
-Day Two 
+Dia Dois
 
 #### 4.
 
-Notate the specified acorde, resolve it, then notate and resolve the enharmonic respelling(s). 
+Escreva o acorde especificado, resolva-o, depois escreva e resolva a(s) reestruturacao(oes) enarmonica(s).
 
 ![](external/images/unit6/PRAC-EXER-enh-mod-respell-Eb-vii.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit6/PRAC-EXER-enh-mod-respell-Eb-vii-KEY.svg)
 
 #### 5.
 
-Analyze with lead-sheet symbols and Roman numerals and label the enharmonic pivot acordes in the examples below. 
+Analise com cifras e algarismos romanos e identifique os acordes pivo enarmonicos nos exemplos abaixo.
 
 ![](external/images/unit6/PRAC-EXER-enh-mod-analyze-simple-dim-enh-mod-1.svg)
 
-Seu navegador não suporta a <audio> tag.
+Seu navegador nao suporta a tag <audio>.
 
 Figura 23.4.2.
 
-Answer.
+Resposta.
 
 ![](external/images/unit6/PRAC-EXER-enh-mod-analyze-simple-dim-enh-mod-1-KEY.svg)
 
-Click [here to download the first homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_30.pdf)
+Clique [aqui para baixar a primeira tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_30.pdf)
 
-Click [here to download the second homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_31.pdf)
+Clique [aqui para baixar a segunda tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_31.pdf)
 
-Click [here to download the Unit 6 Practice Test.](http://musictheory.pugetsound.edu/hw/MT21C_Unit_6_Practice_Test.pdf)
+Clique [aqui para baixar o Teste Pratico da Unidade 6.](http://musictheory.pugetsound.edu/hw/MT21C_Unit_6_Practice_Test.pdf)

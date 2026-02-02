@@ -1,15 +1,15 @@
-##  Seção 28.2 Avoiding Objectionable Parallels
+##  Secao 28.2 Evitando Paralelismos Indesejaveis
 
-When adding non-acorde tones, one must avoid creating [objectionable parallels](ObjectionableParallels.html "Seção 26.3: Objectionable Parallels"). To avoid creating parallel 5ths and 8ves when adding non-acorde tones, first identify intervalos of 5ths and 8ves between voices in your original condução de vozes. 
+Ao adicionar notas estranhas, deve-se evitar a criacao de [paralelismos indesejaveis](ObjectionableParallels.html "Secao 26.3: Paralelismos Indesejaveis"). Para evitar a criacao de 5as e 8as paralelas ao adicionar notas estranhas, primeiro identifique intervalos de 5as e 8as entre as vozes na sua conducao de vozes original.
 
 ![](external/images/unit9/vl-nct-parallels-before.svg)
 
-Figura 28.2.1. Progressão with 8ves and 5ths identified
+Figura 28.2.1. Progressao com 8as e 5as identificadas
 
-Avoid adding non-acorde tones that move by step into notas separated by a 5th or 8ve. 
+Evite adicionar notas estranhas que se movem por grau conjunto em direcao a notas separadas por uma 5a ou 8a.
 
 ![](external/images/unit9/vl-nct-parallels-after.svg)
 
-Figura 28.2.2. Parallel 5ths and 8ves created by non-acorde tones
+Figura 28.2.2. Quintas e oitavas paralelas criadas por notas estranhas
 
-It is best to avoid adding non-acorde tones in two voices on the same beat unless they are moving in parallel 3rds or 6ths.
+O ideal e evitar adicionar notas estranhas em duas vozes no mesmo tempo, a menos que estejam se movendo em tercas ou sextas paralelas.

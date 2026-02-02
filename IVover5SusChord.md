@@ -1,15 +1,15 @@
-##  Seção 8.2 The IV/5 “sus” acorde
+##  Secao 8.2 O acorde sus IV/5
 
-An additional four-nota acorde that sounds like and functions similar to a \\(\left.\text{V}^{7}\right.\\) acorde is the \\(\left.\text{IV}\right.\\)/\\(\hat{5} \\) (or \\(\left.\text{F}\middle/\text{G}\right.\\) in \\(\text{C}\\) major) acorde. In popular music this acorde often is substituted for the \\(\left.\text{V}^{7}\right.\\) acorde 
+Um acorde de quatro notas adicional que soa e funciona de maneira semelhante a um acorde $\text{V}^{7}$ e o acorde $\text{IV}$/$\hat{5} $ (ou $\text{F}/\text{G}$ em $\text{C}$ maior). Na musica popular, esse acorde frequentemente substitui o acorde $\text{V}^{7}$.
 
-![F tríade with G in bass, also known as F/G](external/images/unit2/7th-acordes-F-over-G.svg)
+![Triade de Fa com Sol no baixo, tambem conhecido como F/G](external/images/unit2/7th-chords-F-over-G.svg)
 
-Here is a musical example with the \\(\left.\text{IV}\right.\\)/\\(\hat{5} \\) acorde in \\(\text{A}^♭\\) major. 
+Aqui esta um exemplo musical com o acorde $\text{IV}$/$\hat{5} $ em $\text{A}^♭$ maior.
 
-![](external/images/unit2/7th-acordes-ooh-child.svg)
+![](external/images/unit2/7th-chords-ooh-child.svg)
 
-Figura 8.2.1. Stan Vincent, “O-o-h Child”
+Figura 8.2.1. Stan Vincent, "O-o-h Child"
 
-Another example of this acorde is found in the opening to the Beatles’ “The Long and Winding Road”. In the key E♭ major, the acorde is A♭/B♭. 
+Outro exemplo desse acorde e encontrado na abertura de "The Long and Winding Road" dos Beatles. Na tonalidade de Mi bemol maior, o acorde e La bemol/Si bemol.
 
-Figura 8.2.2. Beatles, “The Long and Winding Road”
+Figura 8.2.2. Beatles, "The Long and Winding Road"

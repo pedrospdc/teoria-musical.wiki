@@ -1,39 +1,39 @@
-##  Seção 4.6 Common Rhythmic Notation Errors
+##  Seção 4.6 Erros Comuns na Notação Rítmica
 
-The standard practice when notating rhythms is to use beaming to show where the beginning of each beat occurs. 
+A prática padrão ao escrever ritmos é usar barras de ligação para mostrar onde começa cada tempo.
 
-Consider the following example: 
+Considere o seguinte exemplo:
 
 ![](external/images/unit1/rhythmic-notation-1.svg)
 
-It is difficult to discern where the downbeats are. 
+É difícil distinguir onde estão os tempos fortes.
 
 ![](external/images/unit1/rhythmic-notation-2.svg)
 
-Here is the same ritmo correctly notated. The downbeats provide a reference point, matching the conductor’s beat padrão or your tapping toe. 
+Aqui está o mesmo ritmo notado corretamente. Os tempos fortes fornecem um ponto de referência, correspondendo ao padrão de regência do maestro ou ao bater do seu pé.
 
 ![](external/images/unit1/rhythmic-notation-3.svg)
 
-In compound meters like \\(\begin{smallmatrix}6\\\8\end{smallmatrix}\\), the beat is the dotted quarter. 
+Em compassos compostos como $\begin{smallmatrix}6\\\8\end{smallmatrix}$, o tempo é a semínima pontuada.
 
 ![](external/images/unit1/rhythmic-notation-4.svg)
 
-The exception to this practice of “showing the beats” involves syncopation, which is common in popular music. 
+A exceção a essa prática de "mostrar os tempos" envolve a síncope, que é comum na música popular.
 
-###  Definition 4.6.1.
+###  Definição 4.6.1.
 
-Syncopation occurs when notas on weak beats and on weak parts of beats are emphasized and nearby strong beats are deemphasized. 
+A síncope ocorre quando notas em tempos fracos e em partes fracas dos tempos são enfatizadas e os tempos fortes próximos são desenfatizados.
 
-Strong beats are the first beat of each compasso (in \\(\begin{smallmatrix}2\\\4\end{smallmatrix}\\) and \\(\begin{smallmatrix}3\\\4\end{smallmatrix}\\)) and beats 1 and 3 in \\(\begin{smallmatrix}4\\\4\end{smallmatrix}\\). Syncopation _at the beat level_ involves ties across those strong beats. Numbers in parentheses in the example below are beats that are obscured through syncopation. 
+Tempos fortes são o primeiro tempo de cada compasso (em $\begin{smallmatrix}2\\\4\end{smallmatrix}$ e $\begin{smallmatrix}3\\\4\end{smallmatrix}$) e os tempos 1 e 3 em $\begin{smallmatrix}4\\\4\end{smallmatrix}$. A síncope _no nível do tempo_ envolve ligaduras que cruzam esses tempos fortes. Os números entre parênteses no exemplo abaixo são tempos obscurecidos pela síncope.
 
-![Syncopation at the beat level](external/images/unit1/synco-at-beat-level.svg)
+![Síncope no nível do tempo](external/images/unit1/synco-at-beat-level.svg)
 
-Syncopation can also occur at the _division of the beat_ level. Below are two syncopation figures that don’t show the beat but are acceptable because they are common and to write them out correctly involves more symbols (beamed eighths and ties) for the performer to comprehend. 
+A síncope também pode ocorrer no nível da _subdivisão do tempo_. Abaixo estão duas figuras de síncope que não mostram o tempo, mas são aceitáveis por serem comuns, e escrevê-las corretamente envolveria mais símbolos (colcheias com barras de ligação e ligaduras de prolongamento) para o intérprete compreender.
 
-![](external/images/unit1/syncopations-at-8th-nota-level.svg)
+![](external/images/unit1/syncopations-at-8th-note-level.svg)
 
-An example of syncopation at the eighth-nota level (the division of the beat) can be found in the following example from “Eleanor Rigby.” 
+Um exemplo de síncope no nível da colcheia (a subdivisão do tempo) pode ser encontrado no seguinte exemplo de "Eleanor Rigby."
 
 ![](external/images/unit1/synco-eleanor-rigby.svg)
 
-Notice how syncopating notas gives them emphasis and creates a “pull” against the ritmo of the accompaniment.
+Observe como as notas sincopadas recebem ênfase e criam uma "tensão" contra o ritmo do acompanhamento.

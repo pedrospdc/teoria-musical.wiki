@@ -1,6 +1,6 @@
-##  Seção 30.6 Fifth Species Contraponto
+##  Secao 30.6 Contraponto de Quinta Especie
 
-Fifth species (also know as “florid contraponto”) is a free mixture of first through fourth species. One can observe all species in the opening of Orlando di Lasso’s _Expectatio Justorum_. 
+A quinta especie (tambem conhecida como "contraponto florido") e uma mistura livre da primeira a quarta especie. Todas as especies podem ser observadas na abertura de _Expectatio Justorum_ de Orlando di Lasso.
 
 ![](external/images/unit10/ctrpt-5th-sp-lasso-expectation-justorum.svg)
 

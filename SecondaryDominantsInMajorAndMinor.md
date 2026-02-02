@@ -1,29 +1,29 @@
-##  Seção 17.3 Secondary Dominants in Major and Minor
+##  Secao 17.3 Dominantes Secundarias no Modo Maior e Menor
 
-Both major tríades and major–minor seventh acordes can be secondary dominante acordes. 
+Tanto triades maiores quanto acordes de setima maior-menor podem ser acordes de dominante secundaria.
 
-![](external/images/unit4/sec-dom-tríades-in-major.svg)
+![](external/images/unit4/sec-dom-triads-in-major.svg)
 
-Figura 17.3.1. Secondary Dominante Tríades in Major
+Figura 17.3.1. Triades de Dominante Secundaria no Modo Maior
 
 ![](external/images/unit4/sec-dom-dom7ths-in-major.svg)
 
-Figura 17.3.2. Secondary Dominante Seventh Acordes in Major
+Figura 17.3.2. Acordes de Setima da Dominante Secundaria no Modo Maior
 
-Notice the chromaticisms in the example above. The raised notas generally act as the leading–tone to the root of the acorde being tonicized. In the major mode, the only secondary dominante with a lowered chromaticism is \\(\left.\text{V}^{7}\middle/\text{IV}\right.\\). The lowered nota in \\(\left.\text{V}^{7}\middle/\text{IV}\right.\\) acts as \\(\hat{4} \\) of the acorde being tonicized in the same way the last bemol of a armadura de clave is \\(\hat{4} \\). 
+Observe os cromatismos no exemplo acima. As notas elevadas geralmente funcionam como sensivel da fundamental do acorde sendo tonicizado. No modo maior, a unica dominante secundaria com um cromatismo descendente e $\text{V}^{7}/\text{IV}$. A nota abaixada em $\text{V}^{7}/\text{IV}$ funciona como $\hat{4} $ do acorde sendo tonicizado, da mesma forma que o ultimo bemol de uma armadura de clave e $\hat{4} $.
 
-Below are all secondary dominante acordes (tríades and major-minor seventh acordes) in the minor mode. 
+Abaixo estao todos os acordes de dominante secundaria (triades e acordes de setima maior-menor) no modo menor.
 
-![](external/images/unit4/sec-dom-tríades-in-minor.svg)
+![](external/images/unit4/sec-dom-triads-in-minor.svg)
 
-Figura 17.3.3. Secondary Dominante Tríades in Minor
+Figura 17.3.3. Triades de Dominante Secundaria no Modo Menor
 
 ![](external/images/unit4/sec-dom-dom7ths-in-minor.svg)
 
-Figura 17.3.4. Secondary Dominante Seventh Acordes in Minor
+Figura 17.3.4. Acordes de Setima da Dominante Secundaria no Modo Menor
 
-Remember that both \\(\left.\text{vii}^{\circ}{}\right.\\) (on raised \\(\hat{7} \\)) and the subtonic \\(\left.\text{VII}\right.\\) (on the lowered \\(\hat{7} \\)) (see [Definition 7.3.2](DiatonicChordsInMinor.html#subtonic-tríade-vs-leading-tone-tríade "Definition 7.3.2")) occur in the minor mode. The subtonic \\(\left.\text{VII}\right.\\) can be tonicized with \\(\left.\text{V}^{7}\middle/\text{VII}\right.\\), while \\(\left.\text{vii}^{\circ}{}\right.\\), being diminished, cannot. 
+Lembre-se de que tanto $\text{vii}^{\circ}{}$ (sobre o $\hat{7} $ elevado) quanto o subtonica $\text{VII}$ (sobre o $\hat{7} $ abaixado) (veja [Definicao 7.3.2](DiatonicChordsInMinor.html#subtonic-triad-vs-leading-tone-triad "Definicao 7.3.2")) ocorrem no modo menor. O subtonica $\text{VII}$ pode ser tonicizado com $\text{V}^{7}/\text{VII}$, enquanto $\text{vii}^{\circ}{}$, sendo diminuto, nao pode.
 
-Notice that an F major acorde in C minor can be \\(\left.\text{V}\middle/\text{VII}\right.\\) or \\(\left.\text{IV}\right.\\), depending on how it functions or progresses. If the F major acorde progresses to a B♭ acorde, label the F acorde as \\(\left.\text{V}\middle/\text{VII}\right.\\). If the F major acorde has [pre–dominante function](HarmonicFunction.html#PreDominantFunction "Item 3") and progresses to a G major acorde (in any inversion) or \\(\left.\text{B}^{\circ}{}\right.\\), label the F acorde as \\(\left.\text{IV}\right.\\). 
+Observe que um acorde de Fa maior em Do menor pode ser $\text{V}/\text{VII}$ ou $\text{IV}$, dependendo de como ele funciona ou progride. Se o acorde de Fa maior progride para um acorde de Sib, rotule o acorde de Fa como $\text{V}/\text{VII}$. Se o acorde de Fa maior tem [funcao pre-dominante](HarmonicFunction.html#PreDominantFunction "Item 3") e progride para um acorde de Sol maior (em qualquer inversao) ou $\text{B}^{\circ}{}$, rotule o acorde de Fa como $\text{IV}$.
 
-The \\(\left.\text{B}^♭{}^{7}\right.\\) acorde, on the other hand, can be labeled correctly as \\(\left.\text{V}^{7}\middle/\text{III}\right.\\) or \\(\left.\text{VII}^{7}\right.\\) because both \\(\left.\text{V}^{7}\middle/\text{III}\right.\\) or \\(\left.\text{VII}^{7}\right.\\) progress to \\(\left.\text{III}\right.\\) in minor.
+O acorde de $\text{B}^♭{}^{7}$, por outro lado, pode ser corretamente rotulado como $\text{V}^{7}/\text{III}$ ou $\text{VII}^{7}$ porque tanto $\text{V}^{7}/\text{III}$ quanto $\text{VII}^{7}$ progridem para $\text{III}$ no modo menor.

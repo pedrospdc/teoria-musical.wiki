@@ -1,99 +1,99 @@
-##  Seção 11.2 Melodic Alteration
+##  Secao 11.2 Alteracao Melodica
 
-While there are more than a dozen ways to alter a melody, we will focus on seven methods of basic melodic alteration at this point of the text. 
+Embora existam mais de uma duzia de maneiras de alterar uma melodia, nos concentraremos em sete metodos basicos de alteracao melodica neste ponto do texto.
 
-###  Subsection 11.2.1 Inversion
+###  Subsecao 11.2.1 Inversao
 
-Inversion as applied to music means an idea is exactly upside-down or “mirrored” across a horizontal plane, like mountains reflected in a lake. 
+Inversao aplicada a musica significa que uma ideia esta exatamente de cabeca para baixo ou "espelhada" ao longo de um plano horizontal, como montanhas refletidas em um lago.
 
-First, listen to the following example. 
+Primeiro, ouca o exemplo a seguir.
 
 ![](external/images/unit2/motive-bach-invention1-expo.svg)
 
-Figura 11.2.1. Bach, Invention No. 1 in C Major, BWV 772 (1723)
+Figura 11.2.1. Bach, Invencao No. 1 em Do Maior, BWV 772 (1723)
 
-The first seven notas in compasso 1 are inverted in compasso 3, shown in the following example. 
+As primeiras sete notas no compasso 1 sao invertidas no compasso 3, conforme mostrado no exemplo a seguir.
 
 ![](external/images/unit2/motive-inversion-example-invention1.svg)
 
-Figura 11.2.2. Melodic inversion in Invention No. 1 in C Major by J.S. Bach
+Figura 11.2.2. Inversao melodica na Invencao No. 1 em Do Maior de J.S. Bach
 
-Melodic inversion can be _real_ (where every intervalo is exactly the same quality) or _tonal_ (where the intervalos abide by the escala or key). For the majority of this text, we will encounter tonal inversion until we discuss techniques of 20th- and 21st-century music in the final chapters of this text. 
+A inversao melodica pode ser _real_ (onde cada intervalo tem exatamente a mesma qualidade) ou _tonal_ (onde os intervalos obedecem a escala ou tonalidade). Na maior parte deste texto, encontraremos inversao tonal ate discutirmos tecnicas da musica dos seculos XX e XXI nos capitulos finais.
 
-###  Subsection 11.2.2 Intervallic Change
+###  Subsecao 11.2.2 Mudanca Intervalica
 
-Intervallic change is less exact than inversion. With intervallic change, the ritmo is generally intact and the motive relates to a previous iteration, but some of the intervalos are different. 
+A mudanca intervalica e menos exata do que a inversao. Com a mudanca intervalica, o ritmo geralmente permanece intacto e o motivo se relaciona com uma iteracao anterior, mas alguns dos intervalos sao diferentes.
 
 ![](external/images/unit2/motive-intervallic-change-the-very-thought.svg)
 
-Figura 11.2.3. Ray Noble, “The Very Thought of You” (1934)
+Figura 11.2.3. Ray Noble, "The Very Thought of You" (1934)
 
-The next example has two intervalos changed, one of which includes a change in contour. 
+O proximo exemplo tem dois intervalos alterados, um dos quais inclui uma mudanca no contorno melodico.
 
 ![](external/images/unit2/motive-intervallic-change-im-not-in-love.svg)
 
-Figura 11.2.4. Eric Stewart and Graham Gouldman, “I’m Not In Love” (1975)
+Figura 11.2.4. Eric Stewart e Graham Gouldman, "I'm Not In Love" (1975)
 
-###  Subsection 11.2.3 Augmentation and Diminution
+###  Subsecao 11.2.3 Aumentacao e Diminuicao
 
-Augmentation usually refers to an exact doubling of the duration of every rhythmic value in a motive or phrase. 
+Aumentacao geralmente se refere a uma duplicacao exata da duracao de cada valor ritmico em um motivo ou frase.
 
 ![](external/images/unit2/motive-augmentation-invention1.svg)
 
-Figura 11.2.5. Augmentation of fragment “a” in Invention No. 1 by J.S. Bach
+Figura 11.2.5. Aumentacao do fragmento "a" na Invencao No. 1 de J.S. Bach
 
-We will discuss extension and fragmentation of motives later in this chapter. 
+Discutiremos extensao e fragmentacao de motivos mais adiante neste capitulo.
 
-Diminution is the opposite of augmentation and usually refers to the exact halving of the duration of every rhythmic value in a motive or phrase. However, diminution can also refer to the use of shorter rhythmic values, as in the following example. 
+Diminuicao e o oposto da aumentacao e geralmente se refere a reducao exata pela metade da duracao de cada valor ritmico em um motivo ou frase. No entanto, diminuicao tambem pode se referir ao uso de valores ritmicos mais curtos, como no exemplo a seguir.
 
 ![](external/images/unit2/motive-diminution-uranus.svg)
 
-Figura 11.2.6. Diminution of the first four notas in “Uranus” from The Planets, Op. 32, by Gustav Holst (1916)
+Figura 11.2.6. Diminuicao das primeiras quatro notas em "Urano" de Os Planetas, Op. 32, de Gustav Holst (1916)
 
-###  Subsection 11.2.4 Rhythmic Change
+###  Subsecao 11.2.4 Mudanca Ritmica
 
-Similar to the inexact nature of intervallic change, label a motive as having rhythmic change when some but not all rhythmic values of the motive are varied. 
+Semelhante a natureza inexata da mudanca intervalica, rotule um motivo como tendo mudanca ritmica quando alguns, mas nao todos, os valores ritmicos do motivo sao variados.
 
 ![](external/images/unit2/motive-rhythmic-change-push-it.svg)
 
-Figura 11.2.7. Hurby Azor and Ray Davies, “Push It” (1987)
+Figura 11.2.7. Hurby Azor e Ray Davies, "Push It" (1987)
 
-Imagine the effect if there had been no rhythmic change and the first compasso was merely repeated. 
+Imagine o efeito se nao houvesse mudanca ritmica e o primeiro compasso fosse meramente repetido.
 
-In the next example, from Beethoven’s “Pathétique” sonata, motive 1 has dotted rhythms during the introduction of the piece. 
+No proximo exemplo, da sonata "Patetica" de Beethoven, o motivo 1 tem ritmos pontuados durante a introducao da peca.
 
-![](external/images/unit2/motive-ritmo-change-pathetique1.svg)
+![](external/images/unit2/motive-rhythm-change-pathetique1.svg)
 
-Figura 11.2.8. Beethoven, Pathétique Sonata, Op. 13, I, Introduction (1799)
+Figura 11.2.8. Beethoven, Sonata Patetica, Op. 13, I, Introducao (1799)
 
-In the development section, Beethoven changes the ritmo of motive 1 then abbreviates it in the following compasso when it is sequenced up a step. 
+Na secao de desenvolvimento, Beethoven altera o ritmo do motivo 1 e depois o abrevia no compasso seguinte quando e sequenciado um grau acima.
 
-![](external/images/unit2/motive-ritmo-change-pathetique2.svg)
+![](external/images/unit2/motive-rhythm-change-pathetique2.svg)
 
-Figura 11.2.9. Beethoven, Pathétique Sonata, Op. 13, I, development section
+Figura 11.2.9. Beethoven, Sonata Patetica, Op. 13, I, secao de desenvolvimento
 
-###  Subsection 11.2.5 Ornamentation
+###  Subsecao 11.2.5 Ornamentacao
 
-Ornamentation means the notas in a motive can be ornamented or embellished with passing tones, neighbor tones, and the other non-acordes tones we studied in the previous chapter. 
+Ornamentacao significa que as notas em um motivo podem ser ornamentadas ou embelezadas com notas de passagem, bordaduras e outras notas estranhas ao acorde que estudamos no capitulo anterior.
 
-Here is an example of the ornamentation of a 4-nota motive. 
+Aqui esta um exemplo de ornamentacao de um motivo de 4 notas.
 
 ![](external/images/unit2/motive-ornamentation-sir-duke.svg)
 
-Figura 11.2.10. Stevie Wonder, “Sir Duke” (1976)
+Figura 11.2.10. Stevie Wonder, "Sir Duke" (1976)
 
-###  Subsection 11.2.6 Extension
+###  Subsecao 11.2.6 Extensao
 
-Extension of a motive needs little explanation: additional material is added to the end of a motive upon its repetition or reoccurrence at a later point in a piece. 
+A extensao de um motivo necessita de pouca explicacao: material adicional e acrescentado ao final de um motivo em sua repeticao ou reapresentacao em um momento posterior da peca.
 
-Refer to the [“Sir Duke”](MelodicAlteration.html#SirDukeExample "Figura 11.2.10") example directly above and to the final compasso of the J.S. Bach [Invention in C Major example](MelodicAlteration.html#invention1-aug-and-ext "Figura 11.2.5") in the section on augmentation. 
+Consulte o exemplo de ["Sir Duke"](MelodicAlteration.html#SirDukeExample "Figura 11.2.10") diretamente acima e o compasso final do exemplo da [Invencao em Do Maior de J.S. Bach](MelodicAlteration.html#invention1-aug-and-ext "Figura 11.2.5") na secao sobre aumentacao.
 
-###  Subsection 11.2.7 Retrograde
+###  Subsecao 11.2.7 Retrogrado
 
-While rare in tonal music, it is worth mentioning retrograde, which is an exact reversing of the order of notas, as can be seen in the following example from popular music. 
+Embora raro na musica tonal, vale mencionar o retrogrado, que consiste em uma reversao exata da ordem das notas, como pode ser visto no exemplo a seguir da musica popular.
 
 ![](external/images/unit2/motive-retrograde-example-toxic.svg)
 
-Figura 11.2.11. Melodic Retrograde in “Toxic” by Cathy Dennis, Christian Karlsson, Pontus Winnberg, Henrik Jonback (2003)
+Figura 11.2.11. Retrogrado Melodico em "Toxic" de Cathy Dennis, Christian Karlsson, Pontus Winnberg, Henrik Jonback (2003)
 
-We will not consider [transposition](RomanNumeralChordSymbols.html "Seção 7.1: Roman Numeral Acorde Symbols") of a motive (also known as a sequence, see [Definition 9.1.11](CircleOfFifths.html#sequence-definition "Definition 9.1.11")) to be a motivic alteration worth labeling since it is so common.
+Nao consideraremos a [transposicao](RomanNumeralChordSymbols.html "Secao 7.1: Simbolos de Acordes em Algarismos Romanos") de um motivo (tambem conhecida como sequencia, veja a [Definicao 9.1.11](CircleOfFifths.html#sequence-definition "Definicao 9.1.11")) como uma alteracao motivica que mereca rotulacao, uma vez que e muito comum.

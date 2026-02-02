@@ -1,22 +1,22 @@
-##  Seção 6.3 Inverted Tríades
+##  Secao 6.3 Triades Invertidas
 
-An inverted tríade does not have the root as the lowest nota. It is important to distinguish between _root_ and _bass_. The root of a acorde is the lowest nota _when the notas are stacked in thirds_. The _bass_ is the lowest nota, which might be the root, third, or fifth. 
+Uma triade invertida nao tem a fundamental como nota mais grave. E importante distinguir entre _fundamental_ e _baixo_. A fundamental de um acorde e a nota mais grave _quando as notas estao empilhadas em tercas_. O _baixo_ e a nota mais grave, que pode ser a fundamental, a terca ou a quinta.
 
-A tríade is in “root position” when the root is the lowest nota, “first inversion” when the third of the acorde is the lowest nota, and “second inversion” when the fifth of the acorde is the lowest nota. 
+Uma triade esta em "posicao fundamental" quando a fundamental e a nota mais grave, "primeira inversao" quando a terca do acorde e a nota mais grave, e "segunda inversao" quando a quinta do acorde e a nota mais grave.
 
-![](external/images/unit1/tríades-intro-to-inversion.svg)
+![](external/images/unit1/triads-intro-to-inversion.svg)
 
-###  Subsection 6.3.1 "Slash" Acordes
+###  Subsecao 6.3.1 Acordes com Baixo Invertido
 
-In lead-sheet notation, an inverted acorde has the tríade before the slash (/) and the bass nota after it. “\\(\left.\text{C}\middle/\text{E}\right.\\)” means a \\(\text{C}\\) tríade with an \\(\text{E}\\) as the lowest nota. Therefore, a slash acorde has a bass nota that is not the root of the acorde. In fact, it is possible to have slash acordes where the bass nota is not one of the acorde tones (e.g., \\(\left.\text{C}\middle/\text{F}^{♯}\right.\\)). 
+Na notacao de cifra, um acorde invertido tem a triade antes da barra (/) e a nota do baixo depois dela. "$\text{C}/\text{E}$" significa uma triade de $\text{C}$ com $\text{E}$ como nota mais grave. Portanto, um acorde com baixo invertido tem uma nota no baixo que nao e a fundamental do acorde. Na verdade, e possivel ter acordes com baixo invertido onde a nota do baixo nao e uma das notas do acorde (por exemplo, $\text{C}/\text{F}^{♯}$).
 
-![](external/images/unit1/leadsheet-infograph-on-slash-acorde.svg)
+![](external/images/unit1/leadsheet-infograph-on-slash-chord.svg)
 
-Remember, in a slash acorde, _the first letter you see represents the root of the chord_. The letter _after_ the slash is the _lowest_ nota (the bass). 
+Lembre-se, em um acorde com baixo invertido, _a primeira letra que voce ve representa a fundamental do acorde_. A letra _apos_ a barra e a nota mais _grave_ (o baixo).
 
-_Lead-sheet Symbol_ | _Root of Chord_ | _Notes in the Chord_ | _Bass Nota (Lowest Nota)_  
----|---|---|---  
-\\(\left.\text{F}\middle/\text{A}\right.\\) | \\(\text{F}\\) |  \\(\text{F}\\)–\\(\text{A}\\)–\\(\text{C}\\) | \\(\text{A}\\)  
-\\(\left.\text{D}\text{m}\middle/\text{A}\right.\\) | \\(\text{D}\\) |  \\(\text{D}\\)–\\(\text{F}\\)–\\(\text{A}\\) | \\(\text{A}\\)  
-\\(\left.\text{G}^{\circ}{}\middle/\text{D}^{♭}\right.\\) | \\(\text{G}\\) |  \\(\text{G}\\)–\\(\text{B}^♭\\)–\\(\text{D}^♭\\) | \\(\text{D}^♭\\)  
-\\(\left.\text{C}{+}\middle/\text{G}^{♯}\right.\\) | \\(\text{C}\\) |  \\(\text{C}\\)–\\(\text{E}\\)–\\(\text{G}^♯\\) | \\(\text{G}^♯\\)
+_Cifra_ | _Fundamental do Acorde_ | _Notas do Acorde_ | _Nota do Baixo (Nota Mais Grave)_
+---|---|---|---
+$\text{F}/\text{A}$ | $\text{F}$ |  $\text{F}$-$\text{A}$-$\text{C}$ | $\text{A}$
+$\text{D}\text{m}/\text{A}$ | $\text{D}$ |  $\text{D}$-$\text{F}$-$\text{A}$ | $\text{A}$
+$\text{G}^{\circ}{}/\text{D}^{♭}$ | $\text{G}$ |  $\text{G}$-$\text{B}^♭$-$\text{D}^♭$ | $\text{D}^♭$
+$\text{C}{+}/\text{G}^{♯}$ | $\text{C}$ |  $\text{C}$-$\text{E}$-$\text{G}^♯$ | $\text{G}^♯$

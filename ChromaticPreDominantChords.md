@@ -1,16 +1,16 @@
-##  Seção 21.8 Chromatic Pre-Dominante Acordes
+##  Secao 21.8 Acordes Cromaticos Pre-Dominantes
 
-The table below shows how our study of chromatic harmonies in recent chapters includes the chromatic expansion of the pre-dominante [harmonic function](HarmonicFunction.html#HarmonicFlowchart "Subsection 9.4.1: The Harmonic Flowchart") category. 
+A tabela abaixo mostra como nosso estudo de harmonias cromaticas nos capitulos recentes inclui a expansao cromatica da categoria de [funcao harmonica](HarmonicFunction.html#HarmonicFlowchart "Subsection 9.4.1: The Harmonic Flowchart") pre-dominante.
 
 Tabela 21.8.1.
 
-Ton. | Ton. Prol. | Pre-Dom. | Dom. | Ton.  
----|---|---|---|---  
-\\(\left.\text{I}\right.\\) | \\(\left.\text{iii}\right.\\) | \\(\left.\text{IV}\right.\\) | \\(\left.\text{vii}^{\circ}{}\right.\\) | \\(\left.\text{I}\right.\\)  
-| \\(\left.\text{vi}\right.\\) | \\(\left.\text{ii}\right.\\) | \\(\left.\text{V}\right.\\) |   
-|  | \\(\left.\text{V}\middle/\text{V}\right.\\) |  |   
-|  | \\(\left.\text{vii}^{\circ}{}\middle/\text{V}\right.\\) |  |   
-|  | \\(\left.\text{iv}\right.\\) |  |   
-|  | \\(\left.\text{ii}^ø{}^{7}\right.\\) |  |   
-|  | \\(\left.\text{N}^{6}\right.\\) |  |   
-|  |  \\(\left.\text{It}^{+6}\right.\\), \\(\left.\text{Fr}^{+6}\right.\\), \\(\left.\text{Ger}^{+6}\right.\\) |  |
+Ton. | Prol. Ton. | Pre-Dom. | Dom. | Ton.
+---|---|---|---|---
+$\text{I}$ | $\text{iii}$ | $\text{IV}$ | $\text{vii}^{\circ}{}$ | $\text{I}$
+| $\text{vi}$ | $\text{ii}$ | $\text{V}$ |
+|  | $\text{V}/\text{V}$ |  |
+|  | $\text{vii}^{\circ}{}/\text{V}$ |  |
+|  | $\text{iv}$ |  |
+|  | $\text{ii}^ø{}^{7}$ |  |
+|  | $\text{N}^{6}$ |  |
+|  |  $\text{It}^{+6}$, $\text{Fr}^{+6}$, $\text{Ger}^{+6}$ |  |

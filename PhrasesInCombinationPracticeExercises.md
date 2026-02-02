@@ -1,18 +1,18 @@
-##  Exercises 13.9 Exercícios Práticos
+##  Exercicios 13.9 Exercicios Praticos
 
-For each excerpt below, do the following: 
+Para cada trecho abaixo, faca o seguinte:
 
-  * Label acordes with Roman numerals at the ends of phrases to determine cadências 
+  * Cifre os acordes com algarismos romanos nos finais das frases para determinar as cadencias
 
-  * Label cadências by type (PAC, IAC, HC, PC, DC) 
+  * Classifique as cadencias por tipo (CAP, CAI, SC, CP, CE)
 
-  * Examine the motivic structure to determine if a phrase is a sentence 
+  * Examine a estrutura motivica para determinar se uma frase e uma sentenca
 
-  * Create a diagram of the form using cadência abbreviations (HC, DC, PC, IAC, and PAC) and letters to designate melody (_a_ , _a’_ , _b_ , etc.). Use the “prime” symbol (’) to show if a melody ends with a different cadência. In this chapter, the prime symbol should not be used to represent embellishment of the melody or changes in the harmonization or register. 
+  * Crie um diagrama da forma usando abreviacoes de cadencias (SC, CE, CP, CAI e CAP) e letras para designar a melodia (_a_ , _a'_ , _b_ , etc.). Use o simbolo "prima" (') para mostrar se uma melodia termina com uma cadencia diferente. Neste capitulo, o simbolo prima nao deve ser usado para representar ornamentacao da melodia ou mudancas na harmonizacao ou registro.
 
-  * Name the form of the excerpt (sentence, parallel period, contrasting period, asymmetrical period, parallel double period, repeated phrase, repeated period). 
+  * Nomeie a forma do trecho (sentenca, periodo paralelo, periodo contrastante, periodo assimetrico, periodo duplo paralelo, frase repetida, periodo repetido).
 
-####  1. Mozart, “Ein Mädchen oder Weibchen,”The Magic Flute.
+####  1. Mozart, "Ein Madchen oder Weibchen," A Flauta Magica.
 
 ![](external/images/unit3/PRAC-EXER-phrases-mozart-ein-madchenA.svg)
 
@@ -20,21 +20,21 @@ For each excerpt below, do the following:
 
 Figura 13.9.1.
 
-Answer.
+Resposta.
 
-Mozart, The Magic Flute, “Ein Mädchen oder Weibchen”: 
+Mozart, A Flauta Magica, "Ein Madchen oder Weibchen":
 
-  * Acordes: \\(\left.\text{I}\right.\\)–\\(\left.\text{V}\right.\\), \\(\left.\text{V}\right.\\)–\\(\left.\text{I}\right.\\)
+  * Acordes: $\text{I}$-$\text{V}$, $\text{V}$-$\text{I}$
 
-  * Cadences: HC, PAC 
+  * Cadencias: SC, CAP
 
-  * No Sentences 
+  * Nenhuma sentenca
 
-  * Melodic labels: _a_ , _b_
+  * Rotulos melodicos: _a_ , _b_
 
-  * Form: contrasting period 
+  * Forma: periodo contrastante
 
-####  2. Mozart, Piano Sonata K. 333, I.
+####  2. Mozart, Sonata para Piano K. 333, I.
 
 ![](external/images/unit3/PRAC-EXER-phrases-mozart-K333-ST1-A.svg)
 
@@ -46,21 +46,21 @@ Mozart, The Magic Flute, “Ein Mädchen oder Weibchen”:
 
 Figura 13.9.2.
 
-Answer.
+Resposta.
 
-Mozart, Piano Sonata K. 333, I: 
+Mozart, Sonata para Piano K. 333, I:
 
-  * Acordes: \\(\left.\text{vii}^{\circ}{}\right.\\)–\\(\left.\text{I}\right.\\), \\(\left.\text{vi}\right.\\)–\\(\left.\text{V}\right.\\), \\(\left.\text{vii}^{\circ}{}\right.\\)–\\(\left.\text{I}\right.\\), \\(\left.\text{V}\right.\\)–\\(\left.\text{I}\right.\\)
+  * Acordes: $\text{vii}^{\circ}{}$-$\text{I}$, $\text{vi}$-$\text{V}$, $\text{vii}^{\circ}{}$-$\text{I}$, $\text{V}$-$\text{I}$
 
-  * Cadences: IAC, HC, IAC, PAC 
+  * Cadencias: CAI, SC, CAI, CAP
 
-  * The 2nd phrase is a sentence 
+  * A 2a frase e uma sentenca
 
-  * Melodic labels: _a_ , _b_ , _a_ , _b’_
+  * Rotulos melodicos: _a_ , _b_ , _a_ , _b'_
 
-  * Form: parallel double period 
+  * Forma: periodo duplo paralelo
 
-####  3. Edmond Dédé, Chicago, Grande Valse à l’Américaine.
+####  3. Edmond Dede, Chicago, Grande Valse a l'Americaine.
 
 ![](external/images/unit3/PRAC-EXER-phrases-dede-chicago-A.svg)
 
@@ -70,24 +70,24 @@ Mozart, Piano Sonata K. 333, I:
 
 Figura 13.9.3.
 
-Answer.
+Resposta.
 
-Dédé, Chicago: 
+Dede, Chicago:
 
-  * Acordes: \\(\left.\text{V}\right.\\), \\(\left.\text{V}\right.\\), \\(\left.\text{V}\right.\\), \\(\left.\text{V}\right.\\)–\\(\left.\text{I}\right.\\)
+  * Acordes: $\text{V}$, $\text{V}$, $\text{V}$, $\text{V}$-$\text{I}$
 
-  * Cadences: HC, HC, HC, PAC 
+  * Cadencias: SC, SC, SC, CAP
 
-  * All four phrases are sentences 
+  * Todas as quatro frases sao sentencas
 
-  * Melodic labels: _a_ , _a_ , _a_ , _a’_
+  * Rotulos melodicos: _a_ , _a_ , _a_ , _a'_
 
-  * Form: parallel double period 
+  * Forma: periodo duplo paralelo
 
-Click [here to download the first homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_14.pdf)
+Clique [aqui para baixar a primeira tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_14.pdf)
 
-Click [here to download the second homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_15.pdf)
+Clique [aqui para baixar a segunda tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_15.pdf)
 
-Click [here to download the Unit 3 Practice Test.](http://musictheory.pugetsound.edu/hw/MT21C_Unit_3_Practice_Test.pdf)
+Clique [aqui para baixar a Prova Pratica da Unidade 3.](http://musictheory.pugetsound.edu/hw/MT21C_Unit_3_Practice_Test.pdf)
 
-PDF versions of the textbook, homework exercises, and exercícios práticos can be found at [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)
+Versoes em PDF do livro-texto, exercicios para casa e exercicios praticos podem ser encontrados em [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)

@@ -1,47 +1,47 @@
-##  Seção 17.6 Irregular Resolutions of Secondary Acordes
+##  Secao 17.6 Resolucoes Irregulares de Acordes Secundarios
 
-The roots of secondary dominants do not always resolve down a perfect fifth to the tonicized acorde. In many of the examples of popular music with secondary dominants at the beginning of this chapter, the secondary dominants resolve deceptively. 
+As fundamentais das dominantes secundarias nem sempre resolvem uma quinta justa abaixo no acorde tonicizado. Em muitos dos exemplos de musica popular com dominantes secundarias no inicio deste capitulo, as dominantes secundarias resolvem de forma deceptiva.
 
 ![](external/images/unit4/sec-dom-yesterday-with-RN.svg)
 
-Figura 17.6.1. Paul McCartney, “Yesterday” (1965)
+Figura 17.6.1. Paul McCartney, "Yesterday" (1965)
 
-In “Yesterday,” the \\(\left.\text{V}\middle/\text{V}\right.\\) resolves not to \\(\left.\text{V}\right.\\) but to \\(\left.\text{IV}\right.\\), which sometimes acts as a substitute for the \\(\left.\text{V}\right.\\) acorde (the dominante) in popular music. 
+Em "Yesterday", o $\text{V}/\text{V}$ resolve nao no $\text{V}$, mas no $\text{IV}$, que as vezes funciona como substituto do acorde de $\text{V}$ (a dominante) na musica popular.
 
-This progressão also happens in “Forget You,” where a \\(\left.\text{V}^{7}\middle/\text{V}\right.\\) resolves to a \\(\left.\text{IV}\right.\\) acorde. 
+Essa progressao tambem ocorre em "Forget You", onde um $\text{V}^{7}/\text{V}$ resolve em um acorde de $\text{IV}$.
 
 ![](external/images/unit4/sec-dom-forget-you-with-RN.svg)
 
-Figura 17.6.2. Bruno Mars, CeeLo Green, Philip Lawrence, and Ari Levine, “Forget You” (2010)
+Figura 17.6.2. Bruno Mars, CeeLo Green, Philip Lawrence e Ari Levine, "Forget You" (2010)
 
-In “I Want You to Want Me” by Cheap Trick, the \\(\left.\text{V}\middle/\text{V}\right.\\) acorde resolves to a subtonic ♭\\(\left.\text{VII}\right.\\) acorde in A major. 
+Em "I Want You to Want Me" do Cheap Trick, o acorde $\text{V}/\text{V}$ resolve em um acorde subtonica b$\text{VII}$ em La maior.
 
 ![](external/images/unit4/sec-dom-cheap-trick-with-RN.svg)
 
-Figura 17.6.3. Rick Nielson, “I Want You to Want Me” (1977)
+Figura 17.6.3. Rick Nielson, "I Want You to Want Me" (1977)
 
-Remember, however, that the subtonic ♭\\(\left.\text{VII}\right.\\) in major can act as a substitute for the dominante (see the [Harmonic Flowchart for Popular Music with Subtonic \\(\left.\text{VII}\right.\\) acorde in Major](SubtonicVIIinPopMusic.html#SubtonicVIIFlowchart "Figura 9.6.1")). 
+Lembre-se, porem, de que o subtonica b$\text{VII}$ no modo maior pode funcionar como substituto da dominante (veja o [Fluxograma Harmonico para Musica Popular com o acorde Subtonica $\text{VII}$ no Modo Maior](SubtonicVIIinPopMusic.html#SubtonicVIIFlowchart "Figura 9.6.1")).
 
-In “Baby Love” by the Supremes, a \\(\left.\text{C}^{7}\middle/\text{B}^{♭}\right.\\) in C major (\\(\left.\text{V}^{4}_{2}\middle/\text{IV}\right.\\)) resolves to an \\(\left.\text{A}^{7}\right.\\) acorde (\\(\left.\text{V}^{7}\middle/\text{ii}\right.\\)), which then resolves to \\(\left.\text{ii}\right.\\) (\\(\left.\text{Dm}\right.\\)). In this example, notice that the B♭ in the \\(\left.\text{C}^{7}\middle/\text{B}^{♭}\right.\\) is a lowered chromatic nota that wants to resolve downward by semitom to A. Instead of this A being the third of the \\(\left.\text{IV}\right.\\) acorde (an F major acorde), which is the traditional and expected resolution, it is the root of an \\(\left.\text{A}^{7}\right.\\) acorde (\\(\left.\text{V}^{7}\middle/\text{ii}\right.\\)). 
+Em "Baby Love" das Supremes, um $\text{C}^{7}/\text{B}^{♭}$ em Do maior ($\text{V}^{4}_{2}/\text{IV}$) resolve em um acorde de $\text{A}^{7}$ ($\text{V}^{7}/\text{ii}$), que entao resolve em $\text{ii}$ ($\text{Dm}$). Neste exemplo, observe que o Sib no $\text{C}^{7}/\text{B}^{♭}$ e uma nota cromatica descendente que tende a resolver por meio-tom descendente para La. Em vez de esse La ser a terca do acorde de $\text{IV}$ (um acorde de Fa maior), que e a resolucao tradicional e esperada, ele e a fundamental de um acorde de $\text{A}^{7}$ ($\text{V}^{7}/\text{ii}$).
 
 ![](external/images/unit4/sec-dom-baby-love.svg)
 
-Figura 17.6.4. Lamont Dozier, Brian Holland, and Eddie Holland, “Baby Love” (1964)
+Figura 17.6.4. Lamont Dozier, Brian Holland e Eddie Holland, "Baby Love" (1964)
 
-Finally, a rather common deceptive resolution of a secondary dominante is \\(\left.\text{V}^{7}\middle/\text{vi}\right.\\) to \\(\left.\text{IV}\right.\\), which can be seen in the following three examples. 
+Por fim, uma resolucao deceptiva bastante comum de uma dominante secundaria e $\text{V}^{7}/\text{vi}$ para $\text{IV}$, que pode ser vista nos tres exemplos a seguir.
 
 ![](external/images/unit4/sec-dom-sitting-on-the-dock.svg)
 
-Figura 17.6.5. Steve Cropper and Otis Redding, “(Sittin’ On) The Dock of the Bay” (1967)
+Figura 17.6.5. Steve Cropper e Otis Redding, "(Sittin' On) The Dock of the Bay" (1967)
 
 ![](external/images/unit4/sec-dom-imagine.svg)
 
-Figura 17.6.6. John Lennon, “Imagine” (1971)
+Figura 17.6.6. John Lennon, "Imagine" (1971)
 
 ![](external/images/unit4/sec-dom-waldstein-ST.svg)
 
-Figura 17.6.7. Beethoven, Piano Sonata Op. 53, I (1804)
+Figura 17.6.7. Beethoven, Sonata para Piano Op. 53, I (1804)
 
-There are two ways to conceptualize this progressão. The first is that the progressão of \\(\left.\text{iii}\right.\\) to \\(\left.\text{IV}\right.\\) (Em to F in C major) is not unusual, so E to F, which appears to be \\(\left.\text{III}\right.\\) to \\(\left.\text{IV}\right.\\) but is in fact \\(\left.\text{V}\middle/\text{vi}\right.\\) to \\(\left.\text{IV}\right.\\), is a chromatic modification of \\(\left.\text{iii}\right.\\) to \\(\left.\text{IV}\right.\\). The other way to think of \\(\left.\text{V}\middle/\text{vi}\right.\\) to \\(\left.\text{IV}\right.\\) is as \\(\left.\text{V}\middle/\text{vi}\right.\\) to \\(\left.\text{VI}\middle/\text{vi}\right.\\), a deceptive progressão within the submediant area. 
+Ha duas maneiras de conceituar essa progressao. A primeira e que a progressao de $\text{iii}$ para $\text{IV}$ (Mi menor para Fa em Do maior) nao e incomum, entao Mi para Fa, que parece ser $\text{III}$ para $\text{IV}$ mas e na verdade $\text{V}/\text{vi}$ para $\text{IV}$, e uma modificacao cromatica de $\text{iii}$ para $\text{IV}$. A outra maneira de pensar em $\text{V}/\text{vi}$ para $\text{IV}$ e como $\text{V}/\text{vi}$ para $\text{VI}/\text{vi}$, uma progressao deceptiva dentro da regiao da submediante.
 
-We can conclude that secondary acordes do not always resolve strictly to the acordes they appear to be tonicizing.
+Podemos concluir que os acordes secundarios nem sempre resolvem estritamente nos acordes que parecem estar tonicizando.

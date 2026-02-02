@@ -1,33 +1,33 @@
-##  Exercises 1.6 Exercícios Práticos
+##  Exercicios 1.6 Exercicios Praticos
 
 ### 1.
 
-For each nota no piano teclado, specify the nota name and oitava register. 
+Para cada nota no teclado do piano, especifique o nome da nota e o registro de oitava.
 
-![](external/images/unit1/PRAC-EXER-nota-registers-section-1.svg)
+![](external/images/unit1/PRAC-EXER-note-registers-section-1.svg)
 
-Answer.
+Resposta.
 
-1\. A0, 2. F1, 3. D2, 4. G2, 5. B3, 6. E4, 7. A4, 8. G5, 9. A6, 10. B7 
+1\. A0, 2. F1, 3. D2, 4. G2, 5. B3, 6. E4, 7. A4, 8. G5, 9. A6, 10. B7
 
 ### 2.
 
-For each nota na pauta, specify the nota name and oitava register. 
+Para cada nota no pentagrama, especifique o nome da nota e o registro de oitava.
 
-![](external/images/unit1/PRAC-EXER-nota-registers-section-2.svg)
+![](external/images/unit1/PRAC-EXER-note-registers-section-2.svg)
 
-Answer.
+Resposta.
 
-1\. E5, 2. D6, 3. F4, 4. G3, 5. A4, 6. E4, 7. G3, 8. A2, 9. E4, 10. E4, 11. G3, 12. C4 
+1\. E5, 2. D6, 3. F4, 4. G3, 5. A4, 6. E4, 7. G3, 8. A2, 9. E4, 10. E4, 11. G3, 12. C4
 
 ### 3.
 
-Provide two enharmically equivalent notas for each given nota. 
+Forneca duas notas enarmonicamente equivalentes para cada nota dada.
 
-![](external/images/unit1/PRAC-EXER-writing-enharmonic-notas.svg)
+![](external/images/unit1/PRAC-EXER-writing-enharmonic-notes.svg)
 
-Answer.
+Resposta.
 
-1\. \\(\text{G}^𝄫\\) and \\(\text{E}^♯\\); 2. \\(\text{D}^♯\\) and \\(\text{F}^𝄫\\); 3. \\(\text{G}^𝄪\\) and \\(\text{B}^𝄫\\); 4. \\(\text{G}^♭\\) and \\(\text{E}^𝄪\\)
+1\. $\text{G}^𝄫$ e $\text{E}^♯$; 2. $\text{D}^♯$ e $\text{F}^𝄫$; 3. $\text{G}^𝄪$ e $\text{B}^𝄫$; 4. $\text{G}^♭$ e $\text{E}^𝄪$
 
-PDF versions of the textbook, homework exercises, and exercícios práticos can be found at [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)
+Versoes em PDF do livro-texto, exercicios para casa e exercicios praticos podem ser encontradas em [`musictheory.pugetsound.edu`](http://musictheory.pugetsound.edu)

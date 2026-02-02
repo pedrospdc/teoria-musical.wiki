@@ -1,71 +1,71 @@
-##  Seção 25.3 Rondo Form
+##  Secao 25.3 Forma Rondo
 
-A rondo is a piece that begins with a refrain (an A section) that alternates with episodes (B and C). The 5-part rondo, an example of which we encountered in an earlier chapter, has ABACA form or ABABA form. The 7-part rondo typically has ABACABA form, although other designs exist. A diagram for 7-part Classical form is shown below. 
+Um rondo e uma peca que comeca com um refrao (uma secao A) que alterna com episodios (B e C). O rondo de 5 partes, um exemplo do qual encontramos em um capitulo anterior, tem a forma ABACA ou ABABA. O rondo de 7 partes tipicamente tem a forma ABACABA, embora outros desenhos existam. Um diagrama para a forma classica de 7 partes e mostrado abaixo.
 
 ![](external/images/unit7/rondo-DIAGRAM.svg)
 
-The refrain (the A section) is always in tônica. The first episode (the B section) was typically in a closely related key—the dominante (V) if in major or the mediant (III) if in minor. There was greater variety of keys used for the second episode (the C section), including tônica minor in a major sonata or the submediant (vi or VI). A retransition in this case is defined as a transition returning to material previously heard. 
+O refrao (a secao A) esta sempre na tonica. O primeiro episodio (a secao B) tipicamente estava em uma tonalidade proximamente relacionada -- a dominante (V) se em modo maior ou a mediante (III) se em modo menor. Havia maior variedade de tonalidades usadas para o segundo episodio (a secao C), incluindo a tonica menor em uma sonata maior ou a submediante (vi ou VI). Uma retransicao, neste caso, e definida como uma transicao que retorna a material previamente ouvido.
 
-Nota that the B section being first stated in the dominante then later in tônica is an example of sonata principle, a principle which occurred in many Classical era pieces (see Charles Rosen’s Sonata Forms for more on sonata principle). 
+Note que a secao B sendo primeiro apresentada na dominante e depois na tonica e um exemplo do principio da sonata, um principio que ocorria em muitas pecas do periodo Classico (veja Sonata Forms de Charles Rosen para mais sobre o principio da sonata).
 
-An example of Classical seven-part rondo form is found below in the third and final movement of Beethoven’s Pathétique Sonata, Op. 13. 
+Um exemplo de forma rondo classica de sete partes e encontrado abaixo, no terceiro e ultimo movimento da Sonata Patetica de Beethoven, Op. 13.
 
 ![](external/images/unit7/rondo-path-iii-A.svg)
 
-Figura 25.3.1. Beethoven, Pathétique Sonata, Op. 13, III (1798), Refrain
+Figura 25.3.1. Beethoven, Sonata Patetica, Op. 13, III (1798), Refrao
 
-A brief sequential transition follows, leading to the mediant (E♭ major). 
+Uma breve transicao sequencial segue, conduzindo a mediante (Mi bemol maior).
 
 ![](external/images/unit7/rondo-path-iii-B.svg)
 
-Figura 25.3.2. Beethoven, Pathétique Sonata, Op. 13, III, Transition
+Figura 25.3.2. Beethoven, Sonata Patetica, Op. 13, III, Transicao
 
-The first episode (the B section) is in the mediant, Eb major, the relative major of C minor. The primary purpose of this first episode to establish a key different than the starting key. Notice that the themes during this episode are not particularly tuneful. 
+O primeiro episodio (a secao B) esta na mediante, Mi bemol maior, o relativo maior de Do menor. O proposito principal deste primeiro episodio e estabelecer uma tonalidade diferente da tonalidade inicial. Observe que os temas durante este episodio nao sao particularmente melodiosos.
 
 ![](external/images/unit7/rondo-path-iii-C.svg)
 
-Figura 25.3.3. Beethoven, Pathétique Sonata, Op. 13, III, First Episode
+Figura 25.3.3. Beethoven, Sonata Patetica, Op. 13, III, Primeiro Episodio
 
-The final melody of the first episode is clearly in the form of a parallel period. 
+A melodia final do primeiro episodio esta claramente na forma de um periodo paralelo.
 
 ![](external/images/unit7/rondo-path-iii-D.svg)
 
-Figura 25.3.4. Beethoven, Pathétique Sonata, Op. 13, III, Conclusion of First Episode
+Figura 25.3.4. Beethoven, Sonata Patetica, Op. 13, III, Conclusao do Primeiro Episodio
 
-A retransition follows and leads to a half cadência on a G major acorde. The refrain follows in C minor. 
+Uma retransicao segue e conduz a uma cadencia suspensiva sobre um acorde de Sol maior. O refrao segue em Do menor.
 
-Figura 25.3.5. Beethoven, Pathétique Sonata, Op. 13, III, Retransition to Second Refrain
+Figura 25.3.5. Beethoven, Sonata Patetica, Op. 13, III, Retransicao para o Segundo Refrao
 
-The second episode (the C section) follows immediately after the refrain. The second episode is in A♭ major, the submediant (VI) of C minor. 
+O segundo episodio (a secao C) segue imediatamente apos o refrao. O segundo episodio esta em La bemol maior, a submediante (VI) de Do menor.
 
 ![](external/images/unit7/rondo-path-iii-E.svg)
 
-Figura 25.3.6. Beethoven, Pathétique Sonata, Op. 13, III, Second Episode
+Figura 25.3.6. Beethoven, Sonata Patetica, Op. 13, III, Segundo Episodio
 
-A retransition follows the second episode, ending on a half cadência on G major. 
+Uma retransicao segue o segundo episodio, terminando em uma cadencia suspensiva sobre Sol maior.
 
 ![](external/images/unit7/rondo-path-iii-F.svg)
 
-Figura 25.3.7. Beethoven, Pathétique Sonata, Op. 13, III, Retransition to Third Refrain
+Figura 25.3.7. Beethoven, Sonata Patetica, Op. 13, III, Retransicao para o Terceiro Refrao
 
-An abbreviated version of the refrain follows, leading directly to a restatement of the second episode (the B section), this time in tônica major (C major). 
+Uma versao abreviada do refrao segue, conduzindo diretamente a uma reapresentacao do segundo episodio (a secao B), desta vez na tonica maior (Do maior).
 
-Figura 25.3.8. Beethoven, Pathétique Sonata, Op. 13, III, Third Refrain and Second Episode restated in tônica
+Figura 25.3.8. Beethoven, Sonata Patetica, Op. 13, III, Terceiro Refrao e Segundo Episodio reapresentado na tonica
 
-Following the Second Episode is brief retransition that develops final motives of that episode through sequences. 
+Apos o Segundo Episodio, ha uma breve retransicao que desenvolve os motivos finais desse episodio por meio de sequencias.
 
-Figura 25.3.9. Beethoven, Pathétique Sonata, Op. 13, III, Retransition to Final Refrain
+Figura 25.3.9. Beethoven, Sonata Patetica, Op. 13, III, Retransicao para o Refrao Final
 
-After one last statement of the refrain in C minor, the Coda begins immediately after the cadência closing the refrain. 
+Apos uma ultima apresentacao do refrao em Do menor, a Coda comeca imediatamente apos a cadencia que encerra o refrao.
 
-Figura 25.3.10. Beethoven, Pathétique Sonata, Op. 13, III, Final Refrain
+Figura 25.3.10. Beethoven, Sonata Patetica, Op. 13, III, Refrao Final
 
 ![](external/images/unit7/rondo-path-iii-G.svg)
 
-Figura 25.3.11. Beethoven, Pathétique Sonata, Op. 13, III, Coda
+Figura 25.3.11. Beethoven, Sonata Patetica, Op. 13, III, Coda
 
-To review a simple, five-part rondo form, see the section on the second movement of [Eine kleine nachtmusik](Eine-kleine-ii.html "Seção 15.2: Mozart, Eine kleine Nachtmusik, K. 525, II.") in the chapter on [Creating Contrast Between Sections](CreatingContrast.html "Capítulo 15: Creating Contrast Between Sections"). 
+Para revisar uma forma rondo simples de cinco partes, veja a secao sobre o segundo movimento de [Eine kleine Nachtmusik](Eine-kleine-ii.html "Section 15.2: Mozart, Eine kleine Nachtmusik, K. 525, II.") no capitulo sobre [Criando Contraste entre Secoes](CreatingContrast.html "Chapter 15: Creating Contrast Between Sections").
 
-###  Subsection 25.3.1 Sonata Rondo Form
+###  Subsecao 25.3.1 Forma Sonata-Rondo
 
-Sonata rondo form is a rondo in which the second episode (the C section) is replaced by a development section, resulting in a design of A-B-A-Dev.-A-B-A.
+A forma sonata-rondo e um rondo no qual o segundo episodio (a secao C) e substituido por uma secao de desenvolvimento, resultando em um desenho A-B-A-Desenv.-A-B-A.

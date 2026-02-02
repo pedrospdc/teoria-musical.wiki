@@ -1,58 +1,58 @@
 ##  Seção 15.2 Mozart, Eine kleine Nachtmusik, K. 525, II.
 
-The second movement of Mozart’s Eine kleine Nachtmusik is a five-part [rondo form](RondoForm.html "Seção 25.3: Rondo Form") (ABACA). 
+O segundo movimento da Eine kleine Nachtmusik de Mozart é uma [forma rondó](RondoForm.html "Seção 25.3: Forma Rondó") em cinco partes (ABACA).
 
-Let us examine the elements of music in the first section (the A section). 
+Vamos examinar os elementos da música na primeira seção (a seção A).
 
 ![](external/images/unit3/contrast-eine-3-a-idea.svg)
 
 Figura 15.2.1.
 
-Notice how Mozart expresses the various musical elements: 
+Observe como Mozart expressa os diversos elementos musicais:
 
-Tabela 15.2.2. A Seção, Second Movement, Eine kleine Nachtmusik
+Tabela 15.2.2. Seção A, Segundo Movimento, Eine kleine Nachtmusik
 
-_Harmony_ | The key is C major   
----|---  
-_Rhythm_ | The 8th nota is most common rhythmic value, though the phrase begins with quarter-nota values   
-_Texture_ | The top two instruments are grouped together against a simple bass part   
-_Articulation_ | Generally legato   
-_Dynamics_ | Soft  
-_Register_ | Neither extremely high nor low   
-  
-Here is the beginning of the second section (the B section): 
+_Harmonia_ | A tonalidade é Dó Maior
+---|---
+_Ritmo_ | A colcheia é o valor rítmico mais comum, embora a frase comece com valores de semínima
+_Textura_ | Os dois instrumentos superiores estão agrupados juntos contra uma parte de baixo simples
+_Articulação_ | Geralmente legato
+_Dinâmica_ | Suave
+_Registro_ | Nem extremamente agudo nem grave
+
+Aqui está o início da segunda seção (a seção B):
 
 ![](external/images/unit3/contrast-eine-3-b-idea.svg)
 
-Figura 15.2.3. B Seção, Second Movement, Eine kleine Nachtmusik
+Figura 15.2.3. Seção B, Segundo Movimento, Eine kleine Nachtmusik
 
-Here are the most noticeable differences: 
+Aqui estão as diferenças mais perceptíveis:
 
-Tabela 15.2.4. B Seção, Second Movement, Eine kleine Nachtmusik
+Tabela 15.2.4. Seção B, Segundo Movimento, Eine kleine Nachtmusik
 
-_Rhythm_ | 8th notas are the most common rhythmic value, with some 16th-nota runs   
----|---  
-_Texture_ | All four voices move in the same ritmo at the beginning of each subphrase   
-_Articulation_ | Four staccato notas start each subphrase   
-  
-Now, look at the beginning of the next contrasting section (the C section): 
+_Ritmo_ | Colcheias são o valor rítmico mais comum, com algumas passagens em semicolcheias
+---|---
+_Textura_ | Todas as quatro vozes se movem no mesmo ritmo no início de cada subfrase
+_Articulação_ | Quatro notas em staccato iniciam cada subfrase
+
+Agora, observe o início da próxima seção contrastante (a seção C):
 
 ![](external/images/unit3/contrast-eine-3-c-idea.svg)
 
-Figura 15.2.5. C Seção, Second Movement, Eine kleine Nachtmusik
+Figura 15.2.5. Seção C, Segundo Movimento, Eine kleine Nachtmusik
 
-The following elements are noticeably changed: 
+Os seguintes elementos são notavelmente alterados:
 
-Tabela 15.2.6. C Seção, Second Movement, Eine kleine Nachtmusik
+Tabela 15.2.6. Seção C, Segundo Movimento, Eine kleine Nachtmusik
 
-_Harmony_ | This section begins in C minor   
----|---  
-_Rhythm_ | The accompaniment moves in 16th notas and the ornamentation of the second melody nota (the turn) in the outer parts sounds as four 32nd notas   
-_Texture_ | The middle two parts (Violin II and Viola) are paired together and the Violin I and Cello/Bass part engage in imitation   
-_Articulation_ | The middle parts are played in a “separated” manner (more staccato than legato) and the motive in the outer voices starts with a staccato nota   
-  
-Listen to how Mozart puts the entire form together, including transitional material to smooth out the changes from one section to another. 
+_Harmonia_ | Esta seção começa em Dó menor
+---|---
+_Ritmo_ | O acompanhamento se move em semicolcheias e a ornamentação da segunda nota da melodia (o grupeto) nas partes externas soa como quatro fusas
+_Textura_ | As duas partes intermediárias (Violino II e Viola) estão agrupadas e o Violino I e a parte de Violoncelo/Contrabaixo se engajam em imitação
+_Articulação_ | As partes intermediárias são tocadas de maneira "separada" (mais staccato do que legato) e o motivo nas vozes externas começa com uma nota em staccato
+
+Ouça como Mozart constrói a forma completa, incluindo material de transição para suavizar as mudanças de uma seção para outra.
 
 ![](external/images/unit3/contrast-eine-ABACA-diagram.svg)
 
-Figura 15.2.7. Formal Diagram of Second Movement, Eine kleine Nachtmusik
+Figura 15.2.7. Diagrama Formal do Segundo Movimento, Eine kleine Nachtmusik

@@ -1,13 +1,13 @@
-##  Seção 5.5 Augmented and Diminished Intervalos
+##  Secao 5.5 Intervalos Aumentados e Diminutos
 
-Augmented intervalos are one semitom _larger_ than perfect or major intervalos and diminished intervalos are one semitom _smaller_ than perfect or minor intervalos. 
+Intervalos aumentados sao um semitom _maiores_ que intervalos justos ou maiores, e intervalos diminutos sao um semitom _menores_ que intervalos justos ou menores.
 
-Remember that perfect intervalos (unisons, fourths, fifths, and octaves) can never be major or minor, and major and minor intervalos (seconds, thirds, sixths, and sevenths) can never be perfect in quality. However, any size of intervalo can be augmented or diminished. 
+Lembre-se de que intervalos justos (unissonos, quartas, quintas e oitavas) nunca podem ser maiores ou menores, e intervalos maiores e menores (segundas, tercas, sextas e setimas) nunca podem ser justos. No entanto, qualquer tamanho de intervalo pode ser aumentado ou diminuto.
 
-![](external/images/unit1/intervalo-quality-continuum.svg)
+![](external/images/unit1/interval-quality-continuum.svg)
 
-Here are musical examples illustrating the continuum of intervalo quality. 
+Aqui estao exemplos musicais ilustrando o continuo de qualidade dos intervalos.
 
-![](external/images/unit1/intervalos-d-P-A.svg)
+![](external/images/unit1/intervals-d-P-A.svg)
 
-![](external/images/unit1/intervalos-d-m-M-A.svg)
+![](external/images/unit1/intervals-d-m-M-A.svg)

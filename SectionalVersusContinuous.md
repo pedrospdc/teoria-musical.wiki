@@ -1,6 +1,6 @@
-##  Seção 24.2 Sectional versus Continuous
+##  Secao 24.2 Seccional versus Continua
 
-We apply the descriptor “sectional” to a binary or ternary form when the first section (the A section) ends on the tônica. (Nota: We use lowercase letters to refer to phrases and uppercase letters to refer to sections.) 
+Aplicamos o descritor "seccional" a uma forma binaria ou ternaria quando a primeira secao (a secao A) termina na tonica. (Nota: Usamos letras minusculas para nos referir a frases e letras maiusculas para nos referir a secoes.)
 
 ![](external/images/unit7/bin-tern-section-brahms-wiegenlied-A.svg)
 
@@ -10,9 +10,9 @@ We apply the descriptor “sectional” to a binary or ternary form when the fir
 
 ![](external/images/unit7/bin-tern-section-brahms-wiegenlied-D.svg)
 
-Figura 24.2.1. Johannes Brahms, Fünf Lieder, Op. 49, No. 4 “Wiegenlied” (1868)
+Figura 24.2.1. Johannes Brahms, Funf Lieder, Op. 49, No. 4 "Wiegenlied" (1868)
 
-The term “continuous” is used when the first section of a binary or ternary form does _not_ end on the tônica acorde. While this often means the first section ends in a new key, it can also mean the first section ends on the dominante acorde in a half cadência. 
+O termo "continua" e usado quando a primeira secao de uma forma binaria ou ternaria _nao_ termina no acorde de tonica. Embora isso geralmente signifique que a primeira secao termina em uma nova tonalidade, tambem pode significar que a primeira secao termina no acorde de dominante em uma cadencia suspensiva.
 
 ![](external/images/unit7/bin-tern-continuous-haydn-surprise-A.svg)
 
@@ -22,16 +22,16 @@ The term “continuous” is used when the first section of a binary or ternary 
 
 ![](external/images/unit7/bin-tern-continuous-haydn-surprise-D.svg)
 
-Figura 24.2.2. Joseph Haydn, Symphony No. 94 in G major, Hob. I:94, II (1791)
+Figura 24.2.2. Joseph Haydn, Sinfonia No. 94 em Sol maior, Hob. I:94, II (1791)
 
-In naming any binary or ternary form, use the terms sectional or continuous before binary or ternary, for example “ _sectional_ binary,” “ _continuous_ binary,” “ _sectional_ ternary,” or “ _continuous_ ternary.” 
+Ao nomear qualquer forma binaria ou ternaria, use os termos seccional ou continua antes de binaria ou ternaria, por exemplo "binaria _seccional_", "binaria _continua_", "ternaria _seccional_" ou "ternaria _continua_".
 
-Other descriptors include “two-reprise,” which means _both_ the first section (the A section) and second section (the A’ or B section) are repeated, and “rounded,” used in conjunction with binary (“rounded binary”) to specify that the opening material returns after the contrasting section. 
+Outros descritores incluem "duas reprises", que significa que _tanto_ a primeira secao (a secao A) quanto a segunda secao (a secao A' ou B) sao repetidas, e "arredondada", usado em conjunto com binaria ("binaria arredondada") para especificar que o material inicial retorna apos a secao contrastante.
 
-In the following sections we will discuss three types of binary forms: 
+Nas secoes seguintes, discutiremos tres tipos de formas binarias:
 
-  1. Balanced Binary 
+  1. Binaria Equilibrada
 
-  2. Rounded Binary 
+  2. Binaria Arredondada
 
-  3. “Simple” Binary (usually called “binary”)
+  3. Binaria "Simples" (geralmente chamada apenas de "binaria")

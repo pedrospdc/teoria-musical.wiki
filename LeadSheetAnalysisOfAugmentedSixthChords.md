@@ -1,11 +1,11 @@
-##  Seção 21.4 Lead-Sheet Analysis of Augmented Sixth Acordes
+##  Secao 21.4 Analise por Cifra dos Acordes de Sexta Aumentada
 
-When using lead-sheet symbols for augmented sixth acordes, we will treat them as major-minor seventh acordes built on ♭\\(\hat{6} \\), since that matches the sonic quality of the augmented sixth acordes and is similar to how they occur and are spelled in jazz and popular music. The acordes in parentheses are enharmonic respellings of the three augmented sixth acorde types. 
+Ao usar cifras para acordes de sexta aumentada, iremos trata-los como acordes de setima maior-menor construidos sobre $\flat\hat{6} $, uma vez que isso corresponde a qualidade sonora dos acordes de sexta aumentada e e semelhante a como eles ocorrem e sao escritos no jazz e na musica popular. Os acordes entre parenteses sao reescrituras enarmonicas dos tres tipos de acordes de sexta aumentada.
 
 ![](external/images/unit4/aug-6-lead-sheet-versions.svg)
 
-Figura 21.4.1. Augmented Sixth Acordes Stacked in Thirds
+Figura 21.4.1. Acordes de Sexta Aumentada Empilhados em Tercas
 
-In the example above, we see a disagreement between “classical” analysis and lead-sheet analysis. The fundamental concept of lead-sheet analysis is to show root, quality, and inversion. The “classical” spelling and the classical analysis of augmented sixth acordes show the direction of resolution (with the chromatically raised notas), which necessitate the need for original labels, since we don’t have a Roman numeral or a lead-sheet symbol that would communicate a acorde containing a diminished third above the root (that is then inverted!). 
+No exemplo acima, vemos uma divergencia entre a analise "classica" e a analise por cifra. O conceito fundamental da analise por cifra e mostrar fundamental, qualidade e inversao. A grafia "classica" e a analise classica dos acordes de sexta aumentada mostram a direcao da resolucao (com as notas cromaticamente alteradas), o que torna necessario o uso de rotulos proprios, ja que nao temos um algarismo romano ou uma cifra que comunique um acorde contendo uma terca diminuta acima da fundamental (que e entao invertido!).
 
-Therefore, when you are asked to provide lead-sheet symbols for augmented sixth acordes, analyze each one as if it is a dominante 7th acorde with a misspelled 7th (\\(\text{A}^♭\\)–\\(\text{C}\\)–\\(\text{E}^♭\\)–\\(\text{F}^♯\\) instead of \\(\text{A}^♭\\)–\\(\text{C}\\)–\\(\text{E}^♭\\)–\\(\text{G}^♭\\)).
+Portanto, quando for solicitado a fornecer cifras para acordes de sexta aumentada, analise cada um como se fosse um acorde de setima da dominante com a setima grafada incorretamente ($\text{A}^♭$--$\text{C}$--$\text{E}^♭$--$\text{F}^♯$ em vez de $\text{A}^♭$--$\text{C}$--$\text{E}^♭$--$\text{G}^♭$).

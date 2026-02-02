@@ -1,79 +1,79 @@
-##  Seção 31.9 Scales
+##  Secao 31.9 Escalas
 
-In this section on escalas, our primary concern will be understanding how escalas relate to corresponding acordes in order to allow one to improvise a jazz solo. Similarly, understanding acorde-escala relationships can allow one to write chordal solos (like a sax soli or shout chorus in a jazz ensemble piece) where non-acorde tones come from the corresponding escala. 
+Nesta secao sobre escalas, nossa preocupacao principal sera entender como as escalas se relacionam com os acordes correspondentes, a fim de permitir a improvisacao de um solo de jazz. Da mesma forma, compreender as relacoes acorde-escala pode permitir escrever solos cordais (como um soli de sax ou shout chorus em uma peca para ensemble de jazz) onde as notas estranhas ao acorde vem da escala correspondente.
 
-###  Subsection 31.9.1 The Blues Escala
+###  Subsecao 31.9.1 A Escala de Blues
 
-The blues escala is identical to the minor pentatonic escala (\\(\hat{1} \\)–♭\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–♭\\(\hat{7} \\)) except with an added ♭\\(\hat{5} \\)/♯\\(\hat{4} \\) (\\(\hat{1} \\)–♭\\(\hat{3} \\)–\\(\hat{4} \\)–♭\\(\hat{5} \\)–\\(\hat{5} \\)–♭\\(\hat{7} \\)). 
+A escala de blues e identica a escala pentatonica menor ($\hat{1} $--♭$\hat{3} $--$\hat{4} $--$\hat{5} $--♭$\hat{7} $) exceto com a adicao de ♭$\hat{5} $/♯$\hat{4} $ ($\hat{1} $--♭$\hat{3} $--$\hat{4} $--♭$\hat{5} $--$\hat{5} $--♭$\hat{7} $).
 
-![](external/images/unit11/jazz-escala-blues-escala.svg)
+![](external/images/unit11/jazz-scale-blues-scale.svg)
 
-Figura 31.9.1. The Blues Escala (Descending)
+Figura 31.9.1. A Escala de Blues (Descendente)
 
-A well-known example of the blues escala occurs in “Sunshine of Your Love” by Cream. 
+Um exemplo bem conhecido da escala de blues ocorre em "Sunshine of Your Love" do Cream.
 
-![](external/images/unit11/jazz-escala-blues-sunshine.svg)
+![](external/images/unit11/jazz-scale-blues-sunshine.svg)
 
-Figura 31.9.2. Jack Bruce and Eric Clapton, “Sunshine of Your Love”
+Figura 31.9.2. Jack Bruce e Eric Clapton, "Sunshine of Your Love"
 
-In the blues escala, the ♭\\(\hat{5} \\) and ♭\\(\hat{3} \\) are considered to be “blue notas” because they are not acorde tones (of a major tríade or dominante 7th acorde). Blue notas are commonly used in jazz and popular music. 
+Na escala de blues, a ♭$\hat{5} $ e a ♭$\hat{3} $ sao consideradas "blue notes" porque nao sao notas do acorde (de uma triade maior ou acorde de dominante com setima). Blue notes sao comumente usadas no jazz e na musica popular.
 
-In terms of using the blues escala as a soloist, you will find that some players use the blues escala over any and every acorde, and that listeners’ ears often find this acceptable. 
+Em termos de usar a escala de blues como solista, voce percebera que alguns instrumentistas usam a escala de blues sobre qualquer acorde, e que os ouvidos dos ouvintes frequentemente consideram isso aceitavel.
 
-###  Subsection 31.9.2 The Bebop Escala
+###  Subsecao 31.9.2 A Escala Bebop
 
-The bebop escala (known more specifically as the “bebop dominante” escala in jazz theory texts) is identical to the [Mixolydian escala](JazzScales.html#TableOfScales "Subsection 31.9.3: Tabela of Scales") except is has an added ↑\\(\hat{7} \\). The added chromatic nota (↑\\(\hat{7} \\)) occurs in descending passages (from \\(\hat{8} \\)–\\(\hat{7} \\)–♭\\(\hat{7} \\)) as a chromatic passing tone. The bebop escala is most often used over the dominante 7th acorde. In the most rudimentary form of improvising, one can use the bebop escala in descending eighth notas beginning on the downbeat of a compasso, starting on the root, 3rd, 5th, or 7th. 
+A escala bebop (conhecida mais especificamente como a escala "bebop dominante" nos textos de teoria do jazz) e identica a [escala Mixolidia](JazzScales.html#TableOfScales "Subsecao 31.9.3: Tabela de Escalas") exceto que tem uma ↑$\hat{7} $ adicionada. A nota cromatica adicionada (↑$\hat{7} $) ocorre em passagens descendentes (de $\hat{8} $--$\hat{7} $--♭$\hat{7} $) como nota de passagem cromatica. A escala bebop e mais frequentemente usada sobre o acorde de dominante com setima. Na forma mais rudimentar de improvisacao, pode-se usar a escala bebop em colcheias descendentes comecando no tempo forte de um compasso, partindo da fundamental, 3a, 5a ou 7a.
 
-![](external/images/unit11/jazz-escala-bebop-dom-exercise.svg)
+![](external/images/unit11/jazz-scale-bebop-dom-exercise.svg)
 
-Figura 31.9.3. Descending C Bebop Escala starting on Root, then 3rd, then 5th, then 7th
+Figura 31.9.3. Escala Bebop de Do Descendente comecando na Fundamental, depois na 3a, depois na 5a, depois na 7a
 
-###  Subsection 31.9.3 Tabela of Scales
+###  Subsecao 31.9.3 Tabela de Escalas
 
-The escalas below are represented by escala degrees. Synthetic escalas like whole tone, diminished, and diminished-whole tone have many acceptable enharmonic respellings. 
+As escalas abaixo sao representadas por graus da escala. Escalas sinteticas como tons inteiros, diminuta e diminuta-tons inteiros possuem muitas grafias enarmonicas aceitaveis.
 
-Tabela 31.9.4. Tabela of Scales
+Tabela 31.9.4. Tabela de Escalas
 
-CLASSICAL SCALES | MODES AND HYBRID MODES | JAZZ AND SYNTHETIC  
----|---|---  
-Major (“Ionian”)  
-\\(\hat{1} \\)–\\(\hat{2} \\)–\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–\\(\hat{6} \\)–\\(\hat{7} \\) |  Mixolydian  
-\\(\hat{1} \\)–\\(\hat{2} \\)–\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–\\(\hat{6} \\)–♭\\(\hat{7} \\) | Blues  
-\\(\hat{1} \\)–♭\\(\hat{3} \\)–\\(\hat{4} \\)–♭\\(\hat{5} \\)–\\(\hat{5} \\)–♭\\(\hat{7} \\)  
-Bequadro Minor (“Aeolian”)  
-\\(\hat{1} \\)–\\(\hat{2} \\)–♭\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–♭\\(\hat{6} \\)–♭\\(\hat{7} \\) |  Lydian  
-\\(\hat{1} \\)–\\(\hat{2} \\)–\\(\hat{3} \\)–♯\\(\hat{4} \\)–\\(\hat{5} \\)–\\(\hat{6} \\)–\\(\hat{7} \\) | Bebop Dominante  
-\\(\hat{1} \\)–\\(\hat{2} \\)–\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–\\(\hat{6} \\)–♭\\(\hat{7} \\)–\\(\hat{7} \\)  
-Harmonic Minor  
-\\(\hat{1} \\)–\\(\hat{2} \\)–♭\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–♭\\(\hat{6} \\)–\\(\hat{7} \\) |  Dorian  
-\\(\hat{1} \\)–\\(\hat{2} \\)–♭\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–\\(\hat{6} \\)–♭\\(\hat{7} \\) |  Bebop Major  
-\\(\hat{1} \\)–\\(\hat{2} \\)–\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–♯\\(\hat{5} \\)–\\(\hat{6} \\)–\\(\hat{7} \\)  
-Melodic Minor  
-\\(\hat{1} \\)–\\(\hat{2} \\)–♭\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–\\(\hat{6} \\)–\\(\hat{7} \\) |  Phrygian  
-\\(\hat{1} \\)–♭\\(\hat{2} \\)–♭\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–♭\\(\hat{6} \\)–♭\\(\hat{7} \\) |  Whole Tone  
-\\(\hat{1} \\)–\\(\hat{2} \\)–\\(\hat{3} \\)–♯\\(\hat{4} \\)–♯\\(\hat{5} \\)–♭\\(\hat{7} \\)  
-|  Locrian  
-\\(\hat{1} \\)–♭\\(\hat{2} \\)–♭\\(\hat{3} \\)–\\(\hat{4} \\)–♭\\(\hat{5} \\)–♭\\(\hat{6} \\)–♭\\(\hat{7} \\) |  Octatonic (Half-Whole)  
-(“Diminished” escala)  
-\\(\hat{1} \\)–♭\\(\hat{2} \\)–♭\\(\hat{3} \\)–\\(\hat{3} \\)–♯\\(\hat{4} \\)–\\(\hat{5} \\)–\\(\hat{6} \\)–♭\\(\hat{7} \\)  
-|  Locrian ♯2  
-(6th mode Melodic Minor)  
-\\(\hat{1} \\)–\\(\hat{2} \\)–♭\\(\hat{3} \\)–\\(\hat{4} \\)–♭\\(\hat{5} \\)–♭\\(\hat{6} \\)–♭\\(\hat{7} \\) |  Octatonic (Whole-Half)  
-(“Diminished” escala)  
-\\(\hat{1} \\)–\\(\hat{2} \\)–♭\\(\hat{3} \\)–\\(\hat{4} \\)–♯\\(\hat{4} \\)–♯\\(\hat{5} \\)–\\(\hat{6} \\)–\\(\hat{7} \\)  
-|  Lydian-Dominante  
-(4th mode Melodic Minor)  
-\\(\hat{1} \\)–\\(\hat{2} \\)–\\(\hat{3} \\)–♯\\(\hat{4} \\)–\\(\hat{5} \\)–\\(\hat{6} \\)–♭\\(\hat{7} \\) |  Diminished-Whole Tone  
-(also “Altered” escala or  
-7th mode Melodic Minor)  
-\\(\hat{1} \\)–♭\\(\hat{2} \\)–♭\\(\hat{3} \\)–♭\\(\hat{4} \\)–♭\\(\hat{5} \\)–♭\\(\hat{6} \\)–♭\\(\hat{7} \\)  
-|  Phrygian-Dorian  
-(2nd mode Melodic Minor)  
-\\(\hat{1} \\)–♭\\(\hat{2} \\)–♭\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–\\(\hat{6} \\)–♭\\(\hat{7} \\) |  Hexatonic  
-\\(\hat{1} \\)–♭\\(\hat{2} \\)–\\(\hat{3} \\)–\\(\hat{4} \\)–♯\\(\hat{5} \\)–\\(\hat{6} \\)  
-|  Lydian-Augmented  
-(3rd mode Melodic Minor)  
-\\(\hat{1} \\)–\\(\hat{2} \\)–\\(\hat{3} \\)–♯\\(\hat{4} \\)–♯\\(\hat{5} \\)–\\(\hat{6} \\)–\\(\hat{7} \\) |   
-|  Mixolydian-♭\\(\hat{6} \\)  
-(5th mode Melodic Minor)  
-\\(\hat{1} \\)–\\(\hat{2} \\)–\\(\hat{3} \\)–\\(\hat{4} \\)–\\(\hat{5} \\)–♭\\(\hat{6} \\)–♭\\(\hat{7} \\) |
+ESCALAS CLASSICAS | MODOS E MODOS HIBRIDOS | JAZZ E SINTETICAS
+---|---|---
+Maior ("Jonio")
+$\hat{1} $--$\hat{2} $--$\hat{3} $--$\hat{4} $--$\hat{5} $--$\hat{6} $--$\hat{7} $ |  Mixolidio
+$\hat{1} $--$\hat{2} $--$\hat{3} $--$\hat{4} $--$\hat{5} $--$\hat{6} $--♭$\hat{7} $ | Blues
+$\hat{1} $--♭$\hat{3} $--$\hat{4} $--♭$\hat{5} $--$\hat{5} $--♭$\hat{7} $
+Menor Natural ("Eolio")
+$\hat{1} $--$\hat{2} $--♭$\hat{3} $--$\hat{4} $--$\hat{5} $--♭$\hat{6} $--♭$\hat{7} $ |  Lidio
+$\hat{1} $--$\hat{2} $--$\hat{3} $--♯$\hat{4} $--$\hat{5} $--$\hat{6} $--$\hat{7} $ | Bebop Dominante
+$\hat{1} $--$\hat{2} $--$\hat{3} $--$\hat{4} $--$\hat{5} $--$\hat{6} $--♭$\hat{7} $--$\hat{7} $
+Menor Harmonica
+$\hat{1} $--$\hat{2} $--♭$\hat{3} $--$\hat{4} $--$\hat{5} $--♭$\hat{6} $--$\hat{7} $ |  Dorico
+$\hat{1} $--$\hat{2} $--♭$\hat{3} $--$\hat{4} $--$\hat{5} $--$\hat{6} $--♭$\hat{7} $ |  Bebop Maior
+$\hat{1} $--$\hat{2} $--$\hat{3} $--$\hat{4} $--$\hat{5} $--♯$\hat{5} $--$\hat{6} $--$\hat{7} $
+Menor Melodica
+$\hat{1} $--$\hat{2} $--♭$\hat{3} $--$\hat{4} $--$\hat{5} $--$\hat{6} $--$\hat{7} $ |  Frigio
+$\hat{1} $--♭$\hat{2} $--♭$\hat{3} $--$\hat{4} $--$\hat{5} $--♭$\hat{6} $--♭$\hat{7} $ |  Tons Inteiros
+$\hat{1} $--$\hat{2} $--$\hat{3} $--♯$\hat{4} $--♯$\hat{5} $--♭$\hat{7} $
+|  Locrio
+$\hat{1} $--♭$\hat{2} $--♭$\hat{3} $--$\hat{4} $--♭$\hat{5} $--♭$\hat{6} $--♭$\hat{7} $ |  Octatonica (Semitom-Tom)
+(escala "Diminuta")
+$\hat{1} $--♭$\hat{2} $--♭$\hat{3} $--$\hat{3} $--♯$\hat{4} $--$\hat{5} $--$\hat{6} $--♭$\hat{7} $
+|  Locrio ♯2
+(6o modo da Menor Melodica)
+$\hat{1} $--$\hat{2} $--♭$\hat{3} $--$\hat{4} $--♭$\hat{5} $--♭$\hat{6} $--♭$\hat{7} $ |  Octatonica (Tom-Semitom)
+(escala "Diminuta")
+$\hat{1} $--$\hat{2} $--♭$\hat{3} $--$\hat{4} $--♯$\hat{4} $--♯$\hat{5} $--$\hat{6} $--$\hat{7} $
+|  Lidio-Dominante
+(4o modo da Menor Melodica)
+$\hat{1} $--$\hat{2} $--$\hat{3} $--♯$\hat{4} $--$\hat{5} $--$\hat{6} $--♭$\hat{7} $ |  Diminuta-Tons Inteiros
+(tambem escala "Alterada" ou
+7o modo da Menor Melodica)
+$\hat{1} $--♭$\hat{2} $--♭$\hat{3} $--♭$\hat{4} $--♭$\hat{5} $--♭$\hat{6} $--♭$\hat{7} $
+|  Frigio-Dorico
+(2o modo da Menor Melodica)
+$\hat{1} $--♭$\hat{2} $--♭$\hat{3} $--$\hat{4} $--$\hat{5} $--$\hat{6} $--♭$\hat{7} $ |  Hexatonica
+$\hat{1} $--♭$\hat{2} $--$\hat{3} $--$\hat{4} $--♯$\hat{5} $--$\hat{6} $
+|  Lidio-Aumentado
+(3o modo da Menor Melodica)
+$\hat{1} $--$\hat{2} $--$\hat{3} $--♯$\hat{4} $--♯$\hat{5} $--$\hat{6} $--$\hat{7} $ |
+|  Mixolidio-♭$\hat{6} $
+(5o modo da Menor Melodica)
+$\hat{1} $--$\hat{2} $--$\hat{3} $--$\hat{4} $--$\hat{5} $--♭$\hat{6} $--♭$\hat{7} $ |

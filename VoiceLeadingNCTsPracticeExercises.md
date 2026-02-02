@@ -1,35 +1,35 @@
-##  Exercises 28.4 Exercícios Práticos
+##  Exercicios 28.4 Exercicios Praticos
 
 ### 1.
 
-Analyze the acordes with Roman numerals in the blanks below the pauta, then add the specified non-acorde tones, specifying suspensions with the appropriate intervalo numbers. 
+Analise os acordes com algarismos romanos nos espacos abaixo da pauta, depois adicione as notas estranhas especificadas, indicando as suspensoes com os numeros de intervalo apropriados.
 
 ![](external/images/unit9/PRAC-EXER-vl-adding-ncts.svg)
 
 ![](external/images/unit9/PRAC-EXER-vl-adding-ncts-BLANK.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit9/PRAC-EXER-vl-adding-ncts-ANSWER.svg)
 
 ### 2.
 
-Analyze the figured bass below to write Roman numerals in the blanks below the pauta. Then add the following non-acorde tones: (1) 3 suspensions, (2) one passing tone, (3) one neighbor tone, and (4) one anticipation. 
+Analise o baixo cifrado abaixo para escrever algarismos romanos nos espacos abaixo da pauta. Em seguida, adicione as seguintes notas estranhas: (1) 3 suspensoes, (2) uma nota de passagem, (3) uma bordadura e (4) uma antecipacao.
 
 ![](external/images/unit9/PRAC-EXER-vl-fig-bass-add-ncts.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit9/PRAC-EXER-vl-fig-bass-add-ncts-ANSWER.svg)
 
 ### 3.
 
-Voice lead the following Roman numeral progressão then add the following non-acorde tones: (1) a neighbor tone during beat one, (2) a neighbor tone during beat two, (3) an appoggiatura on beat 3, (4) a suspension on beat four, (5) a suspension on beat 5, (6) an anticipation during beat six, and (7) a suspension on beat 7. 
+Conduza as vozes da seguinte progressao em algarismos romanos, depois adicione as seguintes notas estranhas: (1) uma bordadura no tempo um, (2) uma bordadura no tempo dois, (3) uma apojatura no tempo 3, (4) uma suspensao no tempo quatro, (5) uma suspensao no tempo 5, (6) uma antecipacao no tempo seis e (7) uma suspensao no tempo 7.
 
 ![](external/images/unit9/PRAC-EXER-vl-rom-num-add-ncts.svg)
 
-Answer.
+Resposta.
 
 ![](external/images/unit9/PRAC-EXER-vl-rom-num-add-ncts-ANSWER.svg)
 
-Click [here to download the homework assignment for this chapter.](http://musictheory.pugetsound.edu/hw/MT21C_HW_43.pdf)
+Clique [aqui para baixar a tarefa deste capitulo.](http://musictheory.pugetsound.edu/hw/MT21C_HW_43.pdf)

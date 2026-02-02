@@ -1,55 +1,55 @@
-##  Exercises 6.7 Exercícios Práticos
+##  Exercicios 6.7 Exercicios Praticos
 
 ### 1.
 
-Analyze the tríade types (M, m, \\(\left.\text{}{+}\right.\\), \\(\left.\text{}^{\circ}{}\right.\\)) using lead-sheet symbols. Sus2 and sus4 acordes are also included. 
+Analise os tipos de triades (M, m, $\text{}{+}$, $\text{}^{\circ}{}$) usando cifras. Acordes sus2 e sus4 tambem estao incluidos.
 
-![](external/images/unit1/PRAC-EXER-Tríade-ID.svg)
+![](external/images/unit1/PRAC-EXER-Triad-ID.svg)
 
-Answer.
+Resposta.
 
-1\. \\(\left.\text{A}^♯{}^{\circ}{}\right.\\), 2. \\(\text{F}\\)sus4, 3. \\(\left.\text{B}^♭{}{+}\right.\\), 4. \\(\left.\text{D}^♭{}\right.\\), 5. \\(\text{E}\\)sus2 
+1\. $\text{A}^♯{}^{\circ}{}$, 2. $\text{F}$sus4, 3. $\text{B}^♭{}{+}$, 4. $\text{D}^♭{}$, 5. $\text{E}$sus2
 
 ### 2.
 
-Write the specified tríades and sus acordes. 
+Escreva as triades e acordes sus especificados.
 
-![](external/images/unit1/PRAC-EXER-Tríade-writing.svg)
+![](external/images/unit1/PRAC-EXER-Triad-writing.svg)
 
-Answer.
+Resposta.
 
-1\. \\(\text{B}\\)\\(\text{D}\\)\\(\text{F}^♯\\), 2. \\(\text{E}\\)\\(\text{G}^♯\\)\\(\text{B}^♯\\), 3. \\(\text{A}^♭\\)\\(\text{B}^♭\\)\\(\text{E}^♭\\), 4. \\(\text{C}^♯\\)\\(\text{E}^♯\\)\\(\text{G}^♯\\), 5. \\(\text{D}\\)\\(\text{G}\\)\\(\text{A}\\), 6. \\(\text{F}\\)\\(\text{A}^♭\\)\\(\text{C}^♭\\)
+1\. $\text{B}$$\text{D}$$\text{F}^♯$, 2. $\text{E}$$\text{G}^♯$$\text{B}^♯$, 3. $\text{A}^♭$$\text{B}^♭$$\text{E}^♭$, 4. $\text{C}^♯$$\text{E}^♯$$\text{G}^♯$, 5. $\text{D}$$\text{G}$$\text{A}$, 6. $\text{F}$$\text{A}^♭$$\text{C}^♭$
 
 ### 3.
 
-Analyze the following inverted tríades using slash notation. 
+Analise as seguintes triades invertidas usando notacao com barra.
 
-![](external/images/unit1/PRAC-EXER-tríade-inverted-ID.svg)
+![](external/images/unit1/PRAC-EXER-triad-inverted-ID.svg)
 
-Answer.
+Resposta.
 
-1\. \\(\left.\text{D}\text{m}\middle/\text{F}\right.\\), 2. \\(\left.\text{G}\text{m}\middle/\text{D}\right.\\), 3. \\(\left.\text{A}^♯{}^{\circ}{}\middle/\text{C}^{♯}\right.\\), 4. \\(\left.\text{F}\middle/\text{A}\right.\\), 5. \\(\left.\text{B}^♭{}\middle/\text{F}\right.\\), 6. \\(\left.\text{C}\text{m}\middle/\text{G}\right.\\)
+1\. $\text{D}\text{m}/\text{F}$, 2. $\text{G}\text{m}/\text{D}$, 3. $\text{A}^♯{}^{\circ}{}/\text{C}^{♯}$, 4. $\text{F}/\text{A}$, 5. $\text{B}^♭{}/\text{F}$, 6. $\text{C}\text{m}/\text{G}$
 
 ### 4.
 
-Write the specified inverted tríades. 
+Escreva as triades invertidas especificadas.
 
-![](external/images/unit1/PRAC-EXER-Tríade-Inverted-Writing.svg)
+![](external/images/unit1/PRAC-EXER-Triad-Inverted-Writing.svg)
 
-Answer.
+Resposta.
 
-(lowest to highest) 1. \\(\text{D}\\)\\(\text{G}\\)\\(\text{B}\\), 2. \\(\text{D}\\)\\(\text{F}^♯\\)\\(\text{B}\\), 3. \\(\text{F}\\)\\(\text{A}^♭\\)\\(\text{D}^♭\\), 4. \\(\text{B}^♭\\)\\(\text{E}\\)\\(\text{G}\\)
+(da mais grave a mais aguda) 1. $\text{D}$$\text{G}$$\text{B}$, 2. $\text{D}$$\text{F}^♯$$\text{B}$, 3. $\text{F}$$\text{A}^♭$$\text{D}^♭$, 4. $\text{B}^♭$$\text{E}$$\text{G}$
 
 ### 5.
 
-Correct the misspelled tríades. Label your corrected spelling with lead-sheet notation. All of the examples are in root position (the lowest nota is the root). 
+Corrija as triades com grafia incorreta. Identifique sua grafia corrigida com cifras. Todos os exemplos estao em posicao fundamental (a nota mais grave e a fundamental).
 
-![](external/images/unit1/PRAC-EXER-Tríades-misspelled.svg)
+![](external/images/unit1/PRAC-EXER-Triads-misspelled.svg)
 
-Answer.
+Resposta.
 
-1\. \\(\text{F}^♯\\)\\(\text{A}^♯\\)\\(\text{C}^♯\\), 2. \\(\text{G}\\)\\(\text{B}^♭\\)\\(\text{D}^♭\\), 3. \\(\text{A}^♭\\)\\(\text{C}^♭\\)\\(\text{E}^♭\\)
+1\. $\text{F}^♯$$\text{A}^♯$$\text{C}^♯$, 2. $\text{G}$$\text{B}^♭$$\text{D}^♭$, 3. $\text{A}^♭$$\text{C}^♭$$\text{E}^♭$
 
-Click [here to download the homework.](http://musictheory.pugetsound.edu/hw/MT21C_HW_5.pdf)
+Clique [aqui para baixar o dever de casa.](http://musictheory.pugetsound.edu/hw/MT21C_HW_5.pdf)
 
-Click [here to download the Unit 1 Practice Test.](http://musictheory.pugetsound.edu/hw/MT21C_Unit_1_Practice_Test.pdf)
+Clique [aqui para baixar o Simulado da Unidade 1.](http://musictheory.pugetsound.edu/hw/MT21C_Unit_1_Practice_Test.pdf)
