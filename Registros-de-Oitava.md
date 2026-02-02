@@ -1,39 +1,39 @@
-##  Seção 1.3 Oitava Registers
+## Seção 1.3: Registros de Oitava
 
-The nota names used in music are \\(\text{A}\\)\\(\text{B}\\)\\(\text{C}\\)\\(\text{D}\\)\\(\text{E}\\)\\(\text{F}\\)\\(\text{G}\\) (known as the “musical alphabet”). After \\(\text{G}\\), the nota \\(\text{A}\\) returns and \\(\text{A}\\)\\(\text{B}\\)\\(\text{C}\\)\\(\text{D}\\)\\(\text{E}\\)\\(\text{F}\\)\\(\text{G}\\) occurs again and again. The distância from the first \\(\text{A}\\) to the second \\(\text{A}\\) is an oitava (which means the notas are eight steps apart.) 
+Os nomes das notas usados em música são $\text{A}$ $\text{B}$ $\text{C}$ $\text{D}$ $\text{E}$ $\text{F}$ $\text{G}$ (conhecido como o "alfabeto musical"). Após $\text{G}$, a nota $\text{A}$ retorna e $\text{A}$ $\text{B}$ $\text{C}$ $\text{D}$ $\text{E}$ $\text{F}$ $\text{G}$ ocorre novamente e novamente. A distância da primeira $\text{A}$ até a segunda $\text{A}$ é uma oitava (o que significa que as notas estão oito passos separadas).
 
-\\(\text{A}\\) | \\(\text{B}\\) | \\(\text{C}\\) | \\(\text{D}\\) | \\(\text{E}\\) | \\(\text{F}\\) | \\(\text{G}\\) | \\(\text{A}\\)  
----|---|---|---|---|---|---|---  
-\\(1\\) | \\(2\\) | \\(3\\) | \\(4\\) | \\(5\\) | \\(6\\) | \\(7\\) |  \\(8\\) (oitava)  
-  
-The distância from any nota to a nota of the same name in the next register above or below is called an oitava (abbreviated “8ve”). 
+$\text{A}$ | $\text{B}$ | $\text{C}$ | $\text{D}$ | $\text{E}$ | $\text{F}$ | $\text{G}$ | $\text{A}$
+---|---|---|---|---|---|---|---
+$1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ (oitava)
 
-How can the piano teclado have 88 notas when there are only seven nota names? The musical alphabet repeats 7 times (with an extra \\(\text{A}\\)\\(\text{B}\\)\\(\text{C}\\) at the top), which means we have at least seven oitava registers. (There are also five chromatic notas in each register, which we will learn about when we discuss [Acidentes](Acidentes.html "Seção 1.4: Acidentes").) When learning about oitava registers, we will focus on the nota \\(\text{C}\\) for reasons that will soon become clear when we learn about the escala maior. 
+A distância de qualquer nota para uma nota de mesmo nome no próximo registro acima ou abaixo é chamada de oitava (abreviada "8va").
 
-We use oitava registers (\\(\text{C}_{4}\\), \\(\text{D}_{5}\\), etc.) to specify the exact register of a nota. The nota \\(\text{C}_{4}\\) is known as “middle C” and is an important reference point. See the teclado in the example below. 
+Como o teclado do piano pode ter 88 notas quando existem apenas sete nomes de notas? O alfabeto musical se repete 7 vezes (com um extra $\text{A}$ $\text{B}$ $\text{C}$ no topo), o que significa que temos pelo menos sete registros de oitava. (Existem também cinco notas cromáticas em cada registro, que aprenderemos quando discutirmos [Acidentes](Acidentes).) Ao aprender sobre registros de oitava, vamos focar na nota $\text{C}$ por razões que logo ficarão claras quando aprendermos sobre a escala maior.
 
-![Picture of teclado with C1 through C8 identified](external/images/unit1/teclado-oitava-registers.svg)
+Usamos registros de oitava ($\text{C}_{4}$, $\text{D}_{5}$, etc.) para especificar o registro exato de uma nota. A nota $\text{C}_{4}$ é conhecida como "dó central" e é um importante ponto de referência. Veja o teclado no exemplo abaixo.
 
-Nota that _the register number changes after the note_ \\(\text{B}\\) each time (\\(\text{B}_{4}\\) is followed by \\(\text{C}_{5}\\)). 
+![Figura do teclado com C1 até C8 identificados](external/images/unit1/teclado-oitava-registers.svg)
 
-In treble clave, middle \\(\text{C}\\) is notated on the ledger line below the pauta. In bass clave, middle \\(\text{C}\\) is notated on the ledger line above the pauta. 
+Note que _o número do registro muda após a nota_ $\text{B}$ cada vez ($\text{B}_{4}$ é seguido por $\text{C}_{5}$).
+
+Na clave de sol, o dó central é notado na linha suplementar abaixo da pauta. Na clave de fá, o dó central é notado na linha suplementar acima da pauta.
 
 ![](external/images/unit1/treble-clave-middle-c.svg)
 
 ![](external/images/unit1/bass-clave-middle-c.svg)
 
-Figura 1.3.1. Middle C (C4) em clave de sol and bass clave
+Figura 1.3.1. Dó central (C4) em clave de sol e clave de fá
 
-The other two commonly used clefs are alto clave and tenor clave. Each use a \\(\text{C}\\) clave that, when placed on a pauta, designate the placement of middle \\(\text{C}\\). 
+As outras duas claves comumente usadas são a clave de dó na terceira linha (contralto) e a clave de dó na quarta linha (tenor). Cada uma usa uma clave de $\text{C}$ que, quando colocada em uma pauta, designa a posição do dó central.
 
 ![](external/images/unit1/alto-clave-middle-c.svg)
 
 ![](external/images/unit1/tenor-clave-middle-c.svg)
 
-Figura 1.3.2. Middle C in alto clave and tenor clave
+Figura 1.3.2. Dó central em clave de contralto e clave de tenor
 
-The grand pauta, which is a treble and bass clave joined together by a bracket, is how piano music is written. 
+A pauta dupla, que é uma clave de sol e uma clave de fá unidas por uma chave, é como a música para piano é escrita.
 
 ![](external/images/unit1/grand-pauta-basic.svg)
 
-Nota that middle \\(\text{C}\\) is always clearly notated in either the superior or inferior pauta and never floats between the two staves.
+Note que o dó central é sempre claramente notado na pauta superior ou inferior e nunca flutua entre as duas pautas.

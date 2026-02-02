@@ -1,1 +1,1 @@
-##  Capítulo 24 Binary and Ternary Forms
+## Capítulo 24: Formas Binárias e Ternárias

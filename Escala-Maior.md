@@ -12,4 +12,4 @@ Figura 2.2.2. A escala de Ré maior em clave de sol
 
 Seu navegador não suporta a tag <audio>.
 
-Todas as escalas maiores usam as notas do alfabeto musical em ordem; nenhuma nota é pulada e nenhuma nota ocorre duas vezes. No exemplo acima, as primeiras quatro notas são \\(\text{D}\\)–\\(\text{E}\\)–\\(\text{F}^♯\\)–\\(\text{G}\\), não \\(\text{D}\\)–\\(\text{E}\\)–\\(\text{G}^♭\\)–\\(\text{G}\\). Em \\(\text{D}\\)–\\(\text{E}\\)–\\(\text{G}^♭\\)–\\(\text{G}\\), \\(\text{G}\\) ocorre erroneamente duas vezes e o \\(\text{F}^♯\\) entre \\(\text{E}\\) e \\(\text{G}\\) é pulado.
+Todas as escalas maiores usam as notas do alfabeto musical em ordem; nenhuma nota é pulada e nenhuma nota ocorre duas vezes. No exemplo acima, as primeiras quatro notas são $\text{D}$–$\text{E}$–$\text{F}^♯$–$\text{G}$, não $\text{D}$–$\text{E}$–$\text{G}^♭$–$\text{G}$. Em $\text{D}$–$\text{E}$–$\text{G}^♭$–$\text{G}$, $\text{G}$ ocorre erroneamente duas vezes e o $\text{F}^♯$ entre $\text{E}$ e $\text{G}$ é pulado.

@@ -1,1 +1,1 @@
-##  Capítulo 18 Secondary Diminished Acordes
+## Capítulo 18: Acordes Diminutos Secundários

@@ -1,1 +1,1 @@
-##  Capítulo 8 Seventh Acordes
+## Capítulo 8: Acordes de Sétima

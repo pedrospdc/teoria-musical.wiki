@@ -1,3 +1,3 @@
-##  Capítulo 4 Basics of Ritmo
+## Capítulo 4: Fundamentos de Ritmo
 
-In relation to ritmo in music, we will discuss time signatures, durational symbols, meter, beat, pulse, tempo.
+Em relação ao ritmo na música, discutiremos fórmulas de compasso, símbolos de duração, métrica, pulsação, pulso e tempo.

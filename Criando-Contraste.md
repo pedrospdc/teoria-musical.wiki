@@ -1,3 +1,3 @@
-##  Capítulo 15 Creating Contrast Between Sections
+## Capítulo 15: Criando Contraste Entre Seções
 
-In this chapter, we will explore how a composer or arranger can create contrast between different sections in a piece of music.
+Neste capítulo, exploraremos como um compositor ou arranjador pode criar contraste entre diferentes seções em uma peça musical.

@@ -1,1 +1,1 @@
-##  Capítulo 27 Condução de Vozes Seventh Acordes
+## Capítulo 27: Condução de Vozes com Acordes de Sétima

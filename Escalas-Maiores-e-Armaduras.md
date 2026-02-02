@@ -1,1 +1,1 @@
-##  Capítulo 2 Major Scales and Key Signatures
+## Capítulo 2: Escalas Maiores e Armaduras de Clave

@@ -1,1 +1,1 @@
-##  Capítulo 3 Minor Scales and Key Signatures
+## Capítulo 3: Escalas Menores e Armaduras de Clave

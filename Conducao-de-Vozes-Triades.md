@@ -1,1 +1,1 @@
-##  Capítulo 26 Condução de Vozes Tríades
+## Capítulo 26: Condução de Vozes com Tríades

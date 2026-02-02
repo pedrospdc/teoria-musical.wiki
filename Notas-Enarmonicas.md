@@ -1,9 +1,9 @@
-##  Seção 1.5 Enharmonic Notas
+## Seção 1.5: Notas Enarmônicas
 
-Observe that \\(\text{C}^♯\\) and \\(\text{D}^♭\\) are the same nota no piano but are written as different notas na pauta. 
+Observe que $\text{C}^♯$ e $\text{D}^♭$ são a mesma nota no piano, mas são escritas como notas diferentes na pauta.
 
-![Example showing D-bemol and C-sustenido na pauta and no piano](external/images/unit1/enharmonic-C-sustenido-and-D-bemol.svg)
+![Exemplo mostrando Ré bemol e Dó sustenido na pauta e no piano](external/images/unit1/enharmonic-C-sustenido-and-D-bemol.svg)
 
 Figura 1.5.1.
 
-This occurs with all the black keys no piano (\\(\text{C}^♯\\)=\\(\text{D}^♭\\), \\(\text{D}^♯\\)=\\(\text{E}^♭\\), \\(\text{F}^♯\\)=\\(\text{G}^♭\\), \\(\text{G}^♯\\)=\\(\text{A}^♭\\), \\(\text{A}^♯\\)=\\(\text{B}^♭\\)). When two notas _sound_ the same but are written as two different notas na pauta, the written notas are said to be enharmonic. Notas on the white keys of the piano can be written enharmonically as well (\\(\text{C}\\)=\\(\text{B}^♯\\), \\(\text{E}\\)=\\(\text{F}^♭\\), \\(\text{D}\\)=\\(\text{C}^𝄪\\), etc.).
+Isso ocorre com todas as teclas pretas no piano ($\text{C}^♯$=$\text{D}^♭$, $\text{D}^♯$=$\text{E}^♭$, $\text{F}^♯$=$\text{G}^♭$, $\text{G}^♯$=$\text{A}^♭$, $\text{A}^♯$=$\text{B}^♭$). Quando duas notas _soam_ iguais mas são escritas como duas notas diferentes na pauta, as notas escritas são ditas enarmônicas. Notas nas teclas brancas do piano também podem ser escritas enharmonicamente ($\text{C}$=$\text{B}^♯$, $\text{E}$=$\text{F}^♭$, $\text{D}$=$\text{C}^{𝄪}$, etc.).

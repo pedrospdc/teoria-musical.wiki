@@ -1,3 +1,3 @@
-##  Capítulo 5 Intervalos
+## Capítulo 5: Intervalos
 
-In order to prepare for the study of tríades in the next chapter, we will focus primarily on major and minor seconds, thirds, and sixths, and perfect, diminished, and augmented fourths and fifths. We will leave discussion of augmented and diminished sixths and sevenths for the chapters on [Seventh Acordes](SeventhChords.html "Capítulo 8: Seventh Acordes") and [Augmented Sixth Acordes](AugmentedSixthChords.html "Capítulo 21: Augmented Sixth Acordes"). We will return to [Seção 5.5](AugmentedAndDiminishedIntervals.html "Seção 5.5: Augmented and Diminished Intervalos") at that time.
+Para preparar o estudo de tríades no próximo capítulo, focaremos principalmente em segundas, terças e sextas maiores e menores, e quartas e quintas perfeitas, diminutas e aumentadas. Deixaremos a discussão de sextas e sétimas aumentadas e diminutas para os capítulos sobre [Acordes de Sétima](Acordes-de-Setima "Capítulo 8: Acordes de Sétima") e [Acordes de Sexta Aumentada](Acordes-de-Sexta-Aumentada "Capítulo 21: Acordes de Sexta Aumentada"). Retornaremos a essa seção posteriormente.

@@ -1,5 +1,5 @@
-##  Seção 1.1 Altura
+## Seção 1.1: Altura
 
-Altura has to do with notas. On the piano there are 88 notas. As you move to the right em um piano, the notas sound higher. Notas sound inferior as you move to the left. Try it em um piano with a smaller range at [the following website](http://www.musictheory.net/piano). 
+Altura tem a ver com notas. No piano existem 88 notas. Conforme você se move para a direita em um piano, as notas soam mais agudas. As notas soam mais graves conforme você se move para a esquerda. Experimente em um piano com uma extensão menor no [seguinte site](http://www.musictheory.net/piano).
 
 ![](external/images/unit1/altura-teclado-higher-inferior.svg)

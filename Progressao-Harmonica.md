@@ -1,3 +1,3 @@
-##  Capítulo 9 Harmonic Progressão and Harmonic Function
+## Capítulo 9: Progressão Harmônica e Função Harmônica
 
-In this chapter we will look at common harmonic progressions and examine the principle of harmonic function that underlies progressions.
+Neste capítulo examinaremos progressões harmônicas comuns e o princípio da função harmônica que fundamenta as progressões.

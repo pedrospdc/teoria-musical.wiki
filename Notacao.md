@@ -1,9 +1,9 @@
-##  Seção 1.2 Notation
+## Seção 1.2: Notação
 
-Notas are written on a five-line pauta. A clave orients the lines to a reference point. For example, the G clave, when placed on a five-line pauta, becomes the treble clave, the most well known clave. In treble clave, the notas on the lines are \\(\text{E}\\)–\\(\text{G}\\)–\\(\text{B}\\)–\\(\text{D}\\)–\\(\text{F}\\) from lowest to highest, often remembered through the traditional mnenomic “Every Good Boy Does Fine.” The spaces are \\(\text{F}\\)–\\(\text{A}\\)–\\(\text{C}\\)–\\(\text{E}\\) from lowest to highest. Staves (the plural of “pauta” in musical terminology is “staves”) are extended by the ledger lines. 
+As notas são escritas em uma pauta de cinco linhas. Uma clave orienta as linhas para um ponto de referência. Por exemplo, a clave de sol, quando colocada em uma pauta de cinco linhas, torna-se a clave de sol aguda, a clave mais conhecida. Na clave de sol, as notas nas linhas são $\text{Mi}$–$\text{Sol}$–$\text{Si}$–$\text{Ré}$–$\text{Fá}$ da mais grave para a mais aguda. Os espaços são $\text{Fá}$–$\text{Lá}$–$\text{Dó}$–$\text{Mi}$ da mais grave para a mais aguda. As pautas são estendidas pelas linhas suplementares.
 
-![Nota names of lines and spaces em clave de sol](external/images/unit1/treble-clave-EGBDF.svg)
+![Nomes das notas nas linhas e espaços em clave de sol](external/images/unit1/treble-clave-EGBDF.svg)
 
-The F clave, when placed on a five-line pauta with the dots surrounding the second line from the top, creates the bass clave. See the example for the names of lines and spaces, and for mnemonics to remember them. 
+A clave de fá, quando colocada em uma pauta de cinco linhas com os pontos ao redor da segunda linha de cima para baixo, cria a clave de fá. Veja o exemplo para os nomes das linhas e espaços.
 
-![Nota names of lines and spaces em clave de fá](external/images/unit1/bass-clave-basics.svg)
+![Nomes das notas nas linhas e espaços em clave de fá](external/images/unit1/bass-clave-basics.svg)

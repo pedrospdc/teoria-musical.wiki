@@ -1,3 +1,3 @@
-##  Capítulo 17 Secondary Dominante Acordes
+## Capítulo 17: Acordes Dominantes Secundários
 
-So far we have studied [diatonic harmony](DiatonicChordsInMajor.html "Seção 7.2: Diatonic Acordes in Major") (acordes without acidentes, with the exception of the use of raised \\(\hat{6} \\) and \\(\hat{7} \\) in minor, which are considered diatonic). In the following chapters, we will study _chromatic_ harmony.
+Até agora estudamos harmonia diatônica (acordes sem acidentes, com exceção do uso de $\hat{6}$ e $\hat{7}$ elevados em menor, que são considerados diatônicos). Nos capítulos seguintes, estudaremos harmonia _cromática_.

@@ -1,1 +1,1 @@
-##  Capítulo 21 Augmented Sixth Acordes
+## Capítulo 21: Acordes de Sexta Aumentada

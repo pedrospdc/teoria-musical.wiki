@@ -1,1 +1,1 @@
-##  Capítulo 32 Impressionism and Extended Tonality
+## Capítulo 32: Impressionismo e Tonalidade Estendida

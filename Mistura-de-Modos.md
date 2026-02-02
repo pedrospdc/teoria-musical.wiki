@@ -1,1 +1,1 @@
-##  Capítulo 19 Mode Mixture
+## Capítulo 19: Mistura de Modos

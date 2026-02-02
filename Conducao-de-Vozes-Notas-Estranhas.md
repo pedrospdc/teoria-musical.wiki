@@ -1,1 +1,1 @@
-##  Capítulo 28 Condução de Vozes With Non-Acorde Tones
+## Capítulo 28: Condução de Vozes com Notas Estranhas ao Acorde

@@ -1,1 +1,1 @@
-##  Capítulo 6 Tríades
+## Capítulo 6: Tríades

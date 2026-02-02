@@ -1,1 +1,1 @@
-##  Capítulo 10 Non-Acorde Tones
+## Capítulo 10: Notas Estranhas ao Acorde
